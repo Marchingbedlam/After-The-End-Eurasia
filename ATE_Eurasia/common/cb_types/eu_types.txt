@@ -2378,6 +2378,18 @@ british_imperial_reconquest = {
 			independent = yes
 			mercenary = no
 			NOT = { same_realm = FROM }
+			OR = {
+			   has_landed_title = k_britain
+			   has_landed_title = e_united_kingdom
+			   AND = {
+			      k_britain = {
+				     has_holder = no
+				  }
+				  e_united_kingdom = {
+				     has_holder = no
+				  }
+			   }
+			}
 		}
 
 		# Defender

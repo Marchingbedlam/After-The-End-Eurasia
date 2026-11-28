@@ -2235,3 +2235,47 @@ narrative_event = {
 		}
 	}
 }
+
+narrative_event = {
+	id = jacobin.60
+	desc = EVTDESC_jacobin_60
+	title = EVTTITLE_jacobin_60
+	picture = GFX_evt_crusaders
+	border = GFX_event_narrative_frame_religion
+	portrait = event_target:portrait_target
+	is_triggered_only = yes
+
+	immediate = {
+		if = {
+			limit = {
+				NOT = {
+					character = FROM
+				}
+			}
+			d_knights_templar = {
+				holder_scope = {
+					save_event_target_as = portrait_target
+				}
+			}
+		}
+		else = {
+			save_event_target_as = portrait_target
+		}
+	}
+
+	option = {
+		name = EVTOPTA_jacobin_60
+		trigger = {
+			religion = FROM
+		}
+	}
+
+	option = {
+		name = EVTOPTB_jacobin_60
+		trigger = {
+			NOT = {
+				religion= FROM
+			}
+		}
+	}
+}

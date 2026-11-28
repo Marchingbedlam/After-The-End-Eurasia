@@ -108,8 +108,8 @@ culture = {  ##caths and cath adjacent
 		"quinto"
 		"sun_king_cultist"
 		"chevalier"
-		"vieja_gloria"
-		"vieja_gloria_reformed"
+		"liturginen"
+		"laestadianist"
 	}
 	
 	templates = { 
@@ -292,6 +292,7 @@ culture = {  ##orthos and ortho adjacent
 culture = {  ##neohellenic adjacent
 	religion = {
 		"neohellenic"
+		"allatist"
 	}
 	
 	templates = { 
@@ -429,7 +430,7 @@ culture = {  ##proletcult adjacent
 		texture = {
 			file = "gfx\\coats_of_arms\\pattern_communist.tga"
 			size = { x = 10 y = 2 }
-			noOfFrames = 20
+			noOfFrames = 40
 			color = 3
 			emblem = no
 		}
@@ -509,7 +510,7 @@ culture = {  ##jedinstvo adjacent
 		texture = {
 			file = "gfx\\coats_of_arms\\pattern_communist.tga"
 			size = { x = 10 y = 2 }
-			noOfFrames = 20
+			noOfFrames = 40
 			color = 3
 			emblem = no
 		}
@@ -856,6 +857,76 @@ culture = {
 		}
 	}
 		# WHEN ADDING NEW, ALWAYS ADD AT THE END !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!11111
+}
+
+culture = {
+	religion = {
+		"vieja_gloria"
+		"vieja_gloria_reformed"
+	}
+	
+	templates = { 
+		"coa_plain:1"
+		"coa_party_per_fess:2"
+		"coa_party_per_pale:2"
+		"coa_party_per_cross:4"
+		"coa_party_triangle:3"
+	}
+
+	color = {
+		{ 32 71 123 }	#0		Blue 1
+		{ 11 45 96 }	#1		Blue 2
+		{ 39 42 84 } 	#2		Blue 3 
+		{ 189 158 35 } 	#3		Gold 1 
+		{ 185 180 45 } 	#4		Gold 2
+		{ 196 167 53 }	#5		Gold 3
+		{ 194 194 194 }	#6		Silver
+		{ 139 33 45 }	#7		Red 1
+		{ 182 46 49 }	#8		Red 2
+		{ 150 26 49 }	#9		Red 3
+		{ 156 138 96 }	#10		Brown
+		{ 30 64 7 }		#11		Green 1
+		{ 54 108 12 }	#12		Green 2
+		{ 0 0 0 }		#13		Black
+		{ 214 214 214 }	#14		White
+	}
+	
+	rebel_colors = { 3 5 7 }
+
+	banned_colors = 
+	{ 
+		{ 0 1 2 13 }				#0		
+		{ 0 1 2 13 }				#1		
+		{ 0 1 2 13 }				#2		
+		{ 3 4 5	10 }				#3		
+		{ 3 4 5	10 }				#4		
+		{ 3 4 5	10 }				#5			
+		{ 6 14 }					#6		
+		{ 7 8 9 }					#7		
+		{ 7 8 9 }					#8		
+		{ 7 8 9 }					#9		
+		{ 3 4 5	10 }				#10	
+		{ 11 12 13 }				#11
+		{ 11 12 13 }				#12
+		{ 0 1 2 11 12 13 }			#13
+		{ 6 14 }					#14
+	}
+	
+	emblem = {
+		file = "gfx\\coats_of_arms\\emblem.tga"
+		noOfFrames = 25
+	}
+
+	# WHEN ADDING NEW, ALWAYS ADD AT THE END !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!11111
+	textures = {
+		texture = {
+			file = "gfx\\coats_of_arms\\pattern_vieja_gloria.tga"
+			size = { x = 10 y = 3 }
+			noOfFrames = 30
+			color = 3
+			emblem = no
+		}
+	}
 }
 
 culture = {
@@ -1441,6 +1512,7 @@ culture = {
 		"bahai"
 		"yazidi"
 		"ahl_e_haqq"
+		"zghamist"
 	}
 	
 	templates = { 

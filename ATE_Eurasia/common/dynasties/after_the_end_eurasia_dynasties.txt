@@ -16334,7 +16334,7 @@ coat_of_arms = {
 2017064 = { name = "Paret" culture = catalan }
 2017065 = { name = "Pasqual" culture = catalan }
 2017066 = { name = "Piqué" culture = catalan }
-2017067 = { name = "Pons" culture = catalan used_for_random=no
+2017067 = { name = "Güell" culture = catalan used_for_random=no
 	coat_of_arms = {
 		religion = nondescript_christian
 		template = 0
@@ -16347,6 +16347,7 @@ coat_of_arms = {
 			color = 0
 		}
 	}
+	used_for_random = yes
 }
 2017068 = { name = "Pou" culture = catalan }
 2017069 = { name = "Puig" culture = catalan }
@@ -52038,6 +52039,81 @@ coat_of_arms = {
 		layer = {
 			texture = 6
 			texture_internal = 42
+			emblem = 0
+			color = 0
+			color = 0
+			color = 0
+		}
+	}
+}
+7534259 = { name = "Laporta" culture = catalan religion = catholic used_for_random = no
+	used_for_random = no
+	coat_of_arms = {
+		religion = nondescript_christian
+		template = 0
+		layer = {
+			texture = 6
+			texture_internal = 43
+			emblem = 0
+			color = 0
+			color = 0
+			color = 0
+		}
+	}
+}
+7534260 = { name = "Companys" culture = catalan religion = neuhumanist used_for_random = no
+	used_for_random = no
+	coat_of_arms = {
+		religion = nondescript_christian
+		template = 0
+		layer = {
+			texture = 6
+			texture_internal = 44
+			emblem = 0
+			color = 0
+			color = 0
+			color = 0
+		}
+	}
+}
+7534261 = { name = "Tarradellas" culture = catalan religion = neuhumanist used_for_random = no
+	used_for_random = no
+	coat_of_arms = {
+		religion = nondescript_christian
+		template = 0
+		layer = {
+			texture = 6
+			texture_internal = 45
+			emblem = 0
+			color = 0
+			color = 0
+			color = 0
+		}
+	}
+}
+7534262 = { name = "Du Windzor" culture = breton religion = neuhumanist used_for_random = no
+	used_for_random = no
+	coat_of_arms = {
+		religion = nondescript_christian
+		template = 0
+		layer = {
+			texture = 6
+			texture_internal = 46
+			emblem = 0
+			color = 0
+			color = 0
+			color = 0
+		}
+	}
+}
+7534263 = { name = "Du Windzor" culture = parisian religion = catholic used_for_random = no
+	used_for_random = no
+	coat_of_arms = {
+		religion = nondescript_christian
+		template = 0
+		layer = {
+			texture = 6
+			texture_internal = 46
 			emblem = 0
 			color = 0
 			color = 0

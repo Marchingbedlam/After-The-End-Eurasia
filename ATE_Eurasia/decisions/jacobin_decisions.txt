@@ -214,6 +214,112 @@ decisions = {
 			always = no
 		}
 	}
+	
+	form_templar_order = {
+		is_high_prio = yes
+		only_playable = yes
+		ai_check_interval = 60
+
+		potential = {
+			has_dlc = "Sons of Abraham"
+			
+			any_demesne_title = {
+				higher_tier_than = DUKE
+			}
+			
+			NOT = {
+				is_title_active = d_knights_templar
+			}
+			OR = {
+				religion = constitutionalist
+			}
+
+			independent = yes
+
+			NOT = {
+				has_alternate_start_parameter = { key = religion_names value = random }
+			}
+		}
+		allow = {
+			war = no
+			piety = 500
+			wealth = 500
+			NOT = {
+				trait = excommunicated
+			}
+
+			custom_tooltip = {
+				text = only_one_vassalized_holy_order_TT
+
+				NOT = {
+					any_realm_lord = {
+						holy_order = yes
+					}
+				}
+			}
+		}
+		effect = {
+			wealth = -500
+			piety = -500
+
+			custom_tooltip = {
+				text = form_knights_of_santiago_TT
+
+				create_random_soldier = {
+					random_traits = yes
+					dynasty = random
+					culture = ROOT
+					religion = ROOT
+					age = 40
+				}
+				new_character = {
+					set_government_type = order_government
+					add_trait = shrewd
+					add_trait = zealous
+					add_trait = diligent
+					add_trait = inspiring_leader
+					add_trait = organizer
+					if = {
+						limit = {
+							NOT = {
+								trait = brilliant_strategist
+							}
+						}
+						remove_trait = misguided_warrior
+						remove_trait = tough_soldier
+						remove_trait = skilled_tactician
+						add_trait = brilliant_strategist
+					}
+					grant_title_no_opinion = d_knights_templar
+					set_defacto_liege = ROOT
+					save_event_target_as = grandmaster_of_templars
+
+					opinion = {
+						name = opinion_formed_order
+						who = ROOT
+						years = 25
+					}
+					add_friend = ROOT
+					primary_title = {
+						holy_order_set_law_effect = yes
+					}
+				}
+				d_knights_templar = {
+					holder_scope = {
+						set_defacto_liege = ROOT
+					}
+				}
+			}
+			
+			any_playable_ruler = {
+			    limit = {  ai = no }
+				narrative_event = { id = jacobin.60 }
+			}
+
+			sound_effect = generic_click_01
+		}
+	}
+
 }
 targetted_decisions = {
 	order_to_take_jacobin_vows = {
