@@ -338,6 +338,9 @@
 	trait=lustful
 	trait=gregarious
 	2621.11.29={birth=yes}
+	2649.9.9={
+	   add_spouse=1804305
+	}
 	2680.1.1={death=yes}
 }
 1804031={
@@ -1798,6 +1801,7 @@
 	trait=gluttonous
 	trait=wroth
 	trait=envious
+	father=1804325
 	2645.10.13={birth=yes}
 	2680.1.1={death=yes}
 }
@@ -3084,6 +3088,9 @@
 	trait=proud
 	trait=charitable
 	2597.1.6={birth=yes}
+	2618.1.1={ 
+	    add_spouse=1804308
+	}
 	2680.1.1={death=yes}
 }
 1804179={
@@ -4864,4 +4871,338 @@
 	father=1804299
 	2657.4.24={birth=yes}
 	2700.1.1={death=yes}
+}
+
+1804303={
+	name="Emilian"
+	dynasty=2008245 #Comte
+	culture=occitan
+	religion=jacobin
+	father=1804065
+	trait="twin"
+	trait="legit_bastard"
+	2654.8.11={birth=yes}
+	2715.1.1={death=yes}
+}
+
+1804304={
+	name="Coloma"
+	female=yes
+	dynasty=2008245 #Comte
+	culture=occitan
+	religion=jacobin
+	father=1804065
+	trait="twin"
+	trait="legit_bastard"
+	2654.8.11={birth=yes}
+	2715.1.1={death=yes}
+}
+
+1804305={
+	name="Sinn"
+	female=yes
+	dynasty=2009220 #de l'Etoile 
+	culture=parisian
+	religion=jacobin
+	father=1804276
+	2630.6.11={birth=yes}
+	2680.1.1={death=yes}
+}
+
+1804306={
+	name="Charles"
+	dynasty=2008243 #Cariacum
+	culture=occitan
+	religion=jacobin
+	father=1804030
+	mother=1804305
+	2651.7.11={birth=yes}
+	2680.1.1={death=yes}
+}
+
+1804307={
+	name="Alexandrine"
+	female=yes
+	dynasty=2008243 #Cariacum
+	culture=occitan
+	religion=jacobin
+	father=1804030
+	mother=1804305
+	2656.8.25={birth=yes}
+	2680.1.1={death=yes}
+}
+
+1804308={
+	name="Nini"
+	female=yes
+	culture=vestlending
+	religion=nysed
+	trait="elusive_shadow"
+	trait="one_eyed"
+	trait="poet"
+	trait="possessed"
+	trait="ruthless"
+	trait="ambitious"
+	trait="wroth"
+	trait="charitable"
+	trait="deceitful"
+	trait="cruel"
+	2599.8.25={birth=yes}
+	2680.1.1={death=yes}
+}
+
+1804309={
+	name="Alan"
+	dynasty=2010223 #Kozh-Stivelloù
+	culture=breton
+	religion=sun_king_cultist
+	trait="tough_soldier"
+	trait="tall"
+	trait="attractive"
+	trait="authoritative"
+	trait="gluttonous"
+	trait="charitable"
+	trait="kind"
+	trait="gregarious"
+	trait="drunkard"
+	trait="brave"
+	father=1804178
+	mother=1804308
+	2619.9.17={birth=yes}
+	2642.1.1={
+	   add_spouse=1804310
+	}
+	2680.1.1={death=yes}
+}
+
+1804310={
+	name="Leticia"
+	female=yes
+	dynasty=1975001 #Barbosa
+	culture=verdean
+	religion=quinto
+	father=1914032
+
+	2621.1.1={birth=yes}
+	2680.1.1={death=yes}
+}
+
+1804311={
+	name="Rivod"
+	dynasty=2010223 #Kozh-Stivelloù
+	culture=breton
+	religion=sun_king_cultist
+	trait="fat"
+	trait="deceitful"
+	trait="craven"
+	trait="gregarious"
+	trait="ambitious"
+	trait="ruthless"
+	father=1804309
+	mother=1804310
+	2644.6.15={birth=yes}
+	2680.1.1={death=yes}
+}
+
+1804312={
+	name="Kristen"
+	female=yes
+	dynasty=2010223 #Kozh-Stivelloù
+	culture=breton
+	religion=sun_king_cultist
+	father=1804309
+	mother=1804310
+	2647.9.14={birth=yes}
+	2680.1.1={death=yes}
+}
+
+1804313={
+	name="Hawiz"
+	female=yes
+	dynasty=2010223 #Kozh-Stivelloù
+	culture=breton
+	religion=sun_king_cultist
+	father=1804309
+	mother=1804310
+	2650.2.25={birth=yes}
+	2680.1.1={death=yes}
+}
+
+1804314={
+	name="Petrok"
+	dynasty=2010223 #Kozh-Stivelloù
+	culture=breton
+	religion=sun_king_cultist
+	trait="scarred"
+	trait="dwarf"
+	trait="deceitful"
+	trait="honorable"
+	trait="stressed"
+	trait="cynical"
+	father=1804178
+	mother=1804308
+	2625.9.25={birth=yes}
+	2650.1.1={
+	   add_trait="eunuch"
+	   effect = {
+	      add_rival = 1804308
+		  add_friend = 1804316
+	   }
+	}
+	2680.1.1={death=yes}
+}
+
+1804315={
+	name="Gaela"
+	female=yes
+	dynasty=2010223 #Kozh-Stivelloù
+	culture=breton
+	religion=sun_king_cultist
+	trait="bastard"
+	trait="authoritative"
+	father=1804314
+	give_nickname=nick_the_kind
+	2648.9.11={birth=yes}
+	2680.1.1={death=yes}
+}
+
+1804316={
+	name="Gaela"
+	female=yes
+	dynasty=2010223 #Kozh-Stivelloù
+	culture=breton
+	religion=sun_king_cultist
+	father=1804178
+	mother=1804308
+	2623.2.11={birth=yes}
+	2680.1.1={death=yes}
+}
+
+1804317={
+	name="Juluan"
+	dynasty=2010223 #Kozh-Stivelloù
+	culture=breton
+	religion=sun_king_cultist
+	trait="tough_soldier"
+	trait="tall"
+	trait="brave"
+	trait="charitable"
+	trait="depressed"
+	father=1804178
+	mother=1804308
+	2630.5.29={birth=yes}
+	2680.1.1={death=yes}
+}
+
+1804318={
+	name="Alan"
+	dynasty=2010223 #Kozh-Stivelloù
+	culture=breton
+	religion=sun_king_cultist
+	trait="legit_bastard"
+	father=1804317
+	2650.2.11={birth=yes}
+	2680.1.1={death=yes}
+}
+
+1804319={
+	name="Rozenn"
+	female=yes
+	dynasty=2010223 #Kozh-Stivelloù
+	culture=breton
+	religion=sun_king_cultist
+	trait="legit_bastard"
+	father=1804317
+	2656.8.12={birth=yes}
+	2680.1.1={death=yes}
+}
+
+1804320={
+	name="Tomaz"
+	dynasty=2010220 #Sant-Jakez
+	culture=breton
+	religion=sun_king_cultist
+	father=1804179
+	mother=1804181
+	2659.6.2={birth=yes}
+	2680.1.1={death=yes}
+}
+
+1804321={
+	name="Ruvon"
+	dynasty=7534262 #Du Windzor
+	culture=breton
+	religion=sun_king_cultist
+	father=1001132
+	trait="tough_soldier"
+	trait="bastard"
+	trait="attractive"
+	trait="quick"
+	trait="ruthless"
+	trait="greedy"
+	trait="maimed"
+	trait="cruel"
+	trait="one_eyed"
+	give_nickname=nick_the_black
+	2610.5.14={birth=yes}
+	2680.1.1={death=yes}
+}
+
+1804322={
+	name="Ruvon"
+	dynasty=7534262 #Du Windzor
+	culture=breton
+	religion=sun_king_cultist
+	father=1001132
+	trait="twin"
+	give_nickname=nick_the_black
+	father=1804321
+	2640.8.2={birth=yes}
+	2680.1.1={death=yes}
+}
+
+1804323={
+	name="Tomaz"
+	dynasty=7534262 #Du Windzor
+	culture=breton
+	religion=sun_king_cultist
+	father=1001132
+	trait="twin"
+	give_nickname=nick_the_black
+	father=1804321
+	2640.8.2={birth=yes}
+	2680.1.1={death=yes}
+}
+
+1804324={
+	name="Marc"
+	female=yes
+	dynasty=2008257 #Lacomár
+	culture=gascon
+	religion=catholic
+	father=1804325
+	2642.6.11={birth=yes}
+	2680.1.1={death=yes}
+}
+
+1804325={
+	name="Charles"
+	dynasty=2008257 #Lacomár
+	culture=parisian
+	religion=catholic
+	father=1804227
+	trait="tough_soldier"
+	trait="brave"
+	trait="ambitious"
+	trait="zealous"
+	trait="wroth"
+	trait="kind"
+	trait="honest"
+	trait="pious"
+	2610.9.2={birth=yes}
+	2656.4.14={
+	   death={
+	      death_reason=death_murder
+	   }
+	}
 }

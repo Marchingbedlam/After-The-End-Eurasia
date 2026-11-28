@@ -102,7 +102,7 @@
 	name="Lluís"
 	dynasty=2017060 #Cadafalch
 	culture=catalan
-	religion=catholic
+	religion=penitant
 	martial=5
 	diplomacy=8
 	stewardship=8
@@ -798,7 +798,7 @@
 }
 1992900={
 	name="Marcel"
-	dynasty=2017067 #Pons
+	dynasty=2017067 #Guell
 	culture=catalan
 	religion=catholic
 	martial=5
@@ -812,7 +812,10 @@
 	trait=paranoid
 	trait=authoritative
 	trait=thrifty_clerk
-	2603.8.22={birth=yes}
+	2615.8.22={birth=yes}
+	2638.1.1={
+	   add_spouse=1992998
+	}
 	2680.1.1={death=yes}
 }
 1992901={
@@ -1863,7 +1866,6 @@
 	culture=parisian
 	religion=jacobin
 	trait="brilliant_strategist"
-	trait="attractive"
 	trait="strong"
 	trait="hunchback"
 	trait="giant"
@@ -1875,6 +1877,8 @@
 	trait="brave"
 	trait="knight"
 	give_nickname=nick_le_bon_chevalier
+	dna="cccfc0eadb0"
+	properties="kb0j0k0a"
 	2455.9.2={birth=yes}
 	2474.1.1={
 	    religion = sun_king_cultist
@@ -1883,11 +1887,13 @@
 	    religion=chevalier
 	}
 	2476.9.14={
-	   add_spouse=1992963
 	   create_bloodline={
 			type=le_bon_chevalier
 			has_dlc="Holy Fury"
 		}
+	}
+	2476.11.10={
+		add_spouse=1992963
 	}
 	2504.1.27={
 	   death={
@@ -2374,5 +2380,120 @@
 	   add_trait="adventurer"
 	   religion = catholic
 	}
+	2680.1.1={death=yes}
+}
+
+1992993={
+	name="Llop"
+	dynasty=7534259 #Laporta
+	culture=catalan
+	religion=catholic
+	trait="charismatic_negotiator"
+	trait="strong"
+	trait="attractive"
+	trait="brave"
+	trait="ambitious"
+	trait="wroth"
+	trait="charitable"
+	trait="gregarious"
+	2642.10.24={birth=yes}
+	2680.1.1={death=yes}
+}
+
+1992994={
+	name="Mateu"
+	dynasty=7534260 #Companys
+	culture=catalan
+	religion=catholic
+	secret_religion=chronicler
+	trait="quick"
+	trait="hunchback"
+	trait="patient"
+	trait="cynical"
+	father=1713103
+	2632.5.3={birth=yes}
+	2680.1.1={death=yes}
+}
+
+1992995={
+	name="Jordi"
+	dynasty=7534261
+	culture=catalan
+	religion=catholic
+	trait="midas_touched"
+	trait="kind"
+	trait="charitable"
+	trait="honest"
+	trait="content"
+	trait="gregarious"
+	trait="erudite"
+	trait="pious"
+	trait="familyperson"
+	2589.9.11={birth=yes}
+	2612.1.1={
+	   add_spouse=1992996
+	}
+	2680.1.1={death=yes}
+}
+
+1992996={
+	name="Diana"
+	female=yes
+	culture=castilian
+	religion=vieja_gloria
+	trait="quick"
+	trait="deceitful"
+	trait="gregarious"
+	trait="shy"
+	trait="brave"
+	trait="schemer"
+	trait="familyperson"
+	2591.5.22={birth=yes}
+	2680.1.1={death=yes}
+}
+
+1992997={
+	name="Jeroni"
+	dynasty=7534261
+	culture=catalan
+	religion=catholic
+	father=1992995
+	mother=1992996
+	trait="tough_soldier"
+	trait="slow"
+	trait="tall"
+	trait="brave"
+	trait="content"
+	trait="strong"
+	trait="patient"
+	trait="kind"
+	trait="gregarious"
+	2614.4.19={birth=yes}
+	2632.1.1={
+	    add_spouse=1992999
+	}
+	2680.1.1={death=yes}
+}
+
+1992998={
+	name="Diana"
+	female=yes
+	dynasty=7534261
+	culture=catalan
+	religion=catholic
+	father=1992995
+	mother=1992996
+	2617.7.5={birth=yes}
+	2680.1.1={death=yes}
+}
+
+1992999={
+	name="Miquela"
+	female=yes
+	dynasty=7534260 #Companys
+	culture=catalan
+	religion=catholic
+	father=1713104
+	2612.7.5={birth=yes}
 	2680.1.1={death=yes}
 }

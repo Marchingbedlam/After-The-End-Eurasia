@@ -2638,3 +2638,19 @@
 	2360.4.6={add_spouse=2202415}
 	2388.10.29={death=yes}
 }
+3601715={
+	name="Yaqub"
+	culture=lebneni
+	religion=catholic
+	trait="dutiful_cleric"
+	trait="clubfooted"
+	trait="patient"
+	trait="chaste"
+	trait="monk"
+	trait="poet"
+	2589.8.11={birth=yes}
+	2630.1.1={
+		effect={give_minor_title=title_cardinal}
+	}
+	2700.1.1={death=yes}
+}

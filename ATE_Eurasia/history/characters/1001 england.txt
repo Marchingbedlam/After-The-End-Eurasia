@@ -64,6 +64,9 @@
 	trait=patient
 	trait=one_legged
 	2626.5.7={birth=yes}
+	2647.1.1={
+	   add_spouse=1001261
+	}
 	2657.5.25={effect={add_artifact=prosthetic_leg_artifact}}
 	2673.3.21={death=yes}
 }
@@ -944,7 +947,10 @@
 	trait=musician
 	trait=kind
 	trait=fat
-	2628.2.3={birth=yes}
+	2633.2.3={birth=yes}
+	2656.1.1={
+	   add_spouse=1001266
+	}
 	2699.9.17={death=yes}
 }
 1001046={
@@ -965,6 +971,7 @@
 	trait=content
 	trait=envious
 	2620.1.30={birth=yes}
+	2639.1.1={add_spouse=1001262}
 	2700.10.3={death=yes}
 }
 1001047={
@@ -4069,4 +4076,157 @@
 	religion=high_church
 	2620.1.1={birth=yes}
 	2689.12.26={death=yes}
+}
+
+1001257={
+	name="Thomas"
+	dynasty=7535004
+	culture=southerner
+	religion=catholic
+	father=1001085
+	trait="charismatic_negotiator"
+	trait="humble"
+	trait="gregarious"
+	trait="erudite"
+	trait="kind"
+	trait="scribe"
+	2600.9.15={birth=yes}
+	2653.1.1={
+		effect={give_minor_title=title_cardinal}
+	}
+	2689.12.26={death=yes}
+}
+
+1001258={
+	name="Havelock"
+	dynasty=10001071 #Meserole 
+	dna="bgagjpgbaaw"
+	properties="ci0dfk00000000000000000000000000000000"
+	culture=southerner
+	religion=glorian
+	father=1001003
+	mother=1001261
+	2659.5.15={birth=yes}
+	2673.3.21={death=yes}
+}
+
+1001259={
+	name="Imogen"
+	female=yes
+	dynasty=10001071 #Meserole 
+	culture=southerner
+	religion=glorian
+	father=1001003
+	mother=1001261
+	2655.6.11={birth=yes}
+	2673.3.21={death=yes}
+}
+
+1001260={
+	name="Owen"
+	dynasty=10001071 #Meserole 
+	culture=southerner
+	religion=glorian
+	father=1001003
+	mother=1001261
+	2649.3.27={birth=yes}
+	2673.3.21={death=yes}
+}
+
+1001261={
+	name="Imogen"
+	female=yes
+	culture=southerner
+	religion=glorian
+	2624.8.9={birth=yes}
+	2673.3.21={death=yes}
+}
+
+1001262={
+	name="Beatrice"
+	female=yes
+	dynasty=1701000 #Boulton
+	culture=midlander
+	religion=glorian
+	father=1001068
+	2620.6.11={birth=yes}
+	2715.8.14={death=yes}
+}
+
+1001263={
+	name="Albert"
+	dynasty=1801006 #Lees
+	culture=scouse
+	religion=glorian
+	father=1001046
+	mother=1001262
+	2642.6.1={birth=yes}
+	2700.10.3={death=yes}
+}
+
+1001264={
+	name="Idris"
+	dynasty=1801006 #Lees
+	culture=scouse
+	religion=glorian
+	father=1001046
+	mother=1001262
+	2646.9.29={birth=yes}
+	2700.10.3={death=yes}
+}
+
+1001265={
+	name="Beatrice"
+	female=yes
+	dynasty=1801006 #Lees
+	culture=scouse
+	religion=glorian
+	father=1001046
+	mother=1001262
+	2653.5.11={birth=yes}
+	2700.10.3={death=yes}
+}
+
+1001266={
+	name="Isabela"
+	female=yes
+	culture=scouse
+	religion=haskalah
+	2635.8.11={birth=yes}
+	2699.9.17={death=yes}
+}
+
+1001267={
+	name="Emma"
+	female=yes
+	dynasty=1801005 #Ableson
+	culture=scouse
+	religion=haskalah
+	father=1001045
+	mother=1001266
+	2657.7.11={birth=yes}
+	2699.9.17={death=yes}
+}
+
+1001268={
+	name="Diana"
+	female=yes
+	dynasty=1801005 #Ableson
+	culture=scouse
+	religion=haskalah
+	father=1001045
+	mother=1001266
+	2661.6.22={birth=yes}
+	2699.9.17={death=yes}
+}
+
+1001269={
+	name="William"
+	dynasty=1801005 #Ableson
+	culture=scouse
+	religion=haskalah
+	father=1001045
+	mother=1001266
+	2665.12.6={birth=yes}
+	2699.9.17={death=yes}
 }

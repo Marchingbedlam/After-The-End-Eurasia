@@ -1333,6 +1333,7 @@
 	trait=temperate
 	trait=inspiring_leader
 	father=1802106
+	mother=1802107
 	2631.9.11={birth=yes}
 	2655.1.15={add_matrilineal_spouse=1802090}
 	2680.1.1={death=yes}
@@ -1438,7 +1439,7 @@
 	2680.1.1={death=yes}
 }
 
-1802068={ #Duke Nikoloz I of Imereti
+1802068={ #King Nikoloz
     name="Nikoloz"
     dynasty=2051122 #Bagrationi
     culture=georgian
@@ -1452,7 +1453,8 @@
     trait=gregarious
     trait=cruel
     trait=humble
-	2606.1.8={birth=yes}
+	father=1802134
+	2608.1.8={birth=yes}
 	2636.2.25={add_spouse=1802069}
 	2664.9.24={death=yes}
 }
@@ -2146,7 +2148,7 @@
 	2680.1.1={death=yes}
 }
 
-1802106={ #Duke Luka IV of Kakheti
+1802106={ #Duke Luka IV of Imereti
     name="Luka"
     dynasty=2051125 #Bolkvadze
     culture=georgian
@@ -2162,17 +2164,20 @@
 	trait=brave
 	trait=diligent
 	trait=proud
+	father=1802135
 	2587.5.2={birth=yes}
-	2617.1.1={add_spouse=1802107}
+	2620.1.1={add_spouse=1802107}
 	2648.9.12={death=yes}
 }
 
-1802107={ #Nestant wife of Luka IV of Kakheti
+1802107={ #Nestant wife of Luka IV of Imereti
     name="Nestan"
+	dynasty=2051122 #Bagrationi
     culture=georgian
     religion=orthodox
 	female=yes
-	2593.11.21={birth=yes}
+	father=1802133
+	2601.11.21={birth=yes}
 	2656.12.12={death=yes}
 }
 
@@ -2345,4 +2350,354 @@
 	father=1802114
     2479.1.1={birth=yes}
 	2551.1.1={death=yes}
+}
+
+1802119={ #Ambrosi 
+    name="Ambrosi"
+    dynasty=2051122 #Bagrationi
+    culture=georgian
+    religion=orthodox
+	trait="legendary"
+	trait="weak"
+	trait="quick"
+	trait="honest"
+	trait="patient"
+	trait="gregarious"
+	trait="physician"
+	trait="saint"
+	give_nickname=nick_the_saint
+	dna="0fd0i0eca00"
+	properties="0c00kk0b"
+    2439.1.1={birth=yes}
+	2492.7.14={death=yes}
+}
+
+1802120={ 
+    name="Luka"
+    dynasty=2051122 #Bagrationi
+    culture=georgian
+    religion=orthodox
+	father=1802119
+	trait="tough_soldier"
+	trait="ambitious"
+	trait="wroth"
+	trait="brave"
+	dna="0ifai0gcbb0"
+	properties="0e0djk"
+    2460.1.1={birth=yes}
+	2496.8.22={
+	   death={
+	      death_reason=death_battle
+		  killer=2002177
+	   }
+	}
+}
+
+1802121={ 
+    name="Ambrosi"
+    dynasty=2051122 #Bagrationi
+    culture=georgian
+    religion=orthodox
+	father=1802120
+	dna="0fc0i0eca00"
+    2480.1.1={birth=yes}
+	2496.8.22={
+	   death={
+	      death_reason=death_battle
+		  killer=2002177
+	   }
+	}
+}
+
+1802122={ #King Besarion II
+    name="Besarion"
+    dynasty=2051122 #Bagrationi
+    culture=georgian
+    religion=orthodox
+	father=1802120
+	trait="tough_soldier"
+	trait="attractive"
+	trait="tall"
+	trait="ambitious"
+	trait="brave"
+	trait="wroth"
+	trait="charitable"
+	trait="ruthless"
+	trait="rude"
+	trait="cruel"
+	dna="0ighc0gcbb0"
+	properties="0h00ga"
+    2490.1.1={birth=yes}
+	2509.7.4={
+	   death={
+	      death_reason=death_murder_unknown_poison
+		  killer=1802123
+	   }
+	}
+}
+
+1802123={ #King Ilia the Wise
+    name="Ilia"
+    dynasty=2051122 #Bagrationi
+    culture=georgian
+    religion=orthodox
+	father=1802120
+	trait="midas_touched"
+	trait="quick"
+	trait="shy"
+	trait="patient"
+	trait="chaste"
+	trait="envious"
+	trait="erudite"
+	trait="ruthless"
+	give_nickname=nick_the_wise
+	dna="0igcf0icbb0"
+	properties="0h0aic"
+    2494.1.1={birth=yes}
+	2548.6.11={death=yes}
+}
+
+1802124={ #King Besarion I  
+    name="Besarion"
+    dynasty=2051122 #Bagrationi
+    culture=georgian
+    religion=orthodox
+	father=1802119
+	trait="brilliant_strategist"
+	trait="proud"
+	trait="patient"
+	trait="groomed"
+	trait="just"
+	trait="authoritative"
+	trait="brave"
+	give_nickname=nick_the_brave
+	dna="0iehf0ba0b0"
+	properties="0d000b"
+    2467.1.1={birth=yes}
+	2508.5.3={
+	   death={
+	      death_reason=death_battle
+		  killer=1802122
+	   }
+	}
+}
+
+1802125={ 
+    name="Besarion"
+    dynasty=2051122 #Bagrationi
+    culture=georgian
+    religion=orthodox
+	father=1802124
+    2489.1.1={birth=yes}
+	2508.5.3={
+	   death={
+	      death_reason=death_battle
+		  killer=1802122
+	   }
+	}
+}
+
+1802126={ #King Luka I
+    name="Luka"
+    dynasty=2051122 #Bagrationi
+    culture=georgian
+    religion=orthodox
+	father=1802123
+	trait="scholarly_theologian"
+	trait="kind"
+	trait="gluttonous"
+	trait="pious"
+	dna="0giii0dcbb0"
+	properties="0f00l"
+    2514.1.1={birth=yes}
+	2553.5.22={
+	    death={
+		    death_reason=death_murder
+			killer=1802130
+		}
+	}
+}
+
+1802127={ 
+    name="Ilia"
+    dynasty=2051122 #Bagrationi
+    culture=georgian
+    religion=orthodox
+	father=1802126
+    2535.1.1={birth=yes}
+	2553.5.22={
+	    death={
+		    death_reason=death_murder
+			killer=1802130
+		}
+	}
+}
+
+1802128={ 
+    name="Besarion"
+    dynasty=2051122 #Bagrationi
+    culture=georgian
+    religion=orthodox
+	father=1802126
+    2540.1.1={birth=yes}
+	2553.5.22={
+	    death={
+		    death_reason=death_murder
+			killer=1802130
+		}
+	}
+}
+
+1802129={ 
+    name="Mikheil"
+    dynasty=2051122 #Bagrationi
+    culture=georgian
+    religion=orthodox
+	father=1802123
+    2520.1.1={birth=yes}
+	2553.5.22={
+	    death={
+		    death_reason=death_murder
+			killer=1802130
+		}
+	}
+}
+
+
+1802130={ #King Besarion III
+    name="Besarion"
+    dynasty=2051122 #Bagrationi
+    culture=georgian
+    religion=orthodox
+	father=1802125
+	trait="strong"
+	trait="brave"
+	trait="ambitious"
+	trait="cruel"
+	trait="zealous"
+	trait="gregarious"
+	trait="brilliant_strategist"
+	give_nickname=nick_the_avenger
+	dna="b0aid0i00b0"
+	properties="0d0bk"
+    2508.8.19={birth=yes}
+	2565.8.11={
+	   death={
+	      death_reason=death_health
+	   }
+	}
+}
+
+1802131={ #King Besarion IV
+    name="Besarion"
+    dynasty=2051122 #Bagrationi
+    culture=georgian
+    religion=orthodox
+	father=1802130
+	trait="infection"
+    2557.7.15={birth=yes}
+	2569.8.11={
+	   death={
+	      death_reason=death_trait
+	   }
+	}
+}
+
+1802132={ #King Ambrosi I
+    name="Ambrosi"
+    dynasty=2051122 #Bagrationi
+    culture=georgian
+    religion=orthodox
+	father=1802130
+	trait="quick"
+	trait="patient"
+	trait="administrator"
+	trait="gregarious"
+	trait="erudite"
+	trait="cancer"
+    2561.7.15={birth=yes}
+	2605.7.19={
+	   death={
+	      death_reason=death_trait
+	   }
+	}
+}
+
+1802133={
+    name="Besarion"
+    dynasty=2051122 #Bagrationi
+    culture=georgian
+    religion=orthodox
+	father=1802130
+	trait="disinherited"
+	trait="content"
+	trait="slow"
+	trait="kind"
+	trait="gregarious"
+	trait="erudite"
+	father=1802132
+    2581.6.14={birth=yes}
+	2640.8.11={death=yes}
+}
+
+1802134={ #King Ambrosi II
+    name="Ambrosi"
+    dynasty=2051122 #Bagrationi
+    culture=georgian
+    religion=orthodox
+	father=1802132
+    2588.7.6={birth=yes}
+	2639.8.11={death=yes}
+}
+
+1802135={ #Duke Luka III
+    name="Luka"
+    dynasty=2051125 #Bolkvadze
+    culture=georgian
+    religion=orthodox
+	father=1802136
+	2557.10.4={birth=yes}
+	2610.5.19={death=yes}
+}
+
+1802136={ #Duke Luka II
+    name="Luka"
+    dynasty=2051125 #Bolkvadze
+    culture=georgian
+    religion=orthodox
+	father=1802137
+	2525.3.15={birth=yes}
+	2562.7.25={
+	   death={
+	       death_reason=death_battle_duel
+		   killer=1802130
+	   }
+	}
+}
+
+1802137={ #Duke Luka I
+    name="Luka"
+    dynasty=2051125 #Bolkvadze
+    culture=georgian
+    religion=orthodox
+	trait="bastard"
+	father=1802124
+	2498.8.4={birth=yes}
+	2549.4.2={death=yes}
+}
+
+1802138={
+    name="Elene"
+	female=yes
+    dynasty=2051122 #Bagrationi
+    culture=georgian
+    religion=orthodox
+	father=1802129
+    2543.1.1={birth=yes}
+	2553.5.22={
+	    death={
+		    death_reason=death_murder
+			killer=1802130
+		}
+	}
 }

@@ -1679,3 +1679,124 @@
 	2570.1.1={birth=yes}
 	2645.10.23={death=yes}
 }
+1713106={
+	name="Raimon"
+	dynasty=7534261
+	culture=catalan
+	religion=catholic
+	father=1992997
+	mother=1992999
+	trait="falconer"
+	trait="gregarious"
+	trait="wroth"
+	trait="content"
+	2634.5.10={birth=yes}
+	2680.1.1={death=yes}
+}
+1713098={
+	name="Jordi"
+	dynasty=7534261
+	culture=catalan
+	religion=catholic
+	father=1992997
+	mother=1992999
+	trait="quick"
+	trait="poet"
+	trait="wroth"
+	trait="shy"
+	trait="pious"
+	trait="ambitious"
+	2645.11.12={birth=yes}
+	2680.1.1={death=yes}
+}
+
+1713099={
+	name="Marcel"
+	dynasty=2017067 #Guell
+	culture=catalan
+	religion=catholic
+	father=1992900
+    mother=1992998
+	2640.7.28={birth=yes}
+	2680.1.1={death=yes}
+}
+
+1713100={
+	name="Marlena"
+	female=yes
+	dynasty=2017067 #Guell
+	culture=catalan
+	religion=catholic
+	father=1992900
+    mother=1992998
+	trait="attractive"
+	trait="kind"
+	trait="patient"
+	trait="poet"
+	trait="shy"
+	trait="honest"
+	2645.2.15={birth=yes}
+	2680.1.1={death=yes}
+}
+
+1713101={
+	name="Laia"
+	female=yes
+	dynasty=2017067 #Guell
+	culture=catalan
+	religion=catholic
+	father=1992900
+    mother=1992998
+	2649.11.25={birth=yes}
+	2680.1.1={death=yes}
+}
+
+1713102={
+	name="Roc"
+	dynasty=2017067 #Guell
+	culture=catalan
+	religion=catholic
+	father=1992900
+    mother=1992998
+	2654.7.11={birth=yes}
+	2680.1.1={death=yes}
+}
+
+1713103={
+	name="Gerard"
+	dynasty=7534260 #Companys
+	culture=catalan
+	religion=catholic
+	father=1713104
+	2599.9.3={birth=yes}
+	2654.7.11={death=yes}
+}
+
+1713104={
+	name="Mateu"
+	dynasty=7534260 #Companys
+	culture=catalan
+	religion=catholic
+	father=1713104
+	2558.5.19={birth=yes}
+	2625.9.4={death=yes}
+}
+
+1713105={
+	name="Filipe"
+	culture=portuguese
+	religion=catholic
+	trait="scholarly_theologian"
+	trait="quick"
+	trait="kind"
+	trait="gregarious"
+	trait="pious"
+	trait="monk"
+	trait="content"
+	trait="shy"
+	2627.3.25={birth=yes}
+	2662.1.1={
+		effect={give_minor_title=title_cardinal}
+	}
+	2700.1.1={death=yes}
+}

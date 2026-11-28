@@ -210,6 +210,9 @@
 	trait=proud
 	trait=brave
 	2630.11.8={birth=yes}
+	2660.1.1={
+		effect={give_minor_title=title_cardinal}
+	}
 	2701.1.1={death=yes}
 }
 1805011={
@@ -1345,17 +1348,25 @@
 	culture=bavarian
 	religion=catholic
 	2256.10.4={birth=yes}
+	2273.7.1={
+	    add_spouse=1861365
+	}
 	2274.9.29={death=yes}
 }
 1805114={
 	name="Albrecht"
 	dynasty=1949141 #Kreile
 	father=1805113
+	mother=1861365
 	culture=bavarian
 	religion=catholic
 	trait=consumption
 	2274.8.12={birth=yes}
-	2285.9.1={death=yes}
+	2285.9.1={
+	   death={
+	      death_reason=death_trait
+	   }
+	}
 }
 1805115={
 	name="Marlene"
@@ -1413,12 +1424,16 @@
 	religion=catholic
 	2258.5.1={birth=yes
 		effect={set_government_type=feudal_government}}
+	2276.1.1={
+	    add_spouse=1861365
+	}
 	2301.9.18={death=yes}
 }
 1805120={
 	name="Horst"
 	dynasty=1949141 #Kreile
 	father=1805119
+	mother=1861365
 	culture=bavarian
 	religion=catholic
 	2277.5.7={birth=yes
@@ -2307,4 +2322,19 @@
 	2273.3.9={birth=yes}
 	2294.1.15={add_spouse=1805120}
 	2347.1.8={death=yes}
+}
+1805197={
+	name="Helmuth"
+	culture=austrian
+	religion=catholic
+	trait="cynical"
+	trait="gregarious"
+	trait="charitable"
+	trait="proud"
+	trait="hunter"
+	2610.5.11={birth=yes}
+	2660.1.1={
+		effect={give_minor_title=title_cardinal}
+	}
+	2700.1.1={death=yes}
 }
