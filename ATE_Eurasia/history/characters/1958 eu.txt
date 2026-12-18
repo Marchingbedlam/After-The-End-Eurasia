@@ -3818,3 +3818,92 @@
 	2664.4.11={birth=yes culture=dutch}
 	2680.1.1={death=yes}
 }
+
+1958379={
+	name="Otto"
+	occluded=yes
+	dynasty=7534265 #von Hohenzollern-Bismarck
+	culture=ossi
+	religion=lutheran
+	trait="legendary"
+	disallow_random_traits=yes
+	1815.1.1={birth=yes}
+	1888.1.1={death=yes}
+}
+
+1958380={
+	name="Wilhelm"
+	occluded=yes
+	dynasty=7534265 #von Hohenzollern-Bismarck
+	culture=ossi
+	religion=lutheran
+	father=1958379
+	trait="legendary"
+	disallow_random_traits=yes
+	1860.1.1={birth=yes}
+	1940.1.1={death=yes}
+}
+
+1958381={
+	name="Konrad"
+	occluded=yes
+	dynasty=1848008 #Adenauer
+	culture=rhenish
+	religion=catholic
+	trait="legendary"
+	disallow_random_traits=yes
+	1876.1.1={birth=yes}
+	1965.1.1={death=yes}
+}
+
+1958382={
+	name="Ludwig"
+	occluded=yes
+	dynasty=7534266 #Erhard
+	culture=bavarian
+	religion=catholic
+	trait="legendary"
+	disallow_random_traits=yes
+	1897.1.1={birth=yes}
+	1980.1.1={death=yes}
+}
+
+1958383={
+	name="Helmut"
+	occluded=yes
+	dynasty=1970103 #Kohl
+	culture=palatinate
+	religion=catholic
+	trait="legendary"
+	disallow_random_traits=yes
+	1930.1.1={birth=yes}
+	1995.1.1={death=yes}
+}
+
+1958384={
+	name="Walter"
+	occluded=yes
+	dynasty=1950110 #Ulbricht
+	culture=upper_saxon
+	religion=proletcult
+	trait="legendary"
+	disallow_random_traits=yes
+	1883.1.1={birth=yes}
+	1970.1.1={death=yes}
+}
+
+1958385={
+	name="Erich"
+	occluded=yes
+	dynasty=7534267 #Honecker
+	culture=ossi
+	religion=proletcult
+	trait="legendary"
+	disallow_random_traits=yes
+	1912.1.1={birth=yes}
+	1990.1.1={
+	   death={
+	      death_reason=death_battle
+	   }
+	}
+}

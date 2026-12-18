@@ -5468,6 +5468,7 @@ warrior_lodge_proletcult = {
 		}
 		OR = {
 			religion = proletcult
+			trait="dvoeverie_baba_matrona"
 			AND = {
 				custom_tooltip = {
 					text = society_has_at_least_10_members_tt
@@ -5489,19 +5490,20 @@ warrior_lodge_proletcult = {
 	show_society = {
 		OR = {
 			religion = proletcult
+			trait="dvoeverie_baba_matrona"
 			AND = {
 				#You are of a religion that doesn't match *any* warrior lodge
 				has_religion_matching_available_warrior_lodge_trigger = no
 	
 				OR = {
 					#You have neighbors, etc, of the correct religion...
-					any_vassal = { religion = proletcult }
-					any_liege = { religion = proletcult }
-					any_neighbor_independent_ruler = { religion = proletcult }
+					any_vassal = { OR = { religion = proletcult trait="dvoeverie_baba_matrona" } }
+					any_liege = { OR = { religion = proletcult trait="dvoeverie_baba_matrona" } }
+					any_neighbor_independent_ruler = { OR = { religion = proletcult trait="dvoeverie_baba_matrona" } }
 				}
 			}
 			NOT = { #Hide if: you don't have a religion that corresponds to this lodge, but there is another society available to you already
-				NOT = { religion = proletcult }
+				NOT = { OR = { religion = proletcult trait="dvoeverie_baba_matrona" } }
 				has_religion_matching_available_warrior_lodge_trigger = yes
 			}
 			#Always show if: You are already a member. Duh.
@@ -5512,6 +5514,7 @@ warrior_lodge_proletcult = {
 	potential = { #if you change religion or become zealous while NOT pagan, you are kicked out
 		OR = {
 			religion = proletcult
+			trait="dvoeverie_baba_matrona"
 			AND = {
 				NOT = { religion = proletcult }
 				NOT = { trait = zealous }
@@ -5989,7 +5992,10 @@ warrior_lodge_proletcult = {
 		trigger = {
 			ai = yes
 			controls_religion = no
-			religion = proletcult
+			OR = {
+			  religion = proletcult
+			  trait="dvoeverie_baba_matrona"
+			}
 			is_adult = yes
 			is_in_society = no
 			OR = {

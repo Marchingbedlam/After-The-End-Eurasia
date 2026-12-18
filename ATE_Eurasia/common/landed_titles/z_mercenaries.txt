@@ -1469,3 +1469,39 @@ d_karaim_horsemen = {
 	
 	mercenary_type = d_karaim_horsemen_composition
 }
+
+d_leib_guard = {
+	color={ 180 180 180 }
+	color2={ 255 255 255 }
+	
+	graphical_culture = holygfx
+
+	capital = 652 # Moscow
+	
+	# Parent Religion 
+	religion = pravoslavie
+	
+	culture=muscovite
+	
+	mercenary = yes
+	
+	short_name = yes
+
+	title = "CAPTAIN"
+	foa = "CAPTAIN_FOA"
+	title_female = "CAPTAIN_FEMALE"
+
+	# Always exists
+	landless = yes
+	
+	# Cannot be held as a secondary title
+	primary = yes
+	
+	strength_growth_per_century = 1.00
+	
+	mercenary_type = d_leib_guard_composition
+	
+	allow = {
+		always = no
+	}
+}

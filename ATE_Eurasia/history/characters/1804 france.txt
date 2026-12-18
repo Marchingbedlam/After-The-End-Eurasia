@@ -529,9 +529,6 @@
 	dna="bbfhe0e0cb0"
 	properties="0g0bbk00000000000000000000000000000000"
 	2627.8.25={birth=yes}
-	2664.3.10={
-	   add_spouse=1804281
-	}
 	2680.1.1={death=yes}
 }
 1804047={
@@ -4546,11 +4543,6 @@
 	2652.1.1={
 	   add_spouse=1804281
 	}
-	2662.8.29={
-	   death={
-	      death_reason=death_accident
-	   }
-	}
 }
 
 1804283={
@@ -4609,8 +4601,8 @@
 	culture=parisian
 	religion=jacobin
 	father=1804046
-	mother=1804281
-	2665.5.2={birth=yes}
+	trait="legit_bastard"
+	2655.2.16={birth=yes}
 	2700.1.1={death=yes}
 }
 

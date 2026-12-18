@@ -662,6 +662,16 @@ focus_carousing = {
 				trait = drunkard
 			}
 		}
+		
+		trigger_if = {
+			limit = { OR = { religion = old_believer religion = dukhovnye religion = dove } }
+
+			OR = {
+				trait = cynical
+				trait = hedonist
+				trait = drunkard
+			}
+		}
 	}
 
 	# Focuses have no success conditions

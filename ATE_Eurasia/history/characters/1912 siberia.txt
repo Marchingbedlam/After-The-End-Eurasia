@@ -3,7 +3,7 @@
 	female=yes
 	dynasty=1240181 #Klyonov
 	culture=buryat
-	religion=dvoeverie
+	religion=pravoslavie
 	trait=scholar
 	trait=patient
 	trait=scholarly_theologian
@@ -20,7 +20,7 @@
 	dynasty=1240181 #Klyonov
 	father=1912002
 	culture=buryat
-	religion=dvoeverie
+	religion=pravoslavie
 	2600.3.10={birth=yes}
 	2649.2.26={death={death_reason=death_battle killer=1911056}}
 }
@@ -28,7 +28,7 @@
 	name="Babaasan Petr"
 	dynasty=1240181 #Klyonov
 	culture=buryat
-	religion=dvoeverie
+	religion=pravoslavie
 	2576.11.5={birth=yes}
 	2641.10.10={death=yes}
 }
@@ -37,7 +37,7 @@
 	dynasty=1240181 #Klyonov
 	father=1912002
 	culture=buryat
-	religion=dvoeverie
+	religion=pravoslavie
 	trait=weak
 	2603.12.21={birth=yes}
 	2631.9.24={death={death_reason=death_trait}}
@@ -81,8 +81,9 @@
 	female=yes
 	dynasty=2136099 #Lesokhimik
 	culture=siberian
-	religion=dvoeverie
+	religion=pravoslavie
 	2638.11.6={birth=yes}
+	2664.1.1={add_matrilineal_spouse=1912086}
 	2680.1.1={death=yes}
 }
 1912009={
@@ -228,7 +229,7 @@
 	name="Pavel"
 	dynasty=2136104 #Ulyanov
 	culture=siberian
-	religion=dvoeverie
+	religion=pravoslavie
 	2631.2.28={birth=yes}
 	2680.1.1={death=yes}
 }
@@ -284,7 +285,7 @@
 	name="Valeria"
 	dynasty=2136109 #Bochkarev
 	culture=siberian
-	religion=proletcult
+	religion=tolstoyist
 	female=yes
 	trait=tough_soldier
 	trait=brave
@@ -292,14 +293,15 @@
 	trait=charitable
 	trait=pious
 	disallow_random_traits=yes
-	2641.1.30={birth=yes}
+	father=1912104
+	2639.1.30={birth=yes}
 	2680.1.1={death=yes}
 }
 1912027={
 	name="Artem"
 	dynasty=2136107 #Leonov
 	culture=siberian
-	religion=proletcult
+	religion=tolstoyist
 	trait=thrifty_clerk
 	trait=diligent
 	trait=just
@@ -312,7 +314,7 @@
 	name="Maria"
 	dynasty=2136108 #Chivilikhin
 	culture=siberian
-	religion=proletcult
+	religion=tolstoyist
 	female=yes
 	2632.4.2={birth=yes}
 	2680.1.1={death=yes}
@@ -321,7 +323,7 @@
 	name="Ivan"
 	dynasty=2136110 #Kolpashnikov
 	culture=siberian
-	religion=proletcult
+	religion=tolstoyist
 	2634.4.2={birth=yes}
 	2680.1.1={death=yes}
 }
@@ -329,7 +331,7 @@
 	name="Yekaterina"
 	dynasty=2136111 #Lehmann
 	culture=siberian
-	religion=proletcult
+	religion=old_believer
 	female=yes
 	2637.4.2={birth=yes}
 	2680.1.1={death=yes}
@@ -338,7 +340,7 @@
 	name="Emmanuel"
 	dynasty=2136112 #2136112
 	culture=siberian
-	religion=proletcult
+	religion=old_believer
 	2599.2.1={birth=yes}
 	2680.1.1={death=yes}
 }
@@ -382,20 +384,22 @@
 	name="Viktor"
 	dynasty=2136106
 	culture=siberian
-	religion=proletcult
+	religion=vissarionite
 	trait=musician
 	2612.4.5={birth=yes}
+	2633.1.1={add_spouse=1912070}
 	2680.1.1={death=yes}
 }
 1912036={
 	name="Pyotr"
 	dynasty=2136105
 	culture=siberian
-	religion=pravoslavie
+	religion=vissarionite
 	trait=genius
 	trait=greedy
 	trait=fat
 	2619.2.2={birth=yes}
+	2642.2.1={add_spouse=1912074}
 	2680.1.1={death=yes}
 }
 1912037={
@@ -403,13 +407,15 @@
 	dynasty=2165074
 	culture=nenet
 	religion=polyarniki
+	trait=bastard
 	trait=intricate_webweaver
 	trait=brave
 	trait=deceitful
 	trait=diligent
 	trait=duelist
 	female=yes
-	2625.2.24={birth=yes}
+	mother=1912068
+	2634.2.24={birth=yes}
 	2680.1.1={death=yes}
 }
 1912038={
@@ -543,7 +549,7 @@
 	name="Alexey"
 	dynasty=2136113 #Kharitonov
 	culture=siberian
-	religion=pravoslavie
+	religion=dvoeverie
 	trait=skilled_tactician
 	trait=adventurer
 	trait=brave
@@ -558,7 +564,7 @@
 	name="Ivan"
 	dynasty=2136113 #Kharitonov
 	culture=siberian
-	religion=pravoslavie
+	religion=dvoeverie
 	trait=elusive_shadow
 	trait=impaler
 	trait=cruel
@@ -594,7 +600,7 @@
 	name="Pyotr"
 	dynasty=2136113 #Kharitonov
 	culture=siberian
-	religion=pravoslavie
+	religion=dvoeverie
 	trait=brilliant_strategist
 	trait=duelist
 	trait=brave
@@ -619,7 +625,7 @@
 	dynasty=2136113 #Kharitonov
 	female=yes
 	culture=siberian
-	religion=pravoslavie
+	religion=dvoeverie
 	trait=intricate_webweaver
 	trait=diligent
 	trait=master_seductress
@@ -643,7 +649,7 @@
 	name="Pavlov"
 	dynasty=2136113 #Kharitonov
 	culture=siberian
-	religion=pravoslavie
+	religion=dvoeverie
 	trait=curious
 	trait=fussy
 	trait=legit_bastard
@@ -658,7 +664,7 @@
 	name="Grigorii"
 	dynasty=2136113 #Kharitonov
 	culture=siberian
-	religion=pravoslavie
+	religion=dvoeverie
 	trait=dutiful_cleric
 	trait=scholar
 	trait=pious
@@ -675,7 +681,7 @@
 	name="Agafya"
 	dynasty=2136111 #Kharitonov
 	culture=siberian
-	religion=pravoslavie
+	religion=dvoeverie
 	female=yes
 	trait=thrifty_clerk
 	trait=patient
@@ -691,7 +697,7 @@
 	name="Anna"
 	dynasty=2136110 #Kolpashnikov
 	culture=siberian
-	religion=pravoslavie
+	religion=dvoeverie
 	female=yes
 	trait=intricate_webweaver
 	trait=master_schemer
@@ -702,4 +708,698 @@
 	2562.12.1={birth=yes}
 	2590.1.1={add_spouse=1912049}
 	2660.1.1={death=yes}
+}
+1912058={
+	name="Sergei"
+    dynasty=7534268
+    culture=siberian
+    religion=vissarionite
+	occluded=yes
+	trait=legendary
+    trait=mastermind_theologian
+    trait=mystic
+    trait=gregarious
+    trait=groomed
+    trait=zealous
+    trait=greedy
+	disallow_random_traits=yes
+    1961.1.14={birth=yes}
+    2030.1.1={death=yes}
+}
+1912059={
+	name="Sergei"
+    dynasty=7534268
+    culture=siberian
+    religion=vissarionite
+	give_nickname=nick_the_methuselah
+	occluded=yes
+	trait=legendary
+    trait=scholarly_theologian
+    trait=zealous
+    trait=strong
+    trait=patient
+	father=1912058
+	disallow_random_traits=yes
+    2000.1.1={birth=yes}
+    2400.1.1={death=yes}
+}
+
+1912060={
+	name="Sergei"
+    dynasty=7534268
+    culture=siberian
+    religion=vissarionite
+    trait=martial_cleric
+    trait=temperate
+    trait=patient
+    trait=charitable
+	father=1912059
+    2380.1.1={birth=yes}
+    2440.1.1={death=yes}
+}
+1912061={
+	name="Anatoly"
+    dynasty=7534268
+    culture=siberian
+    religion=vissarionite
+    trait=underhanded_rogue
+    trait=cruel
+    trait=gregarious
+    trait=envious
+	father=1912060
+    2420.1.1={birth=yes}
+    2500.1.1={death=yes}
+}
+1912062={
+	name="Alexei"
+    dynasty=7534268
+    culture=siberian
+    religion=vissarionite
+    trait=thrifty_clerk
+    trait=shrewd
+    trait=charitable
+    trait=gregarious
+	father=1912061
+    2480.1.1={birth=yes}
+    2570.1.1={death=yes}
+}
+1912063={
+	name="Grigory"
+    dynasty=7534268
+    culture=siberian
+    religion=vissarionite
+    trait=tough_soldier
+    trait=strong
+    trait=wroth
+    trait=kind
+	father=1912062
+    2550.1.1={birth=yes}
+    2600.1.1={death=yes}
+}
+1912064={
+	name="Anatoly"
+    dynasty=7534268
+    culture=siberian
+    religion=vissarionite
+    martial=3
+    diplomacy=5
+    stewardship=4
+    intrigue=6
+    learning=6
+    trait=grey_eminence
+    trait=mystic
+    trait=gregarious
+    trait=cruel
+    trait=lustful
+    trait=ambitious
+    trait=arbitrary
+    trait=patient
+    trait=diligent
+	father=1912063
+	give_nickname=nick_the_old
+    2570.1.1={birth=yes}
+	2600.1.1={add_spouse=1912065}
+	2666.1.1={
+	   add_trait="infirm"
+	}
+    2700.1.1={death=yes}
+}
+1912065={
+	name="Maria"
+    culture=siberian
+    religion=vissarionite
+	female=yes
+    trait=naive_appeaser
+    trait=fair
+    trait=groomed
+    trait=kind
+    trait=craven
+    trait=content
+    2584.1.1={birth=yes}
+    2700.1.1={death=yes}
+}
+1912066={
+	name="Anatoly"
+    dynasty=7534268
+    culture=siberian
+    religion=vissarionite
+	father=1912064
+	mother=1912065
+    2602.7.11={birth=yes}
+    2658.9.16={
+	   death={
+	      death_reason=death_murder_unknown
+		  killer=1912076
+	   }
+	}
+}
+1912067={
+	name="Sergei"
+    dynasty=7534268
+    culture=siberian
+    religion=vissarionite
+	father=1912064
+	mother=1912065
+	trait="twin"
+    2605.8.26={birth=yes}
+    2665.10.12={death=yes}
+}
+1912068={
+	name="Maria"
+    dynasty=7534268
+	female=yes
+    culture=siberian
+    religion=vissarionite
+	father=1912064
+	mother=1912065
+	trait="twin"
+    2605.8.26={birth=yes}
+    2634.2.24={
+	   death={
+	      death_reason=death_childbirth
+	   }
+	}
+}
+1912069={
+	name="Viktor"
+    dynasty=7534268
+    culture=siberian
+    religion=vissarionite
+	father=1912064
+	mother=1912065
+	trait="twin"
+    2609.5.11={birth=yes}
+	2630.1.1={add_spouse=1912080}
+    2700.1.1={death=yes}
+}
+1912070={
+	name="Veronika"
+    dynasty=7534268
+	female=yes
+    culture=siberian
+    religion=vissarionite
+	father=1912064
+	mother=1912065
+    2611.9.25={birth=yes}
+    2700.1.1={death=yes}
+}
+1912071={
+	name="Alexei"
+    dynasty=7534268
+    culture=siberian
+    religion=vissarionite
+	father=1912064
+	mother=1912065
+    2613.12.25={birth=yes}
+    2658.5.15={
+	   death={
+	      death=battle_duel
+	   }
+	}
+}
+1912072={
+	name="Ivan"
+    dynasty=7534268
+    culture=siberian
+    religion=vissarionite
+	father=1912064
+	mother=1912065
+	trait="brilliant_strategist"
+	trait="kinslayer"
+	trait="twin"
+	trait="strong"
+	trait="brave"
+	trait="cruel"
+	trait="cynical"
+	trait="charitable"
+	give_nickname=nick_the_hunchback
+    2617.7.11={birth=yes}
+    2700.1.1={death=yes}
+}
+1912073={
+	name="Yuriy"
+    dynasty=7534268
+    culture=siberian
+    religion=vissarionite
+	father=1912064
+	mother=1912065
+	trait="twin"
+    2617.7.11={birth=yes}
+    2644.6.15={
+	   death={
+	      death_reason=death_duel
+		  killer=1912072
+	   }
+	}
+}
+1912074={
+	name="Irena"
+    dynasty=7534268
+	female=yes
+    culture=siberian
+    religion=vissarionite
+	father=1912064
+	mother=1912065
+    2620.9.28={birth=yes}
+    2700.1.1={death=yes}
+}
+1912075={
+	name="Roman"
+    dynasty=7534268
+    culture=siberian
+    religion=vissarionite
+	father=1912064
+	mother=1912065
+    2629.5.16={birth=yes}
+    2700.1.1={death=yes}
+}
+1912076={
+	name="Yuriy"
+    dynasty=7534268
+    culture=siberian
+    religion=vissarionite
+	father=1912066
+	trait="brilliant_strategist"
+	trait="gregarious"
+	trait="patient"
+	trait="cruel"
+	trait="ruthless"
+	trait="brave"
+	trait="cynical"
+    2626.8.26={birth=yes}
+	2650.1.1={
+	  effect={
+	     add_rival=1912079
+	  }
+	}
+    2700.1.1={death=yes}
+}
+1912078={
+	name="Maria"
+	female=yes
+    dynasty=7534268
+    culture=siberian
+    religion=vissarionite
+	father=1912066
+    2632.9.11={birth=yes}
+    2700.1.1={death=yes}
+}
+1912079={
+	name="Anatoly"
+    dynasty=7534268
+    culture=siberian
+    religion=vissarionite
+	secret_religion=pravoslavie
+	father=1912066
+	trait="dutiful_cleric"
+	trait="kind"
+	trait="gregarious"
+	trait="erudite"
+    2636.9.29={birth=yes}
+    2700.1.1={death=yes}
+}
+1912080={
+	name="Tatiana"
+    female=yes
+    culture=siberian
+    religion=vissarionite
+    2619.4.11={birth=yes}
+    2700.1.1={death=yes}
+}
+1912081={
+	name="Anatoly"
+    dynasty=7534268
+    culture=siberian
+    religion=vissarionite
+	father=1912069
+	mother=1912080
+    2635.8.13={birth=yes}
+    2700.1.1={death=yes}
+}
+1912082={
+	name="Tatiana"
+	female=yes
+    dynasty=7534268
+    culture=siberian
+    religion=vissarionite
+	father=1912069
+	mother=1912080
+    2641.4.26={birth=yes}
+    2700.1.1={death=yes}
+}
+1912083={
+	name="Ivan"
+    dynasty=7534268
+    culture=siberian
+    religion=vissarionite
+	father=1912071
+    2636.5.11={birth=yes}
+    2700.1.1={death=yes}
+}
+1912084={
+	name="Anatoly"
+    dynasty=7534268
+    culture=siberian
+    religion=vissarionite
+	father=1912071
+	trait="twin"
+	trait="strong"
+	trait="brave"
+	trait="cruel"
+    2640.8.26={birth=yes}
+    2700.1.1={death=yes}
+}
+1912085={
+	name="Alexei"
+    dynasty=7534268
+    culture=siberian
+    religion=vissarionite
+	father=1912071
+	trait="slow"
+	trait="weak"
+	trait="shy"
+    2640.8.26={birth=yes}
+    2700.1.1={death=yes}
+}
+1912086={
+	name="Ivan"
+    dynasty=7534268
+    culture=siberian
+    religion=pravoslavie
+	father=1912071
+	trait="brilliant_strategist"
+	trait="zealous"
+	trait="kind"
+	trait="shy"
+	trait="brave"
+    2643.7.16={birth=yes}
+    2700.1.1={death=yes}
+}
+
+1912087={
+	name="Pyotr"
+	dynasty=2136105
+	culture=siberian
+	religion=vissarionite
+	father=1912036
+	mother=1912074
+	2643.8.15={birth=yes}
+	2680.1.1={death=yes}
+}
+
+1912088={
+	name="Maria"
+	female=yes
+	dynasty=2136105
+	culture=siberian
+	religion=vissarionite
+	father=1912036
+	mother=1912074
+	trait="attractive"
+	2646.3.11={birth=yes}
+	2680.1.1={death=yes}
+}
+
+1912089={
+	name="Ivan"
+	dynasty=2136106
+	culture=siberian
+	religion=vissarionite
+	father=1912035
+	mother=1912070
+	2636.2.17={birth=yes}
+	2680.1.1={death=yes}
+}
+
+1912090={
+	name="Pavel"
+	dynasty=2136106
+	culture=siberian
+	religion=vissarionite
+	father=1912035
+	mother=1912070
+	2641.7.26={birth=yes}
+	2680.1.1={death=yes}
+}
+
+1912091={
+	name="Boris"
+    dynasty=7534268
+    culture=siberian
+    religion=vissarionite
+	father=1912067
+	trait="elusive_shadow"
+	trait="genius"
+	trait="envious"
+	trait="diligent"
+	trait="deceitful"
+	trait="ambitious"
+	trait="ruthless"
+	trait="cruel"
+	trait="shy"
+	trait="brave"
+    2648.2.11={birth=yes}
+    2700.10.12={death=yes}
+}
+
+1912092={
+	name="Daria"
+	female=yes
+    dynasty=7534268
+    culture=siberian
+    religion=vissarionite
+	father=1912073
+	trait="attractive"
+	trait="envious"
+	trait="deceitful"
+	trait="ambitious"
+	trait="ruthless"
+	trait="cruel"
+    2640.3.25={birth=yes}
+    2680.1.1={death=yes}
+}
+
+1912093={
+	name="Tamara"
+	female=yes
+    dynasty=7534268
+    culture=siberian
+    religion=vissarionite
+	father=1912072
+	trait="bastard"
+	trait="hunchback"
+	trait="wroth"
+	trait="arbitrary"
+	trait="proud"
+	trait="ambitious"
+	trait="ruthless"
+    2649.8.19={birth=yes}
+    2680.1.1={death=yes}
+}
+
+1912094={ #1st Ruler of Tomsk
+	name="Yaroslav"
+    dynasty=7534269 # Lykov
+    culture=siberian
+    religion=pravoslavie
+    trait=skilled_tactician
+    trait=diligent
+    trait=wroth
+    trait=cynical
+    trait=brave
+    2518.1.1={birth=yes}
+    2554.1.1={death=yes}
+}
+
+1912095={ #2nd Ruler of Tomsk
+	name="Anna"
+    dynasty=7534269 # Lykov
+	female=yes
+    culture=siberian
+    religion=old_believer
+	give_nickname=nick_the_twofingered
+    trait=scholarly_theologian
+    trait=one_handed
+    trait=zealous
+    trait=shrewd
+    trait=chaste
+    trait=charitable
+	father=1912094
+    2540.1.1={birth=yes}
+    2591.1.1={death=yes}
+}
+
+1912096 ={ #3rd Ruler of Tomsk
+	name="Yuri"
+    dynasty=7534269 # Lykov
+    culture=siberian
+    religion=old_believer
+    trait=tough_soldier
+    trait=hunter
+    trait=proud
+    trait=patient
+    trait=robust
+    trait=honest
+	mother=1912095
+    2570.1.1={birth=yes}
+	2596.1.1={add_spouse=1912097}
+    2600.1.1={death=yes}
+}
+
+1912097={
+	name="Ulyana"
+	dynasty=7534271
+    female=yes
+    culture=siberian
+    religion=old_believer
+    trait=charismatic_negotiator
+    trait=ambitious
+    trait=robust
+    trait=chaste
+    trait=proud
+    trait=zealous
+    trait=gregarious
+    trait=wroth
+    2580.1.1={birth=yes}
+    2624.8.11={death=yes}
+}
+
+1912098 ={
+	name="Anna"
+    dynasty=7534269 # Lykov
+	female=yes
+    culture=siberian
+    religion=old_believer
+    martial=2
+    diplomacy=2
+    stewardship=2
+    intrigue=1
+    learning=2
+    trait=brooding
+    trait=conscientious
+	father=1912096
+	mother=1912097
+    2598.1.1={birth=yes}
+    2637.7.16={
+	   death={
+	      death_reason=death_childbirth
+	   }
+	} 
+}
+1912099 ={
+	name="Feodora"
+    dynasty=7534269 # Lykov
+	female=yes
+    culture=siberian
+    religion=old_believer
+    trait=nun
+	father=1912096
+	mother=1912097
+    2599.1.1={birth=yes}
+    2700.1.1={death=yes}
+}
+
+1912100 ={
+	name="Vasily"
+    dynasty=7534269 # Lykov
+    culture=siberian
+    religion=old_believer
+    trait=skilled_tactician
+    trait=shrewd
+    trait=content
+    trait=proud
+    trait=patient
+    trait=just
+	mother=1912095
+    2578.1.1={birth=yes}
+	2599.1.1={
+		effect = {
+			add_weak_claim=k_tomsk
+		}
+	}
+    2615.9.25={
+	    death={
+		    death_reason=death_battle
+			killer=1912101
+		}
+	}
+}
+
+1912101 ={
+	name="Oleg"
+	dynasty=7534270 # Vologodsky
+    culture=siberian
+    religion=old_believer
+    trait=tough_soldier
+    trait=scarred_high
+    trait=one_legged
+    trait=ambitious
+    trait=honest
+    trait=wroth
+    trait=just
+    trait=proud
+    2565.1.1={birth=yes}
+	2628.5.15={death=yes}
+}
+
+1912102 ={
+	name="Oleg"
+	dynasty=7534270 # Vologodsky
+    culture=siberian
+    religion=old_believer
+    father=1912101
+	give_nickname=nick_the_younger
+    2609.8.17={birth=yes}
+	2629.1.1={add_spouse=1912098}
+	2638.10.27={
+	   death={
+	      death_reason=death_battle_duel
+		  killer=1912104
+	   }
+	}
+}
+
+1912103 ={
+	name="Yaroslav"
+	dynasty=7534270 # Vologodsky
+    culture=siberian
+    religion=old_believer
+    father=1912102
+	mother=1912098
+    2637.7.16={birth=yes}
+	2700.1.1={death=yes}
+}
+
+1912104 ={
+	name="Evgeniy"
+	dynasty=2136109 #Bochkarev
+	culture=siberian
+	religion=tolstoyist
+	trait=brilliant_strategist
+	trait=strong
+	trait=cruel
+	trait=zealous
+	trait=gregarious
+	2607.4.11={birth=yes}
+	2658.6.16={death=yes}
+}
+1912105 ={
+	name="Oleg"
+    dynasty=7534269 # Lykov
+    culture=siberian
+    religion=old_believer
+    trait=skilled_tactician
+    trait=shrewd
+    trait=content
+    trait=proud
+    trait=patient
+    trait=just
+	mother=1912100
+    2609.7.16={birth=yes}
+	2610.1.1={
+		effect = {
+			add_weak_claim=k_tomsk
+		}
+	}
+    2700.1.1={death=yes}
 }

@@ -1309,6 +1309,8 @@
 	trait="pious"
 	father=1993253
 	give_nickname=nick_the_saint
+	dna="acgel0lcb00"
+	properties="u00efb"
 	2400.11.6={birth=yes}
 	2420.9.11={
 	    religion="orthodox"
@@ -1453,6 +1455,8 @@
 	trait="twin"
 	father=1993264
 	give_nickname=nick_the_saint
+	dna="aeiak0kcf00"
+	properties="ue0abc"
 	2550.8.24={birth=yes}
 	2580.2.9={
 	   add_trait="monk"
@@ -1768,4 +1772,19 @@
 	      death_reason=death_childbirth
 	   }
 	}
+}
+
+1993283={
+	name="Iryna"
+	female=yes
+	dynasty=2923058 #Kysyl
+	culture=poleshuk
+	religion=antipalamite
+	trait=quick
+	trait=kind
+	trait=shy
+	father=1993226
+	mother=1993227
+	2628.4.16={birth=yes}
+	2682.1.12={death=yes}
 }

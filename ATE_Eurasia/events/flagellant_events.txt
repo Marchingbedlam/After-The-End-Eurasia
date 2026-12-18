@@ -1,9 +1,26 @@
 ##flagellation Events##
 namespace = capiroteiberia
 
-character_event = {
+long_character_event = {
 	id = capiroteiberia.100
-	desc = EVTDESC_flagellation_1
+	desc = {
+		text = EVTDESC_flagellation_1
+		trigger = { 
+			NOT = { religion = dvoeverie religion = dove }
+		}
+	}
+	desc = {
+		text = EVTDESC_flagellation_1_RASPUTIN
+		trigger = { 
+			religion = dvoeverie
+		}
+	}
+	desc = {
+		text = EVTDESC_flagellation_1_DOVE
+		trigger = { 
+			religion = dove
+		}
+	}
 	picture = GFX_evt_mortification_flesh #placeholder
 	border = GFX_event_normal_frame_religion
 	
@@ -327,6 +344,19 @@ character_event = {
 	
 	option = {
 		name = EVTOPTA_flagellation_2
+		trigger = { NOT = { religion = dvoeverie religion = dove } }
+		#prestige = 350
+		piety = 100
+		
+		add_character_modifier = { 
+			name = flagellant_tier_one
+			years = 3
+		}
+	}
+	
+	option = {
+		name = EVTOPTA_flagellation_2_RUSSIA
+		trigger = { OR = { religion = dvoeverie religion = dove } }
 		#prestige = 350
 		piety = 100
 		
@@ -344,7 +374,18 @@ character_event = {
 #Cilice event (infection)
 character_event = {
 	id = capiroteiberia.105
-	desc = EVTDESC_flagellation_3
+	desc = {
+		text = EVTDESC_flagellation_3
+		trigger = { 
+			NOT = { religion = dove religion = dvoeverie }
+		}
+	}
+	desc = {
+		text = EVTDESC_flagellation_3_RUSSIA
+		trigger = { 
+			OR = { religion = dove religion = dvoeverie }
+		}
+	}
 	picture = GFX_evt_bad_news
 	border = GFX_event_normal_frame_religion
 	
@@ -356,6 +397,36 @@ character_event = {
 	
 	option = {
 		name = EVTOPTA_flagellation_3
+		trigger = { NOT = { religion = dove religion = dvoeverie } }
+		#prestige = -50
+		piety = 350
+		if = {
+			limit = {
+				NOT = {
+					has_dlc = "Reapers"
+				}
+			}
+			add_trait = wounded
+		}
+		if = {
+			limit = {
+				has_dlc = "Reapers"
+			}
+			add_trait = infection
+			hidden_tooltip = {
+				character_event = { id = RIP.11001 days = 365 random = 1095 }
+			}
+		}
+		
+		add_character_modifier = { 
+			name = flagellant_tier_one
+			years = 3
+		}
+	}
+	
+	option = {
+		name = EVTOPTA_flagellation_3_RUSSIA
+		trigger = { OR = { religion = dove religion = dvoeverie } }
 		#prestige = -50
 		piety = 350
 		if = {
@@ -401,6 +472,24 @@ character_event = {
 	
 	option = {
 		name = EVTOPTA_flagellation_4
+		trigger = { NOT = { religion = dove religion = dvoeverie } }
+		#prestige = -150
+		piety = 200
+		#add_trait = lisp
+		
+		add_character_modifier = {
+			modifier = swollen_ankle
+			months = 10
+		}
+		add_character_modifier = { 
+			name = flagellant_tier_one
+			years = 3
+		}
+	}
+	
+	option = {
+		name = EVTOPTA_flagellation_4_RUSSIA
+		trigger = { OR = { religion = dove religion = dvoeverie } }
 		#prestige = -150
 		piety = 200
 		#add_trait = lisp
@@ -980,6 +1069,7 @@ character_event = { #Event to check if character should receive the fla
 			flag = flagellation_timer
 			years >= 5
 		}
+		NOT = { religion = dvoeverie }
 	}
 	
 	immediate = {
@@ -1013,6 +1103,18 @@ character_event = { #Event to check if character should receive the fla
 character_event = { #bad penitente event
 	id = capiroteiberia.121
 	desc = EVTDESC_flagellation_21
+	desc = {
+		text = EVTDESC_flagellation_21
+		trigger = { 
+			NOT = { religion = dove }
+		}
+	}
+	desc = {
+		text = EVTDESC_flagellation_21_DOVE
+		trigger = { 
+			religion = dove
+		}
+	}
 	picture = GFX_evt_bad_news
 	border = GFX_event_normal_frame_religion
 	
@@ -1025,6 +1127,7 @@ character_event = { #bad penitente event
 	option = {
 		name = EVTOPTA_flagellation_21
 		if = { #If the Hermano Mayor exists he will get mad at you
+		    religion = penitant
 			limit = {
 				religion_head = {
 					is_alive = yes 
@@ -1060,7 +1163,11 @@ character_event = { #gives penitente rulers their timer at start
 	trigger = {
 		is_playable = yes
 		is_adult = yes
-		religion = penitant
+		OR = { 
+		   religion = penitant
+		   religion = memento_mori
+		   religion = dove
+		}
 		NOT = {
 			has_character_flag = flagellation_timer
 		}

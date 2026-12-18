@@ -184,6 +184,8 @@
 	trait=content
 	trait=hunter
 	2620.6.18={birth=yes}
+	2649.1.1={ add_spouse=1993283 }
+	2650.1.1={effect={add_lover=1993283}}
 	2660.1.1={effect={add_rival=1996014}} 
 	2680.1.1={death=yes}
 }
@@ -205,6 +207,9 @@
 	trait=proud
 	trait=lustful
 	2628.3.3={birth=yes}
+	2658.1.1={
+	    add_spouse=1996179
+	}
 	2680.1.1={death=yes}
 }
 1996015={
@@ -2595,7 +2600,7 @@
 	trait=diligent
 	trait=greedy
 	father=1996153
-	2649.8.14={birth=yes}
+	2645.8.14={birth=yes}
 	2704.1.17={death=yes}
 }
 1996155={
@@ -2967,4 +2972,129 @@
 	trait=falconer
 	2630.1.14={birth=yes}
 	2689.9.3={death=yes}
+}
+
+1996179={
+	name="Halina"
+	female=yes
+	dynasty=0
+	culture=lipka
+	religion=mariavite
+	father=1996102
+	trait="elusive_shadow"
+	trait="attractive"
+	trait="quick"
+	trait="ambitious"
+	trait="gregarious"
+	trait="ruthless"
+	trait="cynical"
+	trait="temperate"
+	trait="envious"
+	2635.7.26={birth=yes}
+	2680.1.1={death=yes}
+}
+
+1996180={
+	name="Vytautas"
+	dynasty=2916017 #Zilinskas
+	culture=lithuanian
+	religion=mariavite
+	father=1996014
+	mother=1996179
+	2659.4.17={birth=yes}
+	2680.1.1={death=yes}
+}
+
+1996181={
+	name="Giedre"
+	female=yes
+	dynasty=2916017 #Zilinskas
+	culture=lithuanian
+	religion=mariavite
+	father=1996014
+	mother=1996179
+	2662.7.16={birth=yes}
+	2680.1.1={death=yes}
+}
+
+1996182={
+	name="Antanas"
+	dynasty=2916017 #Zilinskas
+	culture=lithuanian
+	religion=mariavite
+	father=1996012
+	mother=1993283
+	trait="midas_touched"
+	trait="hunchback"
+	trait="brave"
+	trait="poet"
+	trait="ambitious"
+	trait="diligent"
+	trait="humble"
+	trait="gluttonous"
+	trait="shy"
+	trait="depressed"
+	2650.2.16={birth=yes}
+	2680.1.1={death=yes}
+}
+
+1996183={
+	name="Larisa"
+	female=yes
+	dynasty=2916017 #Zilinskas
+	culture=lithuanian
+	religion=mariavite
+	father=1996012
+	mother=1993283
+	trait="twin"
+	2653.9.27={birth=yes}
+	2680.1.1={death=yes}
+}
+
+1996184={
+	name="Filomena"
+	female=yes
+	dynasty=2916017 #Zilinskas
+	culture=lithuanian
+	religion=mariavite
+	father=1996012
+	mother=1993283
+	trait="twin"
+	2653.9.27={birth=yes}
+	2680.1.1={death=yes}
+}
+
+1996185={
+	name="Ruta"
+	female=yes
+	dynasty=2916017 #Zilinskas
+	culture=lithuanian
+	religion=mariavite
+	father=1996012
+	mother=1993283
+	2655.8.16={birth=yes}
+	2680.1.1={death=yes}
+}
+
+1996186={
+	name="Matas"
+	dynasty=2916017 #Zilinskas
+	culture=lithuanian
+	religion=mariavite
+	father=1996012
+	mother=1993283
+	2658.6.25={birth=yes}
+	2680.1.1={death=yes}
+}
+
+1996187={
+	name="Elzbieta"
+	female=yes
+	dynasty=2916017 #Zilinskas
+	culture=lithuanian
+	religion=mariavite
+	father=1996012
+	mother=1993283
+	2662.8.11={birth=yes}
+	2680.1.1={death=yes}
 }

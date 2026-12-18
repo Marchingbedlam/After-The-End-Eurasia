@@ -156,6 +156,8 @@
 	trait=temperate
 	trait=duelist
 	trait=brave
+	father=1703235
+	mother=1703232
 	2635.5.29={birth=yes}
 	2702.1.13={death=yes}
 }
@@ -368,12 +370,12 @@
 	dynasty=1147006
 	culture=muscovite
 	religion=pravoslavie
-	trait=celibate
 	trait=zealous
 	trait=dutiful_cleric
 	trait=twin
 	father=1703025
 	2612.4.25={birth=yes}
+	2642.1.11={add_spouse=1703232}
 	2690.9.3={death=yes}
 }
 
@@ -383,8 +385,13 @@
 	culture=muscovite
 	religion=pravoslavie
 	father=1703025
+	trait="cancer"
 	2610.6.25={birth=yes}
-	2664.4.3={death=yes}
+	2657.9.18={
+	   death={
+	      death_reason=death_trait
+	   }
+	}
 }
 
 1703025={
@@ -392,6 +399,7 @@
 	dynasty=1147006
 	culture=muscovite
 	religion=pravoslavie
+	father=1703231
 	2582.1.14={birth=yes}
 	2640.8.16={death=yes}
 }
@@ -2092,7 +2100,7 @@
 	name="Vakrim"
 	dynasty=2087063 #Sespel
 	culture=chuvash
-	religion=proletcult
+	religion=tolstoyist
 	trait=poet
 	trait=blinded
 	trait=just
@@ -2105,7 +2113,7 @@
 	name="Tany"
 	dynasty=2087064 #Vitti
 	culture=chuvash
-	religion=proletcult
+	religion=tolstoyist
 	female=yes
 	trait=attractive
 	trait=painter
@@ -2117,7 +2125,7 @@
 	name="Kamaj"
 	dynasty=2087063 #Sespel
 	culture=chuvash
-	religion=proletcult
+	religion=tolstoyist
 	father=1703111
 	mother=1703112
 	2659.1.1={birth=yes}
@@ -2230,6 +2238,7 @@
 	trait=organizer
 	disallow_random_traits=yes
 	father=1703191
+	mother=1703220
 	2621.2.5={birth=yes}
 	2655.1.1={add_spouse=1703122}
 	2704.1.1={death=yes}
@@ -3198,7 +3207,7 @@
 	trait="cruel"
 	give_nickname=nick_the_cruel
 	disallow_random_traits=yes
-	father=1703231
+	father=1703242
 	1530.1.1={birth=yes}
     1584.1.1={death=yes}
 }
@@ -3377,6 +3386,7 @@
 	trait="charitable"
 	trait="midas_touched"
 	2626.6.13={birth=yes}
+	2652.1.1={add_spouse=1703234}
 	2690.10.25={death=yes}
 }
 
@@ -3420,6 +3430,8 @@
 	trait="pious"
 	trait="saint"
 	give_nickname=nick_the_saint
+	dna="0cdde0e0eb0"
+	properties="uc0bca"
 	2341.5.3={birth=yes}
 	2382.6.22={
 	  death={
@@ -3863,4 +3875,198 @@
 	mother=1703227
 	2645.12.2={birth=yes}
 	2700.1.1={death=yes}
+}
+
+1703231={
+	name="Ivan"
+	dynasty=1147006
+	culture=muscovite
+	religion=pravoslavie
+	trait="bastard"
+	father=1703215
+	give_nickname=nick_the_good
+	2563.5.16={birth=yes}
+	2601.10.15={
+	  death={
+	     death_reason=death_murder
+		 killer=1703220
+	  }
+	}
+}
+
+1703232={
+	name="Maria"
+	female=yes
+	dynasty=1147231
+	culture=muscovite
+	religion=pravoslavie
+	trait=attractive
+	trait=shy
+	trait=zealous
+	father=1703191
+	2609.5.25={birth=yes}
+	2704.1.1={death=yes}
+}
+
+1703233={
+	name="Grigoriy"
+	dynasty=1147001
+	culture=muscovite
+	religion=pravoslavie
+	trait=slow
+	trait=kind
+	trait=pious
+	father=1703235
+	mother=1703232
+	2631.9.10={birth=yes}
+	2702.1.13={death=yes}
+}
+
+1703234={
+	name="Maria"
+	female=yes
+	dynasty=1147001
+	culture=muscovite
+	religion=pravoslavie
+	trait=midas_touched
+	trait=quick
+	trait=hunchback
+	trait=shy
+	trait=erudite
+	father=1703235
+	mother=1703232
+	2631.9.10={birth=yes}
+	2702.1.13={death=yes}
+}
+
+1703235={
+	name="Gleb"
+	dynasty=1147001
+	culture=muscovite
+	religion=pravoslavie
+	2602.11.26={birth=yes}
+	2630.1.1={add_spouse=1703232}
+	2639.9.17={death={death_reason=death_accident}}
+}
+
+1703236={
+	name="Gleb"
+	dynasty=1147006
+	culture=muscovite
+	religion=pravoslavie
+	father=1703023
+	mother=1703232
+	2643.9.11={birth=yes}
+	2690.9.3={death=yes}
+}
+
+1703237={
+	name="Ivan"
+	dynasty=1147006
+	culture=muscovite
+	religion=pravoslavie
+	father=1703023
+	mother=1703232
+	2646.10.22={birth=yes}
+	2690.9.3={death=yes}
+}
+
+1703238={
+	name="Ekaterina"
+	female=yes
+	dynasty=1147006
+	culture=muscovite
+	religion=pravoslavie
+	father=1703023
+	mother=1703232
+	2650.2.11={birth=yes}
+	2690.9.3={death=yes}
+}
+
+1703239={
+	name="Fyodor"
+	dynasty=1147231
+	culture=muscovite
+	religion=pravoslavie
+	father=1703121
+	mother=1703122
+	2658.8.11={birth=yes}
+	2704.1.1={death=yes}
+}
+
+1703240={
+	name="Dmitriy"
+	dynasty=7534221
+	culture=muscovite
+	religion=dvoeverie
+	father=1703200
+	mother=1703234
+	2653.10.16={birth=yes}
+	2690.10.25={death=yes}
+}
+
+1703241={
+	name="Maria"
+	female=yes
+	dynasty=7534221
+	culture=muscovite
+	religion=dvoeverie
+	father=1703200
+	mother=1703234
+	2658.4.22={birth=yes}
+	2690.10.25={death=yes}
+}
+
+1703242={
+	name="Vasiliy"
+	dynasty=7534142
+	occluded=yes
+	culture=muscovite
+	religion=pravoslavie
+	trait="legendary"
+	disallow_random_traits=yes
+	father=1703243
+	1480.1.1={birth=yes}
+    1533.1.1={death=yes}
+}
+
+1703243={
+	name="Ivan"
+	dynasty=7534142
+	occluded=yes
+	culture=muscovite
+	religion=pravoslavie
+	trait="legendary"
+	trait="blinded"
+	disallow_random_traits=yes
+	father=1703244
+	1428.1.1={birth=yes}
+    1505.1.1={death=yes}
+}
+
+1703244={
+	name="Ivan"
+	dynasty=7534142
+	occluded=yes
+	culture=muscovite
+	religion=pravoslavie
+	trait="legendary"
+	trait="attractive"
+	disallow_random_traits=yes
+	father=1703245
+	1370.1.1={birth=yes}
+    1433.1.1={death=yes}
+}
+
+1703245={
+	name="Dmitriy"
+	dynasty=7534142
+	occluded=yes
+	culture=muscovite
+	religion=pravoslavie
+	trait="legendary"
+	trait="saint"
+	disallow_random_traits=yes
+	1350.1.1={birth=yes}
+    1389.1.1={death=yes}
 }

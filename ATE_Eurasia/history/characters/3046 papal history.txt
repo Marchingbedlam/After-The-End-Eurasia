@@ -4855,7 +4855,7 @@
 
 #####Post-Event Popes (new)
 
-3046296={
+3046296={ #Benedict XVI
 	name="Joseph" 
 	religion="catholic"
 	culture="bavarian"
@@ -5290,6 +5290,106 @@
 		add_trait="saint"
 	}
 	2498.12.28={
+		death=yes
+	}
+}
+
+3046292={
+	name="Kostas"
+	religion="orthodox"
+	culture=greek
+	trait="mastermind_theologian"
+	trait="zealous"
+	trait="erudite"
+	trait="scholar"
+	trait="genius"
+	trait="kind"
+	trait="temperate"
+	trait="chaste"
+	trait="monk"
+	2429.1.1={
+		birth=yes
+	}
+	2450.1.1={
+	    religion="catholic"
+	}
+	2474.2.3={
+	    name="Constantinus"
+	}
+	2498.12.27={
+		add_trait="saint"
+	}
+	2498.12.28={
+		death=yes
+	}
+}
+
+3046299={ #Martin "III" - placeholder
+	name="John" # Pope Marinus II
+	occluded=yes
+	religion="catholic"
+	culture="umbrian"
+	disallow_random_traits=yes
+	880.1.1={
+		birth=yes
+	}
+	942.10.1={
+	name="Martinus"
+	# AKA: John
+	}
+	946.5.1={
+		death=yes
+	}
+}
+
+3046300={ #Martin "II" - placeholder
+	name="John" # Pope Marinus I
+	occluded=yes
+	religion="catholic"
+	culture="umbrian"
+	disallow_random_traits=yes
+	816.1.1={
+		birth=yes
+	}
+	882.12.16={
+	name="Martinus"
+	# AKA: John
+	}
+	884.5.15={
+		death=yes
+	}
+}
+
+3046301={
+	name="" # Pope John XVI - placeholder
+	occluded=yes
+	religion="catholic"
+	culture="umbrian"
+	disallow_random_traits=yes
+	1003.5.11={
+		birth=yes
+	}
+	1003.5.12={
+	name="Ioannes"
+	}
+	1003.5.12={
+		death=yes
+	}
+}
+
+3046302={
+	name="" # Pope John XX - placeholder
+	occluded=yes
+	religion="catholic"
+	culture="umbrian"
+	disallow_random_traits=yes
+	1276.8.18={
+		birth=yes
+	}
+	1276.8.19={
+		name="Ioannes"
+	}
+	1276.8.18={
 		death=yes
 	}
 }

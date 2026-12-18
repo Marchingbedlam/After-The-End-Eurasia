@@ -1028,7 +1028,7 @@ character_event = {
 	hide_window = yes
 	religion = pravoslavie
 	ai = yes
-	is_triggered_only = yes
+	#is_triggered_only = yes
 
 	trigger = {
 		NOT = {
@@ -1081,7 +1081,7 @@ character_event = {
 	hide_window = yes
 	religion = dvoeverie
 	ai = yes
-	is_triggered_only = yes
+	#is_triggered_only = yes
 
 	trigger = {
 		NOT = {
@@ -1129,4 +1129,25 @@ character_event = {
 			}
 		}
 	}
+}
+
+character_event = { 
+	id = pravoslavie.31
+	hide_window = yes
+	ai = yes
+	religion = dove
+	
+	trigger = {
+	   is_landed = yes
+	   is_theocracy = yes
+	   NOT = { trait = eunuch }
+	}
+	
+	mean_time_to_happen = {
+		days = 1
+	}
+	
+    immediate = {
+        add_trait="eunuch"
+    }
 }

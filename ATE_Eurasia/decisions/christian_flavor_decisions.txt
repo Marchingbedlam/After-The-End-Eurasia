@@ -78,6 +78,11 @@ decisions = {
 		    OR = {
 			     religion = penitant	
 				 religion = memento_mori
+				 religion = dove
+				 AND = {
+				     religion = dvoeverie
+					 trait="dvoeverie_rasputin"
+				 }
 			}
 			is_playable = yes
 			#independent = yes

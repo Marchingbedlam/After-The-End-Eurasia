@@ -11,6 +11,10 @@ e_velikorossiya = {
 		color2={ 255 255 255 }
 		
 		capital = 652 #Moskva
+		
+		title = "TSAR"
+	    foa = "TSAR_FOA"
+	    title_female = "TSAR_FEMALE"
 				
 		d_moskva = {
 			color={ 150 59 80 }
@@ -29,6 +33,7 @@ e_velikorossiya = {
 				holy_site = jibenyuanze
 				holy_site = polyarniki
 				holy_site = polyarniki_reformed
+				holy_site = tolstoyist
 				
 				b_kreml = {}
 				b_moskva = {}
@@ -167,6 +172,8 @@ e_velikorossiya = {
 			c_tula = {
 				color={ 152 122 52 }
 				color2={ 255 255 255 }
+				
+				holy_site = tolstoyist
 				
 				b_tula = {}
 				b_shchyokino = {}
@@ -653,6 +660,7 @@ e_velikorossiya = {
 				holy_site = liturginen
 				holy_site = dolososku
 				holy_site = dolososku_reformed
+				holy_site = tolstoyist
 				
 				b_petrograd = {}
 				b_kronstadt = {}

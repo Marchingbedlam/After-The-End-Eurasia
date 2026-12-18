@@ -2563,3 +2563,25 @@ e_redcoat_dominion = {
 	}
 
 }
+
+k_vissarionite = {
+	color = { 25 100 125 }
+	
+	capital = 994 #Krasnoyarsk
+	
+	title = "HEAD_VISSARIONITE"
+	foa = "VISSARIONITE_FOA"
+	
+	# Always exists
+	landless = yes
+	
+	religion = vissarionite
+	controls_religion = vissarionite
+	
+	# Cannot be held as a secondary title
+	primary = yes
+	caliphate = yes
+	assimilate = no
+	
+	dynasty_title_names = no 	# Will not be named "Seljuk", etc.
+}

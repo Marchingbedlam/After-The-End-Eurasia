@@ -1,0 +1,161 @@
+namespace = russia
+
+narrative_event = {
+	id = russia.1	
+	title = EVTTITLE_russia_1
+	desc = EVTDESC_russia_1
+	picture = GFX_evt_form_russia
+	is_triggered_only = yes
+	
+	option = {
+		name = EVTOPTA_russia_1
+		trigger = {
+			culture_group = slavic_east
+		}
+	}
+	option = {
+		name = EVTOPTB_russia_2
+		trigger = {
+			has_landed_title = e_russia
+		}
+		prestige = 500
+	}
+}
+
+character_event = {
+	id = russia.2
+	desc = EVTDESC_russia_2
+	picture = GFX_evt_form_russia
+	is_triggered_only = yes
+	
+	option = {
+		name = EVTOPTA_russia_2
+		prestige=500
+		custom_tooltip = { text = russia_2_tooltip }
+	}
+}
+
+character_event = {
+	id = russia.3
+	hide_window = yes
+	is_triggered_only = yes
+	
+	trigger = {
+		has_landed_title = k_papal_state
+		OR = {
+		    AND = {
+			    e_russia = {
+				    has_holder = no
+				}
+			    k_moskva = {
+				    has_holder = no
+				}
+			}
+			d_leib_guard = {
+				independent = yes
+			}
+		}
+		NOT = {
+			d_leib_guard = {
+				has_holder = no
+			}
+		}
+		is_alternate_start = no
+	}
+	
+	mean_time_to_happen = {
+		days = 1
+	}
+	
+	option = {
+		if = {
+		   limit = { d_leib_guard = { independent = yes } OR = { e_russia = { has_holder = yes } k_moskva = { has_holder = yes } } }
+		   if = {
+		      limit = { e_russia = { has_holder = yes } }
+			  d_leib_guard = {
+			     holder_scope = {
+				    set_defacto_liege = e_russia:holder_scope
+				 }
+			  }
+		   }
+		   else = {
+		   	 d_leib_guard = {
+			     holder_scope = {
+				    set_defacto_liege = k_moskva:holder_scope
+				 }
+			  }
+		   }
+		}
+		else = {
+		   d_leib_guard={
+		      holder_scope = {
+			     death = { death_reason = death_rabble }
+			  }
+		   }
+		   activate_title = { status = no title = d_leib_guard }
+		   d_leib_guard = { destroy_landed_title = THIS }
+		}
+	}
+}
+
+character_event = {
+	id = russia.4
+	hide_window = yes
+	is_triggered_only = yes
+	religion = polyarniki
+	
+	option = {
+		add_character_modifier = {
+			name = polyarniki_white_cow
+		}
+	}
+}
+
+
+character_event = {
+	id = russia.5
+	major = yes
+	hide_window = yes
+	
+	trigger = {
+	    OR = {
+		   religion = polyarniki
+		   religion = polyarniki_reformed
+		}
+	    month > 9
+	    NOT = { has_character_modifier = polyarniki_black_horse }
+	}
+	
+	option = {
+		add_character_modifier = {
+			name = polyarniki_black_horse
+		}
+		remove_character_modifier = {
+			name = polyarniki_white_cow
+		}
+	}
+}
+
+character_event = {
+	id = russia.6
+	major = yes
+	hide_window = yes
+	
+	trigger = {
+	    OR = {
+		   religion = polyarniki
+		   religion = polyarniki_reformed
+		}
+	    month > 3
+	    NOT = { has_character_modifier = polyarniki_white_cow }
+	}
+	
+	option = {
+		add_character_modifier = {
+			name = polyarniki_white_cow
+		}
+		remove_character_modifier = {
+			name = polyarniki_black_horse
+		}
+	}
+}

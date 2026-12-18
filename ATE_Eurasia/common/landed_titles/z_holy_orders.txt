@@ -314,76 +314,6 @@ d_order_of_st_george = {
 	
 	mercenary_type = d_order_of_saint_george_composition
 }
-d_order_of_st_olav = {
-	color = { 180 25 26 }
-	color2 = { 255 255 255 }
-	
-	graphical_culture = holygfx
-	
-	capital = 27 # London
-	
-	title = "GRANDMASTER"
-	foa = "GRANDMASTER_FOA"
-	
-	culture = ostlending
-	religion = folketro
-	
-	short_name = yes
-	landless = yes
-	holy_order = yes
-	primary = yes 
-	monthly_income = 6
-	strength_growth_per_century = 1.0
-	
-	mercenary_type = d_order_of_saint_olav_composition
-}
-d_order_of_polar_star = {
-	color = { 180 25 26 }
-	color2 = { 255 255 255 }
-	
-	graphical_culture = holygfx
-	
-	capital = 494 # Uppland
-	
-	title = "GRANDMASTER"
-	foa = "GRANDMASTER_FOA"
-	
-	culture = svealander
-	religion = folketro
-	
-	short_name = yes
-	landless = yes
-	holy_order = yes
-	primary = yes 
-	monthly_income = 6
-	strength_growth_per_century = 1.0
-	
-	mercenary_type = d_order_of_polar_star_composition
-}
-d_order_of_elephant = {
-	color = { 180 25 26 }
-	color2 = { 255 255 255 }
-	
-	graphical_culture = holygfx
-	
-	capital = 389 # Sjaelland
-	
-	title = "GRANDMASTER"
-	foa = "GRANDMASTER_FOA"
-	
-	culture = danish
-	religion = folketro
-	
-	short_name = yes
-	landless = yes
-	holy_order = yes
-	primary = yes 
-	monthly_income = 6
-	strength_growth_per_century = 1.0
-	
-	mercenary_type = d_order_of_elephant_composition
-}
-
 d_knights_templar = {
 	color={ 230 230 230 }
 	color2={ 255 255 255 }
@@ -411,4 +341,26 @@ d_knights_templar = {
 	
 	# Extra income due to banking, etc
 	monthly_income = 10 # (Must be an integer between 1 and 512)
+}
+
+d_guardians_of_the_city_of_sun = {
+	color={ 91 100 90 }
+	color2={ 255 255 255 }
+		
+	capital = 994 #Krasnoyarsk
+
+	culture = siberian
+	religion = vissarionite
+		
+	title = "GRANDMASTER"
+	foa = "GRANDMASTER_FOA"
+		
+	short_name = yes
+	landless = yes
+	primary = yes
+	independent = yes
+	holy_order = yes
+	strength_growth_per_century = 1.0
+	
+	mercenary_type = d_marbacher_pack_composition
 }

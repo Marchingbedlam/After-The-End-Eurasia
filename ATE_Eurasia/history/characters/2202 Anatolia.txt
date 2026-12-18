@@ -5826,3 +5826,25 @@
 	2640.4.29={birth=yes}
 	2680.1.1={death=yes}
 }
+2202496={
+	name="Enise"
+	female=yes
+	dynasty=2057212 #Telli
+	culture=rumelian
+	religion=ruhi
+	father=2202423
+	trait=attractive
+	trait=gluttonous
+	trait=humble
+	trait=shy
+	trait=pious
+	2552.7.19={birth=yes}
+	2580.5.1={
+	    religion = catholic
+		add_trait="byzantine_rite"
+	}
+	2581.8.15={
+	    add_trait="nun"
+	}
+	2685.9.15={death={death_reason=death_murder_unknown}}
+}

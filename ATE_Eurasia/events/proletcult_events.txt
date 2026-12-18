@@ -88,6 +88,10 @@ narrative_event = {
 			limit = {
 			    OR = { 
 				    religion = proletcult
+					AND = {
+				       religion = dvoeverie
+				       trait="dvoeverie_baba_matrona"
+				    }
 					culture = severyane
 				    culture = muscovite
 					culture = pomor
@@ -255,7 +259,7 @@ character_event = {
 		name = EVTOPTA_proletcult7
 		prestige = 100
 		if = {
-		   limit = { religion = proletcult }
+		   limit = { OR = { religion = proletcult trait = "dvoeverie_baba_matrona" } }
 		   piety = 100
 		}
 		clr_character_flag = do_not_disturb
@@ -392,5 +396,161 @@ narrative_event = {
 		  35 = { add_trait="wounded" }
 		  40 = { }
 		}
+	}
+}
+
+character_event = {
+	id = proletcult.13
+	desc = EVTDESC_proletcult_13
+	picture = GFX_evt_workers_saints
+	
+	is_triggered_only = yes
+	
+	option = { #Help them "traditionally"
+		name = EVTOPTA_proletcult_13
+		piety=-50
+		prestige=100
+		random_list = {
+		   5 = { character_event = { id = proletcult.14 days = 4 } } #Peasant attacks you because you didn't do anything serious
+		   95 = { }
+		}
+		character_event = { id = proletcult.19 days = 15 }
+	}
+	
+	option = { #Help them a very
+		name = EVTOPTB_proletcult_13
+		trigger = {
+		  age > 16
+		  NOT = {
+		     trait="incapable"
+			 trait="crippled"
+			 trait="infirm"
+			 trait="maimed"
+		  }
+		}
+		piety=100
+		prestige=-100
+		hidden_tooltip = {
+		random_list = {
+		   30 = { character_event = { id = proletcult.16 days = 8 } } #Wounded because of work
+		   10 = { character_event = { id = proletcult.17 days = 8 } } #Serious accident :(
+		   60 = { }
+		}
+		}
+		character_event = { id = proletcult.18 days = 15 } 
+		hidden_tooltip = {
+		add_character_modifier = {
+			name = aiding_the_harvest_timer
+			duration = 100
+			hidden = yes
+		}
+		}
+	}
+}
+
+character_event = {
+	id = proletcult.14
+	desc = EVTDESC_proletcult_14
+	picture = GFX_evt_workers_saints
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = EVTOPTA_proletcult_14
+		random_list = {
+		  20 = { death = { death_reason = death_rabble } }
+		  40 = { add_trait="wounded" }
+		  40 = { }
+		}
+		character_event = { id = proletcult.18 days = 2 }
+	}
+}
+
+character_event = {
+	id = proletcult.15
+	desc = EVTDESC_proletcult_15
+	picture = GFX_evt_workers_saints
+	
+	is_triggered_only = yes
+	
+	option = { #Execute him
+		name = EVTOPTA_proletcult_15
+		prestige=25
+		piety=25
+	}
+	
+	option = { #Imprison him
+		name = EVTOPTB_proletcult_15
+		piety=50
+	}
+	
+	option = { #Pardon him
+		name = EVTOPTC_proletcult_15
+		prestige=-25
+		piety=25
+	}
+}
+
+character_event = {
+	id = proletcult.16
+	desc = EVTDESC_proletcult_16
+	picture = GFX_evt_workers_saints
+	
+	is_triggered_only = yes
+	
+	option = { #Execute him
+		name = EVTOPTA_proletcult_14
+		prestige=-25
+		add_trait="wounded"
+	}
+}
+
+character_event = {
+	id = proletcult.17
+	desc = EVTDESC_proletcult_17
+	picture = GFX_evt_workers_saints
+	
+	is_triggered_only = yes
+	
+	option = { #Execute him
+		name = EVTOPTA_proletcult_14
+		prestige=-50
+		random_list={
+		   10 = { add_trait="wounded" }
+		   15 = { add_trait="one_eyed" }
+		   25 = { add_trait="one_handed" }
+		   15 = { add_trait="maimed" }
+		   10 = { add_trait="crippled" }
+		   25 = { death = { death_reason = death_accident } }
+		}
+	}
+}
+
+character_event = {
+	id = proletcult.18
+	desc = EVTDESC_proletcult_18
+	picture = GFX_evt_workers_saints
+	
+	is_triggered_only = yes
+	
+	option = { #Drink
+		name = EVTOPTA_proletcult_18
+		prestige=50
+		random_list = {
+		   10 = { add_trait="drunkard" }
+		   10 = { remove_trait="stressed" }
+		   80 = { }
+		}
+		clr_character_flag = do_not_disturb
+	}
+	
+	option = { #No drinking
+		name = EVTOPTB_proletcult_18
+		piety=50
+		random_list = {
+		   35 = { add_trait="temperate" }
+		   65 = { }
+		}
+		clr_character_flag = do_not_disturb
 	}
 }

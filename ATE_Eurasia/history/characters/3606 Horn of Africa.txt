@@ -623,3 +623,92 @@
 	2666.4.12={trait=deceitful trait=diligent}
 	2680.1.1={death=yes}
 }
+3606042={
+	name="Menelik"
+	occluded=yes
+	dynasty=7534272
+	culture=amhara
+	religion=miaphysite
+	trait="legendary"
+	disallow_random_traits=yes
+	1844.8.17={birth=yes}
+	1913.12.12={death=yes}
+}
+
+3606043={
+	name="Shewaregga"
+	female=yes
+	occluded=yes
+	dynasty=7534272
+	culture=amhara
+	religion=miaphysite
+	disallow_random_traits=yes
+	trait="bastard"
+	trait="legendary"
+	father=3606042
+	1867.1.1={birth=yes}
+	1897.7.20={death=yes}
+}
+
+3606044={
+	name="Iyasu"
+	occluded=yes
+	dynasty=7534272
+	culture=amhara
+	religion=miaphysite
+	disallow_random_traits=yes
+	trait="sympathy_islam"
+	trait="legendary"
+	mother=3606043
+	1895.2.4={birth=yes}
+	1935.11.25={death=yes}
+}
+
+3606045={
+	name="Zewditu"
+	female=yes
+	occluded=yes
+	dynasty=7534272
+	culture=amhara
+	religion=miaphysite
+	disallow_random_traits=yes
+	trait="legendary"
+	father=3606042
+	1876.4.29={birth=yes}
+	1930.4.2={death=yes}
+}
+
+3606046={
+	name="Haile Selassie"
+	occluded=yes
+	dynasty=7534272
+	culture=amhara
+	religion=miaphysite
+	disallow_random_traits=yes
+	trait="legendary"
+	mother=3606045
+	1902.7.23={birth=yes}
+	1975.8.27={
+	   death={
+	      death_reason=death_murder
+		  killer=3606047
+	   }
+	}
+}
+
+3606047={
+	name="Haile Mengistu"
+	occluded=yes
+	dynasty=7534273
+	culture=amhara
+	religion=proletcult
+	disallow_random_traits=yes
+	trait="legendary"
+	trait="cruel"
+	1937.5.21={birth=yes}
+	2000.1.1={
+	   death={
+	      death_reason=death_missing
+	   }
+	}
+}

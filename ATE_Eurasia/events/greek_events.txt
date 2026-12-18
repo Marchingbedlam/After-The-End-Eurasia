@@ -1696,3 +1696,150 @@ long_character_event = {
 		}
 	}
 }
+
+character_event = { 
+	id = greek.62
+	desc = EVTDESC_greek_62
+
+	is_triggered_only = yes
+
+	option = { 
+		name = EVTOPTA_greek_62
+		ai_chance = {
+		   factor = 10
+		}
+	   hidden_tooltip = {
+	      c_2072289 = {
+		     dynasty=7534146
+		     any_child_even_if_dead = {
+			    limit = { dynasty = 2047202}
+			    dynasty=7534146
+				any_child_even_if_dead = {
+			    limit = { dynasty = 2047202}
+			    dynasty=7534146
+								any_child_even_if_dead = {
+			    limit = { dynasty = 2047202}
+			    dynasty=7534146
+								any_child_even_if_dead = {
+			    limit = { dynasty = 2047202}
+			    dynasty=7534146
+								any_child_even_if_dead = {
+			    limit = { dynasty = 2047202}
+			    dynasty=7534146
+								any_child_even_if_dead = {
+			    limit = { dynasty = 2047202}
+			    dynasty=7534146
+								any_child_even_if_dead = {
+			    limit = { dynasty = 2047202}
+			    dynasty=7534146
+								any_child_even_if_dead = {
+			    limit = { dynasty = 2047202}
+			    dynasty=7534146
+								any_child_even_if_dead = {
+			    limit = { dynasty = 2047202}
+			    dynasty=7534146
+								any_child_even_if_dead = {
+			    limit = { dynasty = 2047202}
+			    dynasty=7534146
+								any_child_even_if_dead = {
+			    limit = { dynasty = 2047202}
+			    dynasty=7534146
+								any_child_even_if_dead = {
+			    limit = { dynasty = 2047202}
+			    dynasty=7534146
+												any_child_even_if_dead = {
+			    limit = { dynasty = 2047202}
+			    dynasty=7534146
+			    }
+												any_child_even_if_dead = {
+			    limit = { dynasty = 2047202}
+			    dynasty=7534146
+			    }
+												any_child_even_if_dead = {
+			    limit = { dynasty = 2047202}
+			    dynasty=7534146
+			    }
+												any_child_even_if_dead = {
+			    limit = { dynasty = 2047202}
+			    dynasty=7534146
+			    }
+												any_child_even_if_dead = {
+			    limit = { dynasty = 2047202}
+			    dynasty=7534146
+			    }
+												any_child_even_if_dead = {
+			    limit = { dynasty = 2047202}
+			    dynasty=7534146
+			    }
+												any_child_even_if_dead = {
+			    limit = { dynasty = 2047202}
+			    dynasty=7534146
+			    }
+												any_child_even_if_dead = {
+			    limit = { dynasty = 2047202}
+			    dynasty=7534146
+			    }
+												any_child_even_if_dead = {
+			    limit = { dynasty = 2047202}
+			    dynasty=7534146
+			    }
+												any_child_even_if_dead = {
+			    limit = { dynasty = 2047202}
+			    dynasty=7534146
+			    }
+												any_child_even_if_dead = {
+			    limit = { dynasty = 2047202}
+			    dynasty=7534146
+			    }
+												any_child_even_if_dead = {
+			    limit = { dynasty = 2047202}
+			    dynasty=7534146
+			    }
+												any_child_even_if_dead = {
+			    limit = { dynasty = 2047202}
+			    dynasty=7534146
+			    }
+												any_child_even_if_dead = {
+			    limit = { dynasty = 2047202}
+			    dynasty=7534146
+			    }
+												any_child_even_if_dead = {
+			    limit = { dynasty = 2047202}
+			    dynasty=7534146
+			    }
+												any_child_even_if_dead = {
+			    limit = { dynasty = 2047202}
+			    dynasty=7534146
+			    }
+												any_child_even_if_dead = {
+			    limit = { dynasty = 2047202}
+			    dynasty=7534146
+			    }
+												any_child_even_if_dead = {
+			    limit = { dynasty = 2047202}
+			    dynasty=7534146
+			    }
+			    }
+			    }
+			    }
+			    }
+			    }
+			    }
+			    }
+			    }
+			    }
+			    }
+			    }
+			 }
+		  }
+		}
+	}
+	
+	option = { 
+		name = EVTOPTB_greek_62
+		ai_chance = {
+		   factor = 90
+		}
+		piety=100
+	}
+}

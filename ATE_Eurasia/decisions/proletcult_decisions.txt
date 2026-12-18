@@ -35,6 +35,11 @@ decisions = {
 			prisoner = no
 			OR = { 
 			    religion = proletcult
+				religion = tolstoyist
+				AND = {
+				   religion = dvoeverie
+				   trait="dvoeverie_baba_matrona"
+				}
 				culture = severyane
 				culture = muscovite
 				culture = pomor
@@ -118,6 +123,117 @@ decisions = {
 			modifier = {
 				factor = 0
 				NOT = { diplomacy = 10 }
+			}	
+			modifier = {
+				factor = 0
+				has_character_flag = recent_minor_decision
+				NOT = {
+					had_character_flag = {
+						flag = recent_minor_decision
+						days = 730
+					}
+				}
+			}
+		}
+	}
+	
+	aid_the_harvest = {
+		is_high_prio = yes
+		
+		potential = {
+			is_playable = yes
+			is_adult = yes
+			prisoner = no
+			OR = { 
+			    religion = proletcult
+				religion = tolstoyist
+			}
+			month = 7
+			NOT = { month = 9 }
+			NOT = { has_character_modifier = aiding_the_harvest_timer }
+			NOT = {
+				has_alternate_start_parameter = { key = religion_names value = random }
+			}
+		}
+		
+		allow = {
+			war = no
+			custom_tooltip = {
+				text = UNOCCUPIED_DEMESNE_TITLE
+				hidden_tooltip = {
+					any_demesne_title = {
+						NOT = { higher_tier_than = count }
+						is_occupied = no
+					}
+				}
+			}
+			month = 7
+			NOT = { month = 9 }
+			prisoner = no
+			NOT = { is_inaccessible_trigger = yes }
+			custom_tooltip = {
+				text = is_not_busy_trigger_tooltip
+				hidden_tooltip = { NOT = { has_character_flag = do_not_disturb } }
+			}
+		}
+		
+		effect = {
+			set_character_flag = do_not_disturb
+			hidden_tooltip = { 
+				character_event = { id = proletcult.13 days = 3 } 
+			}
+			if = {
+				limit = {
+					has_dlc = "Reapers"
+				}
+				custom_tooltip = {
+					text = capital_prospers_custom_tooltip
+					hidden_tooltip = {
+						capital_scope = {
+							change_variable = { which = prosperity_value value = 4 }
+						}
+					}
+				}
+			}
+			hidden_tooltip = {
+		    add_character_modifier = {
+			name = aiding_the_harvest_timer
+			duration = 100
+			hidden = yes
+		   }
+		   }		
+		}
+		revoke_allowed = {
+			always = no
+		}
+		ai_will_do = {
+			factor = 1
+			
+			modifier = {
+				factor = 0
+				NOT = {
+					prestige = 200
+				}
+			}
+			modifier = {
+				factor = 0
+				trait = shy
+			}
+		    modifier = {
+				factor = 0
+				trait = proud
+			}
+			modifier = {
+				factor = 2
+				trait = zealous
+			}	
+			modifier = {
+				factor = 1
+				trait = pious
+			}	
+			modifier = {
+				factor = 1
+				trait = diligent
 			}	
 			modifier = {
 				factor = 0
