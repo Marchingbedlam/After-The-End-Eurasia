@@ -457,3 +457,42 @@ decisions = {
 	}
 	
 }
+targetted_decisions = {
+	choose_catholic_branch = {
+		only_playable = yes
+		filter = self
+		ai_target_filter = self
+		ai_check_interval = 60
+		potential = {
+			is_playable = yes
+			religion = catholic
+			NOR = {
+				trait = charismatic_catholic
+				trait = arminian
+				trait = indultist_catholic
+				has_character_flag = mini_catholic_stopper_branch
+			}
+			is_adult = yes
+			prisoner = no
+			NOT = {
+				has_alternate_start_parameter = { key = religion_names value = random }
+			}
+		}
+		
+		allow = {
+			 piety = 200
+			 learning = 10
+		}
+		
+		effect = {
+			piety = -200
+			#long_character_event = { id = eva.110 tooltip = EVTTOOLTIP_EVA_110 }
+			set_character_flag = mini_catholic_stopper_branch
+		}
+		
+		
+		ai_will_do = {
+			factor = 1	
+		}
+	}
+}

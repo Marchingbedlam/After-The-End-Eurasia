@@ -3394,22 +3394,31 @@
 
 1703201={
 	name="Ivan"
-	occluded=yes
 	dynasty=7534223
 	culture=muscovite
-	religion=orthodox
-	disallow_random_traits=yes
+	religion=pravoslavie
+	father=1703246
+	trait="brilliant_strategist"
+	trait="tall"
+	trait="quick"
+	trait="honest"
+	trait="ambitious"
+	trait="gregarious"
+	trait="wroth"
+	trait="charitable"
+	trait="drunkard"
+	trait="strategist"
+	trait="socializer"
+	give_nickname=nick_the_brave
 	2260.1.1={birth=yes}
 	2340.1.1={death=yes}
 }
 
 1703202={
 	name="Ivan"
-	occluded=yes
 	dynasty=7534223
 	culture=muscovite
-	religion=orthodox
-	disallow_random_traits=yes
+	religion=pravoslavie
 	father=1703201
 	2305.1.1={birth=yes}
 	2363.10.19={death=yes}
@@ -3419,7 +3428,7 @@
 	name="Konstantin"
 	dynasty=7534223
 	culture=muscovite
-	religion=orthodox
+	religion=pravoslavie
 	father=1703202
 	trait="brilliant_strategist"
 	trait="attractive"
@@ -3445,7 +3454,7 @@
 	name="Aleksandr"
 	dynasty=7534223
 	culture=muscovite
-	religion=orthodox
+	religion=pravoslavie
 	father=1703202
 	trait="cruel"
 	trait="ambitious"
@@ -3465,7 +3474,7 @@
 	name="Semyon"
 	dynasty=7534223
 	culture=muscovite
-	religion=orthodox
+	religion=pravoslavie
 	father=1703203
 	2367.5.3={birth=yes}
 	2429.7.2={death=yes}
@@ -3475,7 +3484,7 @@
 	name="Anton"
 	dynasty=7534223
 	culture=muscovite
-	religion=orthodox
+	religion=pravoslavie
 	father=1703205
 	2395.11.29={birth=yes}
 	2452.4.14={death=yes}
@@ -3485,7 +3494,7 @@
 	name="Semyon"
 	dynasty=7534223
 	culture=muscovite
-	religion=orthodox
+	religion=pravoslavie
 	father=1703206
 	trait="kind"
 	trait="slow"
@@ -3506,7 +3515,7 @@
 	name="Grigoriy"
 	dynasty=7534224
 	culture=muscovite
-	religion=orthodox
+	religion=pravoslavie
 	trait="brilliant_strategist"
 	trait="strong"
 	trait="tall"
@@ -3523,7 +3532,7 @@
 	name="Ivan"
 	dynasty=7534224
 	culture=muscovite
-	religion=orthodox
+	religion=pravoslavie
 	father=1703208
 	2460.1.1={birth=yes}
 	2492.7.22={
@@ -3537,7 +3546,7 @@
 	name="Konstantin"
 	dynasty=7534224
 	culture=muscovite
-	religion=orthodox
+	religion=pravoslavie
 	father=1703208
 	2464.1.1={birth=yes}
 	2496.4.29={
@@ -3552,7 +3561,7 @@
 	name="Anton"
 	dynasty=7534224
 	culture=muscovite
-	religion=orthodox
+	religion=pravoslavie
 	father=1703209
 	2487.11.12={birth=yes}
 	2500.6.24={
@@ -3586,7 +3595,7 @@
 	name="Konstantin"
 	dynasty=7534224
 	culture=muscovite
-	religion=orthodox
+	religion=pravoslavie
 	father=1703210
 	trait="tough_soldier"
 	trait="hunchback"
@@ -4018,7 +4027,7 @@
 }
 
 1703242={
-	name="Vasiliy"
+	name="Ivan Vasiliy"
 	dynasty=7534142
 	occluded=yes
 	culture=muscovite
@@ -4069,4 +4078,44 @@
 	disallow_random_traits=yes
 	1350.1.1={birth=yes}
     1389.1.1={death=yes}
+}
+
+1703246={
+	name="Sergey"
+	dynasty=7534223
+	culture=muscovite
+	religion=pravoslavie
+	father=1703247
+	2240.1.1={birth=yes}
+	2295.1.1={death=yes}
+}
+
+1703247={
+	name="Alexander"
+	occluded=yes
+	dynasty=7534223
+	culture=muscovite
+	religion=orthodox
+	trait="legendary"
+	disallow_random_traits=yes
+	give_nickname=nick_the_glorious
+	2200.1.1={birth=yes}
+	2250.1.1={death=yes}
+}
+
+1703248={
+	name="Alexander"
+	occluded=yes
+	dynasty=7534274
+	culture=muscovite
+	religion=pravoslavie
+	trait="legendary"
+	disallow_random_traits=yes
+	1874.1.1={birth=yes}
+	1922.1.1={
+	   death={
+	      death_reason=death_battle
+		  killer=1703174
+	   }
+	}
 }

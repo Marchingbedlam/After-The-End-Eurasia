@@ -1095,6 +1095,7 @@
     trait=kind
     trait=gluttonous
     2626.1.1={birth=yes}
+	2647.1.1={add_spouse=1960109}
     2700.1.1={death=yes}
 }
 
@@ -1607,7 +1608,7 @@
     trait=content
     trait=diligent
     trait=just
-    2628.1.1={birth=yes}
+    2634.1.1={birth=yes}
     2700.1.1={death=yes}
 }
 1960085={
@@ -1652,6 +1653,7 @@
     trait=honest
     trait=cynical
     2633.1.1={birth=yes}
+	2652.1.1={add_spouse=1960113}
 	2663.1.1={
 		effect={
 			add_rival=1960054
@@ -2046,4 +2048,107 @@
     trait=honest
     2599.1.1={birth=yes}
     2660.1.1={death=yes}
+}
+
+1960109={
+	name="Durgabai"
+	female=yes
+	culture=marathi
+    religion=masala
+	trait=elusive_shadow
+    trait=attractive
+	trait=deceitful
+	trait=zealous
+    2624.1.1={birth=yes}
+    2700.1.1={death=yes}
+}
+
+1960110={
+	name="Dipak"
+	dynasty=7518000 #Khanna
+	culture=marathi
+    religion=masala
+	trait=amateurish_plotter
+    trait=attractive
+	trait=strong
+	trait=brave
+	trait=ambitious
+	trait=arbitrary
+	father=1960056
+	mother=1960109
+    2648.7.16={birth=yes}
+    2700.1.1={death=yes}
+}
+
+1960111={
+	name="Kamadeva"
+	dynasty=7518000 #Khanna
+	culture=marathi
+    religion=masala
+	trait=twin
+	father=1960056
+	mother=1960109
+    2653.9.26={birth=yes}
+    2700.1.1={death=yes}
+}
+
+1960112={
+	name="Sudha"
+	female=yes
+	dynasty=7518000 #Khanna
+	culture=marathi
+    religion=masala
+	trait=twin
+	father=1960056
+	mother=1960109
+    2653.9.26={birth=yes}
+    2700.1.1={death=yes}
+}
+
+1960113={
+	name="Balaji"
+	culture=marathi
+    religion=masala
+    2621.1.1={birth=yes}
+    2658.7.15={
+	   death={
+	       death_reason=death_murder_unknown_poison
+	   }
+	}
+}
+
+1960114={
+	name="Chhoti"
+	female=yes
+	dynasty=7518003 #Kumari
+	culture=marathi
+    religion=masala
+	mother=1960086
+	father=1960113
+    2653.7.25={birth=yes}
+    2700.1.1={death=yes}
+}
+
+1960115={
+	name="Kamadeva"
+	dynasty=7518003 #Kumari
+	culture=marathi
+    religion=masala
+	mother=1960086
+	father=1960113
+	trait="twin"
+    2658.5.11={birth=yes}
+    2700.1.1={death=yes}
+}
+
+1960116={
+	name="Jatiga"
+	dynasty=7518003 #Kumari
+	culture=marathi
+    religion=masala
+	mother=1960086
+	father=1960113
+	trait="twin"
+    2658.5.11={birth=yes}
+    2700.1.1={death=yes}
 }

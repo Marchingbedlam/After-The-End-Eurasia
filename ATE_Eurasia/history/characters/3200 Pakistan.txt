@@ -343,6 +343,7 @@
     trait=temperate
     trait=just
     trait=content
+	father=3200079
     2616.1.1={birth=yes}
     2700.1.1={death=yes}
 }
@@ -757,4 +758,366 @@
     trait=diligent
     2630.1.1={birth=yes}
     2700.1.1={death=yes}
+}
+
+3200055={
+	name="Ghulam"
+	occluded=yes
+	dynasty=2158119 #Ahmad
+	culture=muhajir
+    religion=ahmadi
+    trait="legendary"
+	disallow_random_traits=yes
+    1835.1.1={birth=yes}
+    1908.1.1={death=yes}
+}
+
+3200056={
+	name="Makhdoom"
+	occluded=yes
+	dynasty=2158119 #Ahmad
+	culture=muhajir
+    religion=ahmadi
+    trait="legendary"
+	disallow_random_traits=yes
+	father=3200055
+    1889.1.1={birth=yes}
+    1965.1.1={death=yes}
+}
+
+3200057={
+	name="Nasir"
+	occluded=yes
+	dynasty=2158119 #Ahmad
+	culture=muhajir
+    religion=ahmadi
+    trait="legendary"
+	disallow_random_traits=yes
+	father=3200056
+    1909.1.1={birth=yes}
+    1982.1.1={death=yes}
+}
+
+3200058={
+	name="Tahir"
+	occluded=yes
+	dynasty=2158119 #Ahmad
+	culture=muhajir
+    religion=ahmadi
+    trait="legendary"
+	disallow_random_traits=yes
+	father=3200056
+    1928.1.1={birth=yes}
+    2000.1.1={death=yes}
+}
+
+3200059={
+	name="Line of Caliph Tahir"
+	occluded=yes
+	dynasty=2158119 #Ahmad
+	culture=muhajir
+    religion=ahmadi
+    trait="legendary"
+	disallow_random_traits=yes
+	father=3200058
+    2000.1.1={birth=yes}
+    2250.1.1={death=yes}
+}
+
+3200060={
+	name="Zaid"
+	dynasty=2158119 #Ahmad
+	culture=muhajir
+    religion=ahmadi
+	trait="tough_soldier"
+	trait="adventurer"
+	trait="one_eyed"
+	trait="brave"
+	trait="gregarious"
+	trait="ambitious"
+	father=3200059
+	give_nickname=nick_the_black
+    2227.5.25={birth=yes}
+    2265.6.16={
+	   death={
+	      death_reason=death_battle
+	   }
+	}
+}
+
+3200061={
+	name="Ghulam"
+	dynasty=2158119 #Ahmad
+	culture=muhajir
+    religion=ahmadi
+	trait="midas_touched"
+	trait="genius"
+	trait="hunchback"
+	trait="content"
+	trait="honest"
+	trait="pious"
+	father=3200060
+    2250.3.11={birth=yes}
+    2307.6.5={death=yes}
+}
+
+3200062={
+	name="Zaid"
+	dynasty=2158119 #Ahmad
+	culture=muhajir
+    religion=ahmadi
+	father=3200061
+	give_nickname=nick_the_old
+    2273.2.4={birth=yes}
+    2339.12.26={death=yes}
+}
+
+3200063={
+	name="Ashraf"
+	dynasty=2158119 #Ahmad
+	culture=muhajir
+    religion=ahmadi
+	father=3200061
+    2280.9.16={birth=yes}
+    2318.9.14={
+	   death={
+	      death_reason=death_accident
+	   }
+	}
+}
+
+3200064={
+	name="Hakim"
+	dynasty=2158119 #Ahmad
+	culture=muhajir
+    religion=ahmadi
+	father=3200063
+	give_nickname=nick_the_great
+    2305.4.3={birth=yes}
+    2368.8.29={death=yes}
+}
+
+3200065={
+	name="Hanif"
+	dynasty=2158119 #Ahmad
+	culture=muhajir
+    religion=ahmadi
+	father=3200064
+    2331.11.25={birth=yes}
+    2386.4.17={death=yes}
+}
+
+3200066={
+	name="Hanif"
+	dynasty=2158119 #Ahmad
+	culture=muhajir
+    religion=ahmadi
+	father=3200065
+	trait="thrifty_clerk"
+	trait="quick"
+	trait="gregarious"
+	trait="ambitious"
+	trait="honest"
+	trait="erudite"
+	trait="sympathy_indian"
+	trait="sympathy_christian"
+    2364.9.26={birth=yes}
+    2390.6.26={
+	   death={
+	      death_reason=death_murder_unknown
+	   }
+	}
+}
+
+3200067={
+	name="Ghulam"
+	dynasty=2158119 #Ahmad
+	culture=muhajir
+    religion=ahmadi
+	father=3200066
+	trait="twin"
+    2385.10.7={birth=yes}
+    2390.6.26={
+	   death={
+	      death_reason=death_murder_unknown
+	   }
+	}
+}
+
+3200068={
+	name="Makhdoom"
+	dynasty=2158119 #Ahmad
+	culture=muhajir
+    religion=ahmadi
+	father=3200066
+	trait="twin"
+    2385.10.7={birth=yes}
+    2390.6.26={
+	   death={
+	      death_reason=death_murder_unknown
+	   }
+	}
+}
+
+3200069={
+	name="Tahir"
+	dynasty=2158119 #Ahmad
+	culture=muhajir
+    religion=ahmadi
+	father=3200065
+	trait="elusive_shadow"
+	trait="strong"
+	trait="deceitful"
+	trait="brave"
+	trait="proud"
+	trait="charitable"
+	trait="zealous"
+    2371.5.14={birth=yes}
+    2432.1.15={death=yes}
+}
+
+3200070={
+	name="Akbar"
+	dynasty=2158119 #Ahmad
+	culture=muhajir
+    religion=ahmadi
+	father=3200069
+    2405.6.27={birth=yes}
+    2454.11.25={death=yes}
+}
+
+3200071={
+	name="Muhammad"
+	dynasty=2158119 #Ahmad
+	culture=muhajir
+    religion=ahmadi
+	father=3200070
+    2437.9.14={birth=yes}
+    2495.2.5={death=yes}
+}
+
+3200072={
+	name="Amir"
+	dynasty=2158119 #Ahmad
+	culture=muhajir
+    religion=ahmadi
+	father=3200071
+	give_nickname=nick_the_old
+    2465.4.26={birth=yes}
+    2557.7.19={death=yes}
+}
+
+3200073={
+	name="Hakim"
+	dynasty=2158119 #Ahmad
+	culture=muhajir
+    religion=ahmadi
+	father=3200072
+    2490.7.16={birth=yes}
+    2554.10.9={death=yes}
+}
+
+3200074={
+	name="Afzal"
+	dynasty=2158119 #Ahmad
+	culture=muhajir
+    religion=ahmadi
+	father=3200072
+	trait="tough_soldier"
+	trait="wroth"
+	trait="brave"
+	trait="shrewd"
+    2494.9.25={birth=yes}
+    2526.7.11={
+	   death={
+	      death_reason=death_execution
+		  killer=1927077
+	   }
+	}
+}
+
+3200075={
+	name="Abdur"
+	dynasty=2158119 #Ahmad
+	culture=muhajir
+    religion=ahmadi
+	father=3200072
+    2503.5.17={birth=yes}
+    2566.8.25={death=yes}
+}
+
+3200076={
+	name="Muzaffar"
+	dynasty=2158119 #Ahmad
+	culture=muhajir
+    religion=ahmadi
+	father=3200075
+    2530.8.26={birth=yes}
+    2571.2.11={
+	   death={
+	      death_reason=death_battle
+		  killer=3200080
+	   }
+	}
+}
+
+3200077={
+	name="Sajjad"
+	dynasty=2158119 #Ahmad
+	culture=muhajir
+    religion=ahmadi
+	father=3200075
+    2536.10.25={birth=yes}
+    2571.2.11={
+	   death={
+	      death_reason=death_murder
+		  killer=3200080
+	   }
+	}
+}
+
+3200078={
+	name="Muzaffar"
+	dynasty=2158119 #Ahmad
+	culture=muhajir
+    religion=ahmadi
+	father=3200077
+	trait="cancer"
+    2558.7.11={birth=yes}
+    2596.2.11={
+	   death={
+	      death_reason=death_trait
+	   }
+	}
+}
+
+3200079={
+	name="Ali"
+	dynasty=2158119 #Ahmad
+	culture=muhajir
+    religion=ahmadi
+	father=3200078
+    2580.5.26={birth=yes}
+    2636.2.11={death=yes}
+}
+
+3200080={
+	name="Kamal"
+	dynasty=2158119 #Ahmad
+	culture=muhajir
+    religion=ahmadi
+	father=3200074
+    2525.5.25={birth=yes}
+    2585.8.11={death=yes}
+}
+
+3200081={
+	name="Javed"
+	dynasty=2158119 #Ahmad
+	culture=muhajir
+    religion=ahmadi
+	father=3200080
+	trait="eunuch"
+    2553.10.25={birth=yes}
+    2612.5.11={death=yes}
 }

@@ -388,12 +388,13 @@ character_event = {
 				10 = { narrative_event = { id = SoA.5028 days = 15 random = 4 } }
 				10 = { character_event = { id = SoA.5029 days = 15 random = 4 } }
 				10 = { character_event = { id = SoA.5030 days = 15 random = 4 } }
-				9 = { character_event = { id = SoA.5031 days = 15 random = 4 } }
-				9 = { character_event = { id = SoA.5032 days = 15 random = 4 } }
-				9 = { narrative_event = { id = SoA.5033 days = 15 random = 4 } }
-				9 = { character_event = { id = SoA.5034 days = 15 random = 4 } }
-				9 = { character_event = { id = SoA.5035 days = 15 random = 4 } }
+				8 = { character_event = { id = SoA.5031 days = 15 random = 4 } }
+				8 = { character_event = { id = SoA.5032 days = 15 random = 4 } }
+				8 = { narrative_event = { id = SoA.5033 days = 15 random = 4 } }
+				8 = { character_event = { id = SoA.5034 days = 15 random = 4 } }
+				8 = { character_event = { id = SoA.5035 days = 15 random = 4 } }
 				5 = { character_event = { id = christian.48 days = 15 random = 4 } }
+				5 = { character_event = { id = christian.56 days = 15 random = 4 } }
 			}
 			
 			if = { #Meeting with Neohellenics
@@ -446,6 +447,7 @@ character_event = {
 				9 = { character_event = { id = SoA.5034 days = 30 random = 2 } }
 				9 = { character_event = { id = SoA.5035 days = 30 random = 2 } }
 				5 = { character_event = { id = christian.48 days = 30 random = 2 } }
+				5 = { character_event = { id = christian.56 days = 30 random = 2 } }
 			}
 			
 			narrative_event = {
@@ -2696,5 +2698,58 @@ character_event = { #Meeting with Folketro
 		name = EVTOPTC_christian_54
 		piety = -50
 		set_secret_religion = folketro
+	}
+}
+
+character_event = {
+	id = christian.56
+	desc = EVTDESC_christian_56
+	picture = GFX_evt_pilgrims_epic_journey
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = EVTOPTA_christian_56
+		character_event = { id = christian.57 }
+	}
+	
+	option = {
+		name = EVTOPTB_christian_56
+		piety=50
+		prestige=-50
+		random_list = {
+		   30 = { add_trait="humble" }
+		   20 = { add_trait="shy" }
+		   50 = { }
+		}
+	}
+}
+
+narrative_event = {
+	id = christian.57
+	title = EVTNAME_christian_57
+	desc = EVTDESC_christian_57
+	picture = GFX_evt_pilgrims_epic_journey
+	
+	is_triggered_only = yes
+	
+	option = { 
+		name = EVTOPTA_christian_57
+		custom_tooltip = { text = christian_57_theory_one }
+	}
+	
+    option = { 
+		name = EVTOPTB_christian_57
+		custom_tooltip = { text = christian_57_theory_two }
+	}
+	
+	option = { 
+		name = EVTOPTC_christian_57
+		custom_tooltip = { text = christian_57_theory_three }
+	}
+	
+	option = { 
+		name = EVTOPTD_christian_57
+		custom_tooltip = { text = christian_57_theory_four }
 	}
 }

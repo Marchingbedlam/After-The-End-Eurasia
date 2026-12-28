@@ -50,7 +50,7 @@ character_event = {
 			limit = { is_catholic_branch = yes }
 
 			character_event = {
-				id = christian.8 # May choose destination
+				id = christian.9 # May choose destination
 				days = 4
 			}
 		}
@@ -2371,6 +2371,12 @@ character_event = {
 				religion = genesian
 			}
             add_trait="genesian_pilgrim"
+		}
+		if = {
+			limit = {
+				OR = { religion = kozachina religion = angelchina } 
+			}
+            add_trait="kozachina_pilgrim"
 		}
 		piety = 30
 	}

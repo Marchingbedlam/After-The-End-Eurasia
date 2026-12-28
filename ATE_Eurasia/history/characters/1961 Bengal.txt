@@ -464,6 +464,7 @@ name="Kamal"
     trait=erudite
     trait=honest
     2614.1.1={birth=yes}
+	2533.1.1={add_spouse=1961081}
     2685.1.1={death=yes}
 }
 
@@ -669,6 +670,9 @@ name="Chingla"
     trait=charitable
     trait=lustful
     2622.1.1={birth=yes}
+	2641.1.1={add_spouse=1961079}
+	2642.1.1={add_spouse=1961080}
+	2659.1.1={add_spouse=1961078}
     2685.1.1={death=yes}
 }
 
@@ -773,6 +777,7 @@ name="Chingla"
     trait=diligent
     trait=charitable
     2625.1.1={birth=yes}
+	2657.1.1={add_spouse=1961075}
     2690.1.1={death=yes}
 	}
 
@@ -1647,3 +1652,282 @@ name="Satyendra"
 }
 
 #Count of Nawada and Gaya
+
+
+
+#Sons and Daughters of Sultan Syed
+
+1961063={
+    name="Muhammad"
+    dynasty=2147926 # Ali Khan
+    culture=vangiya
+    religion=barelvi
+	trait="tough_soldier"
+	trait="wroth"
+	trait="ambitious"
+	trait="brave"
+	trait="shy"
+	trait="drunkard"
+	father=1961025
+	mother=1961079
+	give_nickname=nick_the_drunkard
+    2643.8.15={birth=yes}
+    2685.1.1={death=yes}
+}
+
+1961064={
+    name="Kairo"
+    dynasty=2147926 # Ali Khan
+    culture=vangiya
+    religion=barelvi
+	father=1961025
+	mother=1961079
+    2645.8.15={birth=yes}
+    2685.1.1={death=yes}
+}
+
+1961065={
+    name="Yusuf"
+    dynasty=2147926 # Ali Khan
+    culture=vangiya
+    religion=barelvi
+	trait="detached_priest"
+	trait="humble"
+	trait="kind"
+	trait="gregarious"
+	trait="twin"
+	father=1961025
+	mother=1961080
+    2646.2.16={birth=yes}
+    2685.1.1={death=yes}
+}
+
+1961066={
+    name="Shah"
+    dynasty=2147926 # Ali Khan
+    culture=vangiya
+    religion=barelvi
+	trait="midas_touched"
+	trait="genius"
+	trait="hunchback"
+	trait="patient"
+	trait="ambitious"
+	trait="ruthless"
+	trait="schemer"
+	give_nickname=nick_the_hunchback
+	trait="twin"
+	father=1961025
+	mother=1961080
+    2646.2.16={birth=yes}
+    2685.1.1={death=yes}
+}
+
+1961067={
+    name="Faizur"
+    dynasty=2147926 # Ali Khan
+    culture=vangiya
+    religion=barelvi
+	father=1961025
+	mother=1961079
+    2651.6.25={birth=yes}
+    2685.1.1={death=yes}
+}
+
+1961068={
+    name="Ferdus"
+    dynasty=2147926 # Ali Khan
+    culture=vangiya
+    religion=barelvi
+	father=1961025
+	mother=1961079
+    2655.2.5={birth=yes}
+    2685.1.1={death=yes}
+}
+
+1961069={
+    name="Nur"
+    dynasty=2147926 # Ali Khan
+    culture=vangiya
+    religion=barelvi
+	father=1961025
+	mother=1961079
+    2658.4.16={birth=yes}
+    2685.1.1={death=yes}
+}
+
+1961070={
+    name="Syed"
+    dynasty=2147926 # Ali Khan
+    culture=vangiya
+    religion=barelvi
+	father=1961025
+	mother=1961078
+	trait="strong"
+	trait="mirza"
+    2665.11.15={birth=yes}
+    2685.1.1={death=yes}
+}
+
+1961071={
+    name="Zohra"
+	female=yes
+    dynasty=2147926 # Ali Khan
+    culture=vangiya
+    religion=barelvi
+	father=1961025
+	mother=1961080
+    2644.11.26={birth=yes}
+    2685.1.1={death=yes}
+}
+
+1961072={
+    name="Tahmina"
+	female=yes
+    dynasty=2147926 # Ali Khan
+    culture=vangiya
+    religion=barelvi
+	trait="twin"
+	trait="attractive"
+	trait="kind"
+	father=1961025
+	mother=1961080
+    2646.2.16={birth=yes}
+    2685.1.1={death=yes}
+}
+
+1961073={
+    name="Malika"
+	female=yes
+    dynasty=2147926 # Ali Khan
+    culture=vangiya
+    religion=barelvi
+	father=1961025
+	mother=1961079
+    2650.4.25={birth=yes}
+    2685.1.1={death=yes}
+}
+
+1961074={
+    name="Majida"
+	female=yes
+    dynasty=2147926 # Ali Khan
+    culture=vangiya
+    religion=barelvi
+	father=1961025
+	mother=1961080
+    2657.6.11={birth=yes}
+    2685.1.1={death=yes}
+}
+
+######### Wife of Shah (brother of Syed, Emperor of Bengal)
+
+1961075={
+    name="Salma"
+	female=yes
+    dynasty=2147918 # Husain
+    culture=vangiya
+    religion=barelvi
+    father=1961017
+	mother=1961081
+	trait="sayyid"
+    2636.1.1={birth=yes}
+    2685.1.1={death=yes}
+}
+
+######### Twins of Shah
+
+1961076={
+    name="Kamal"
+    dynasty=2147926 # Ali Khan
+    culture=vangiya
+    religion=barelvi
+    father=1961017
+	trait="twin"
+	trait="mirza"
+	father=1961029
+	mother=1961075
+    2659.1.1={birth=yes}
+    2685.1.1={death=yes}
+}
+
+1961077={
+    name="Zaima"
+	female=yes
+    dynasty=2147926 # Ali Khan
+    culture=vangiya
+    religion=barelvi
+    father=1961017
+	trait="twin"
+	trait="mirza"
+	father=1961029
+	mother=1961075
+    2659.1.1={birth=yes}
+    2685.1.1={death=yes}
+}
+
+###### Wifes of Sultan Syed
+
+1961078={
+    name="Zaima"
+	female=yes
+    dynasty=2147918 # Husain
+    culture=vangiya
+    religion=barelvi
+	trait="attractive"
+	trait="ruthless"
+	trait="deceitful"
+	trait="ambitious"
+	trait="proud"
+	trait="patient"
+	trait="twin"
+	trait="sayyid"
+    father=1961017
+	mother=1961081
+    2640.1.1={birth=yes}
+    2685.1.1={death=yes}
+}
+
+1961079={
+    name="Bernadet"
+	female=yes
+    culture=mizo
+    religion=kohhran_thianghlim
+	trait="attractive"
+	trait="patient"
+	trait="humble"
+	trait="content"
+    2621.1.1={birth=yes}
+    2685.1.1={death=yes}
+}
+
+1961080={
+    name="Kakanvati"
+	female=yes
+    culture=kurukh
+	religion=barelvi
+    secret_religion=sarnaist
+    2622.1.1={birth=yes}
+    2685.1.1={death=yes}
+}
+
+1961081={
+    name="Kakanvati"
+	female=yes
+    culture=kurukh
+	religion=barelvi
+    secret_religion=sarnaist
+    2609.1.1={birth=yes}
+    2685.1.1={death=yes}
+}
+
+1961082={
+    name="Kamal"
+    dynasty=2147918 # Husain
+    culture=vangiya
+    religion=barelvi
+	trait="sayyid"
+    father=1961017
+	mother=1961081
+    2645.1.1={birth=yes}
+    2685.1.1={death=yes}
+}

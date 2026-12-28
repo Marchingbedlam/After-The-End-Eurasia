@@ -1564,6 +1564,13 @@ spriteTypes = {
 		norefcount = yes
 		effectFile = "gfx/FX/buttonstate.lua"
 	}
+	spriteType = {
+		name = "GFX_trait_kozachina_pilgrim"
+		texturefile = "gfx/traits/kozachina_pilgrim.tga"
+		noOfFrames = 1
+		norefcount = yes
+		effectFile = "gfx/FX/buttonstate.lua"
+	}
 	
 	#Ambitions
 	spriteType = {
@@ -1941,7 +1948,7 @@ spriteTypes = {
 	}
 	spriteType = {
 		name = "GFX_celebrate_dziady"
-		texturefile = "gfx\\interface\\decision_genesian.dds"
+		texturefile = "gfx\\interface\\decision_icon_celebrate_dziady.dds"
 	}
 	spriteType = {
 		name = "GFX_choose_genesian_branch"
@@ -1949,11 +1956,11 @@ spriteTypes = {
 	}
 	spriteType = {
 		name = "GFX_go_to_genesian_pilgrimage"
-		texturefile = "gfx\\interface\\decision_genesian.dds"
+		texturefile = "gfx\\interface\\decision_icon_genesian_pilgrimage.dds"
 	}
 	spriteType = {
 		name = "GFX_read_bards"
-		texturefile = "gfx\\interface\\decision_genesian.dds"
+		texturefile = "gfx\\interface\\decision_icon_write_theory_paper.dds"
 	}
 	spriteType = {
 		name = "GFX_celebrate_st_patricks_day"
@@ -1998,5 +2005,9 @@ spriteTypes = {
 	spriteType = {
 		name = "GFX_celebrate_halloween"
 		texturefile = "gfx\\interface\\decision_icon_halloween.dds"
+	}
+	spriteType = {
+		name = "GFX_vision_quest"
+		texturefile = "gfx\\interface\\decision_icon_visionquest.dds"
 	}
 }

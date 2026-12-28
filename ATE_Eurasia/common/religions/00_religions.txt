@@ -1370,6 +1370,7 @@ christian = {
 		intermarry = apparitionist
 		intermarry = penitant
 		intermarry = sun_king_cultist
+		intermarry = chevalier
 		intermarry = reformed
 		intermarry = iconoclast
 		intermarry = lutheran
@@ -2351,6 +2352,7 @@ christian = {
 		intermarry = fornsed
 		intermarry = nysed
 		intermarry = sun_king_cultist 
+		intermarry = chevalier
 		intermarry = quinto
 		intermarry = orthodox
 		intermarry = oldcalendarist
@@ -2918,6 +2920,7 @@ vernacular = {
 		intermarry = fornsed
 		intermarry = nysed
 		intermarry = sun_king_cultist 
+		intermarry = chevalier
 		intermarry = quinto
 		intermarry = lutheran
 	}
@@ -2968,6 +2971,7 @@ vernacular = {
 		intermarry = folketro
 		intermarry = lutheran 
 		intermarry = sun_king_cultist 
+		intermarry = chevalier
 		intermarry = quinto
 	}
 	
@@ -3013,6 +3017,7 @@ vernacular = {
 		intermarry = folketro 
 		intermarry = fornsed 
 		intermarry = sun_king_cultist 
+		intermarry = chevalier
 		intermarry = quinto
 		intermarry = sjotru
 		intermarry = sjotru_reformed
@@ -3051,6 +3056,7 @@ vernacular = {
 		intermarry = fornsed
 		intermarry = nysed
 		intermarry = sun_king_cultist
+		intermarry = chevalier
 		intermarry = angelchina
 		intermarry = kozachina
 		intermarry = glorian
@@ -3071,10 +3077,10 @@ vernacular = {
 			GOD_ARKHISTRATEG GOD_IISUS_NAZARIY GOD_THEOTOKOS GOD_SVYATIYE_JOHN GOD_SVYATIYE_GEORGE GOD_SVYATIYE_DEMETRIUS
 		}
 		evil_god_names = {
-			GOD_THE_DECIEVER
+			GOD_THE_DECIEVER THE_GREAT_ENEMY DEVIL_RUSSIAN
 		}
 		
-		scripture_name = THE_REPLY
+		scripture_name = BIBLE_KOZACHINA
 		priest_title = PRIEST
 		priests_can_marry = yes
 		
@@ -3117,10 +3123,10 @@ vernacular = {
 			GOD_ARKHISTRATEG GOD_IISUS_NAZARIY GOD_THEOTOKOS GOD_SVYATIYE_JOHN GOD_SVYATIYE_GEORGE GOD_SVYATIYE_DEMETRIUS
 		}
 		evil_god_names = {
-			GOD_THE_DECIEVER
+			GOD_THE_DECIEVER THE_GREAT_ENEMY DEVIL_RUSSIAN
 		}
 		
-		scripture_name = THE_REPLY
+		scripture_name = BIBLE_KOZACHINA
 		priest_title = PRIEST
 		priests_can_marry = yes
 		
@@ -3231,6 +3237,7 @@ vernacular = {
 		religious_clothing_priest = 1
 		intermarry = folketro
 		intermarry = sun_king_cultist 
+		intermarry = chevalier
 		intermarry = quinto
 		intermarry = fornsed
 		intermarry = nysed
@@ -4831,7 +4838,7 @@ old_world_cultist_group = {
 		allow_rivermovement = yes
 		can_grant_claim = yes
 		can_grant_divorce = no
-		can_have_antipopes = yes
+		can_have_antipopes = no
 		investiture = no
 		
 		religious_clothing_head = 19

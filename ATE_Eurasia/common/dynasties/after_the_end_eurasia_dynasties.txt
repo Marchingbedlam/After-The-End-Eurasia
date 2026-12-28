@@ -11657,7 +11657,7 @@ coat_of_arms = {
 1956137 = { name = "Zizi" culture = moroccan }
 1956138 = { name = "Ghouirgate" culture = moroccan }
 1956139 = { name = "al-Shaykhi" culture = moroccan }
-1956140 = { name = "Umayyad" culture = moroccan religion = nondescript_muslim  used_for_random = no }
+1956140 = { name = "Umayyad" culture = moroccan  used_for_random = no }
 
 19650000 = { name = "Thulusdhoo" culture = maldivian used_for_random = no
 	coat_of_arms = { 
@@ -51956,8 +51956,8 @@ coat_of_arms = {
 	religion = proletcult
 	used_for_random = no
 }
-7534246 = { name = "Abbasid" culture = moroccan religion = nondescript_muslim used_for_random = no }
-7534247 = { name = "Rashidun" culture = moroccan religion = nondescript_muslim  used_for_random = no }
+7534246 = { name = "Abbasid" culture = moroccan used_for_random = no }
+7534247 = { name = "Rashidun" culture = moroccan used_for_random = no }
 7534248 = { 
     name = "Byron" 
     culture = greek
@@ -52227,3 +52227,22 @@ coat_of_arms = {
 			color = 0
 		}
 	}
+}
+7534274 = { 
+    name = "Kolchak"
+    culture = muscovite
+	religion = pravoslavie
+	used_for_random = no
+	coat_of_arms = {
+		religion = nondescript_christian
+		template = 0
+		layer = {
+			texture = 2
+			texture_internal = 79
+			emblem = 0
+			color = 0
+			color = 0
+			color = 0
+		}
+	}
+}

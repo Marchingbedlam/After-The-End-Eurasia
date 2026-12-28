@@ -579,6 +579,7 @@ character_event = {
 		trigger = {
 			NOR = {
 				has_character_flag = flag_duel_no_backsies
+				has_character_flag = defending_his_hetmanate
 
 				# If set-up failed spectacularly, and it's a case of MP, the player leader will be unable to turn down the duel just for the hell of it
 				event_target:duel_target = { character = event_target:hero_character }

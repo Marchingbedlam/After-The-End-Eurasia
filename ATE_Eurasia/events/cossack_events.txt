@@ -4,7 +4,7 @@
 #	x cossack.4 : Saint Branch                           			#
 #	x cossack.5 - cossack.7 : Pilgrimage Main Events                #
 #	x cossack.8 - cossack.10 : Unique Places Events                 #
-#	x cossack.11 - cossack.X : Pilgrimage Random Events                #
+#	x cossack.11 - cossack.32 : Pilgrimage Random Events             #
 ##################################################################### 
 namespace = cossack
 
@@ -59,7 +59,7 @@ character_event = {
 	
 	option = {
 		name = EVTOPTA_COSSACK_4
-		add_trait="kozachina_st_john"
+		add_trait="kozachina_st_george"
 	}
 	
 	option = {
@@ -69,7 +69,7 @@ character_event = {
 	
 	option = {
 		name = EVTOPTC_COSSACK_4
-		add_trait="kozachina_st_george"
+		add_trait="kozachina_st_john"
 	}
 }
 
@@ -145,25 +145,26 @@ narrative_event = { #Go to pilgrimage
 				10 = { character_event = { id = cossack.11 days = 12 random = 4 } }
 				10 = { character_event = { id = cossack.12 days = 12 random = 4 } }
 				10 = { character_event = { id = cossack.17 days = 12 random = 4 } }
-				10 = { character_event = { id = SoA.5029 days = 12 random = 4 } }
-				10 = { character_event = { id = SoA.5030 days = 12 random = 4 } }
-				10 = { character_event = { id = SoA.5031 days = 12 random = 4 } }
-				10 = { character_event = { id = SoA.5032 days = 12 random = 4 } }
-				10 = { character_event = { id = SoA.5033 days = 12 random = 4 } }
-				10 = { character_event = { id = SoA.5034 days = 12 random = 4 } }
-				10 = { character_event = { id = SoA.5035 days = 12 random = 4 } }
+				10 = { character_event = { id = cossack.21 days = 12 random = 4 } }
+				10 = { character_event = { id = cossack.24 days = 12 random = 4 } }
+				10 = { character_event = { id = cossack.25 days = 12 random = 4 } }
+				10 = { character_event = { id = cossack.27 days = 12 random = 4 } }
+				10 = { character_event = { id = cossack.28 days = 12 random = 4 } }
+				10 = { character_event = { id = cossack.29 days = 12 random = 4 } }
+				10 = { character_event = { id = cossack.31 days = 12 random = 4 } }
 			}
 			random_list = {
 				10 = { character_event = { id = cossack.11 days = 25 random = 4 } }
 				10 = { character_event = { id = cossack.12 days = 25 random = 4 } }
 				10 = { character_event = { id = cossack.17 days = 25 random = 4 } }
-				10 = { character_event = { id = SoA.5029 days = 25 random = 4 } }
-				10 = { character_event = { id = SoA.5030 days = 25 random = 4 } }
-				10 = { character_event = { id = SoA.5031 days = 25 random = 4 } }
-				10 = { character_event = { id = SoA.5032 days = 25 random = 4 } }
-				10 = { character_event = { id = SoA.5033 days = 25 random = 4 } }
-				10 = { character_event = { id = SoA.5034 days = 25 random = 4 } }
-				10 = { character_event = { id = SoA.5035 days = 25 random = 4 } }
+				10 = { character_event = { id = cossack.21 days = 25 random = 4 } }
+				10 = { character_event = { id = cossack.24 days = 25 random = 4 } }
+				10 = { character_event = { id = cossack.25 days = 25 random = 4 } }
+				10 = { character_event = { id = cossack.27 days = 25 random = 4 } }
+				10 = { character_event = { id = cossack.28 days = 25 random = 4 } }
+				10 = { character_event = { id = cossack.29 days = 25 random = 4 } }
+				5 = { character_event = { id = cossack.31 days = 25 random = 4 } }
+				5 = { character_event = { id = cossack.31 days = 25 random = 4 } }
 			}
 		}
 	}
@@ -188,8 +189,8 @@ narrative_event = { #Welcome
 	}
 	desc = {
 		text = EVTDESC_COSSACK_7_KYIV
-		picture = GFX_evt_kyiv
-		trigger = {
+		picture = GFX_evt_istanbul
+		trigger = { 
 			has_character_flag = go_to_kyiv_kozachina
 		}
 	}
@@ -199,23 +200,23 @@ narrative_event = { #Welcome
 	option = { 
 		name = EVTOPTA_COSSACK_7
 		hidden_tooltip = { 
-		    character_event = { id = SoA.5055 days = 7 }
-		    if = {
-		         limit = { has_character_flag = go_to_constantinopole_kozachina NOT = { trait = "kozachina_st_george } }
-		         character_event = { id = cossack.8 days = 1 }
-		    }
-		    if = {
-		         limit = { has_character_flag = go_to_zaporizhzhia_kozachina }
-		         character_event = { id = cossack.10 days = 1 }
-		    }
-		    if = {
-		         limit = { has_character_flag = go_to_kyiv_kozachina }
-		         character_event = { id = cossack.9 days = 1 }
-		    }
-			clr_character_flag = go_to_constantinopole_kozachina
-		    clr_character_flag= go_to_zaporizhzhia_kozachina
-		    clr_character_flag = go_to_kyiv_kozachina
+		   if = {
+		       limit =  { has_character_flag = go_to_constantinopole_kozachina }
+			   character_event = { id = cossack.8 days = 3 } 
+		   }
+		   if = {
+		       limit =  { has_character_flag = go_to_kyiv_kozachina }
+			   character_event = { id = cossack.9 days = 3 } 
+		   }
+		   if = {
+		       limit =  { has_character_flag = go_to_zaporizhzhia_kozachina }
+			   character_event = { id = cossack.10 days = 3 } 
+		   }
+		   character_event = { id = SoA.5055 days = 7 } 
 		}
+		clr_character_flag = go_to_constantinopole_kozachina
+		clr_character_flag = go_to_kyiv_kozachina
+		clr_character_flag = go_to_zaporizhzhia_kozachina
 	}
 }
 
@@ -384,7 +385,7 @@ character_event = {
 	}
 	
 	option = { 
-		name = EVTOPTA_COSSACK_12
+		name = EVTOPTB_COSSACK_12
 		piety = 50
 	}
 }
@@ -500,7 +501,6 @@ character_event = {
 		create_character = {
 			culture = ROOT
 			religion = ROOT
-			female = yes
 			dynasty = NONE
 			age = 50
 			trait = kozachina_st_john
@@ -512,8 +512,9 @@ character_event = {
 			random_traits = yes
 		}
 		new_character = {
-		   add_friend = ROOT
+		    save_event_target_as = monk_friend
 		}
+		add_friend = event_target:monk_friend
 	}
 }
 
@@ -599,10 +600,17 @@ narrative_event = {
 
 	option = { #Nice Story
 		name = EVTOPTA_COSSACK_22
+		piety = 50
+		random_list={
+		   20 = { add_trait="patient" }
+		   80 = { }
+		}
 	}
 	
 	option = { #Stupid Story
 		name = EVTOPTB_COSSACK_22
+		piety = -25
+		prestige = 25
 	}
 }
 
@@ -615,9 +623,484 @@ narrative_event = {
 
 	option = { #Nice Story about Good Man
 		name = EVTOPTA_COSSACK_23
+		piety = 50
+		random_list={
+		   20 = { add_trait="honorable" }
+		   10 = { add_trait="chaste" }
+		   70 = { }
+		}
 	}
 	
 	option = { #Stupid Story
-		name = EVTOPTA_COSSACK_23
+		name = EVTOPTB_COSSACK_23
+		piety = -25
+		prestige = 25
+	}
+}
+
+character_event = {
+	id = cossack.24
+	desc = EVTDESC_COSSACK_24
+	picture = GFX_evt_kozachina_pilgrimage
+	is_triggered_only = yes
+	
+	option = { #Work and Donate
+		name = EVTOPTA_COSSACK_24
+		wealth=-20
+		piety=100
+		prestige=-50
+		random_list = {
+		    50 = { add_trait="charitable" }
+			50 = { }
+		}
+		random_list = {
+		    30 = { add_trait="diligent" }
+			20 = { add_trait="humble" }
+			50 = { }
+		}
+		random_list = {
+		    20 = { add_trait="wounded" }
+			80 = { }
+		}
+	}
+	
+	option = { #Work together
+		name = EVTOPTB_COSSACK_24
+		piety=50
+		prestige=-50
+		random_list = {
+		    30 = { add_trait="diligent" }
+			20 = { add_trait="humble" }
+			50 = { }
+		}
+		random_list = {
+		    20 = { add_trait="wounded" }
+			80 = { }
+		}
+	}
+	
+	option = { #Donate
+		name = EVTOPTC_COSSACK_24
+		wealth=-20
+		piety=50
+		random_list = {
+		    50 = { add_trait="charitable" }
+			50 = { }
+		}
+	}
+	
+	option = { #Nothing
+		name = EVTOPTD_COSSACK_24
+		piety=-50
+		random_list = {
+		   30 = { add_trait="slothful" }
+		   30 = { add_trait="greedy" }
+		   30 = { add_trait="selfish" }
+		   10 = { }
+		}
+	}
+}
+
+character_event = {
+	id = cossack.25
+	desc = EVTDESC_COSSACK_25
+	picture = GFX_evt_kozachina_pilgrimage
+	is_triggered_only = yes
+	
+	option = {
+		name = EVTOPTA_COSSACK_25
+		wealth=-10
+		random_list = {
+		    10 = { add_trait="trusting" }
+			35 = { add_trait="brave" }
+			55 = { }
+		}
+		narrative_event = { id = cossack.26 }
+	}
+	
+	option = { 
+		name = EVTOPTB_COSSACK_25
+		prestige=50
+	}
+}
+
+narrative_event = {
+	id = cossack.26
+	title = EVTTITLE_COSSACK_26
+	desc = EVTDESC_COSSACK_26
+	picture = GFX_evt_kozachina_pilgrimage
+	is_triggered_only = yes
+
+	option = {
+		name = EVTOPTA_COSSACK_26
+		piety = 100
+		random_list = {
+		   10 = { death = { death_reason = death_health } }
+		   10 = { add_trait="lunatic" }
+		   10 = { add_trait="drunkard" }
+		   35 = { add_trait="zealous" }
+		   15 = { add_trait="pious" }
+		   15 = { add_trait="brave" }
+		}
+	}
+}
+
+character_event = {
+	id = cossack.27
+	desc = EVTDESC_COSSACK_27
+	picture = GFX_evt_kozachina_pilgrimage
+	is_triggered_only = yes
+
+	option = {
+		name = EVTOPTA_COSSACK_27
+		prestige = 100
+		change_martial = 1
+		random_list = {
+		   10 = { death = { death_reason = death_missing } }
+		   45 = { add_trait="maimed" }
+		   45 = { }
+		}
+	}
+	
+	option = {
+		name = EVTOPTB_COSSACK_27
+		prestige = -50
+		random_list = {
+		  30 = { add_trait="craven" }
+		  70 = { }
+		}
+	}
+}
+
+character_event = {
+	id = cossack.28
+	desc = EVTDESC_COSSACK_28
+	picture = GFX_evt_kozachina_pilgrimage
+	is_triggered_only = yes
+
+	option = {
+		name = EVTOPTA_COSSACK_28
+		wealth = -20
+		random_list = {
+		    50 = { wealth = 40 prestige = 50 }
+			50 = { prestige = -50 }
+		}
+	}
+	
+	option = {
+		name = EVTOPTB_COSSACK_28
+		wealth = -10
+		random_list = {
+		    50 = { wealth = 20 prestige = 25 }
+			50 = { prestige = -25 }
+		}
+	}
+	
+	option = {
+		name = EVTOPTC_COSSACK_28
+		wealth = -5
+		random_list = {
+		    50 = { wealth = 10 prestige = 15 }
+			50 = { prestige = -15 }
+		}
+	}
+	
+    option = {
+		name = EVTOPTD_COSSACK_28
+		piety = 50
+		random_list = {
+		   30 = { add_trait="temperate" }
+		   5 = { add_trait="shy" }
+		   5 = { add_trait="pious" }
+		   60 = { }
+		}
+	}
+}
+
+character_event = {
+	id = cossack.29
+	desc = EVTDESC_COSSACK_29
+	picture = GFX_evt_kozachina_pilgrimage
+	is_triggered_only = yes
+
+	option = {
+		name = EVTOPTA_COSSACK_29
+		wealth = -10
+		piety=25
+	}
+	
+	option = {
+		name = EVTOPTB_COSSACK_29
+		wealth=-25
+		piety=50
+	}
+	
+	option = { #Adopt
+		name = EVTOPTC_COSSACK_29
+		trigger = { is_female = no } 
+		wealth=-30
+		piety=50
+		character_event = { id = cossack.30 }
+	}
+	
+	option = { #Nothing
+		name = EVTOPTD_COSSACK_29
+		piety=-50
+		add_trait="greedy"
+	}
+}
+
+character_event = {
+	id = cossack.30
+	desc = EVTDESC_COSSACK_30
+	picture = GFX_evt_kozachina_pilgrimage
+	is_triggered_only = yes
+
+	option = { #Marry and adopt
+		name = EVTOPTA_COSSACK_30
+		trigger = { is_married = no } 
+		create_character = {
+			culture = ROOT
+			religion = ROOT
+			female = yes
+			age = 30
+			trait = attractive
+			trait = kozachina_st_john
+			random_traits = yes
+		}
+		new_character = {
+		    save_event_target_as = mother_of_child
+		    add_spouse = ROOT
+		    add_lover = ROOT
+		}
+		hidden_tooltip = {
+		  random_list = {
+		    50 = { #Male
+			   	create_character = {
+			         culture = ROOT
+			         religion = ROOT
+			         female = no
+			         age = 3
+		         }
+		         new_character = {
+				      set_dynasty = ROOT
+					  set_father = ROOT
+		              set_mother = event_target:mother_of_children
+					  trait="adopted"
+		         }
+			}
+		    50 = { #Female
+			   	create_character = {
+			         culture = ROOT
+			         religion = ROOT
+			         female = yes
+			         age = 3
+		         }
+		         new_character = {
+				      set_dynasty = ROOT
+					  set_father = ROOT
+		              set_mother = event_target:mother_of_children
+					  trait="adopted"
+		         }
+			}
+		  }
+		}
+	}
+	
+	option = { #Marry and recognise as your own
+		name = EVTOPTB_COSSACK_30
+		trigger = { is_married = no } 
+		create_character = {
+			culture = ROOT
+			religion = ROOT
+			female = yes
+			age = 30
+			trait = attractive
+			trait = kozachina_st_john
+			random_traits = yes
+		}
+		new_character = {
+		    save_event_target_as = mother_of_child
+		    add_spouse = ROOT
+		    add_lover = ROOT
+		}
+		hidden_tooltip = {
+		  random_list = {
+		    50 = { #Male
+			   	create_character = {
+			         culture = ROOT
+			         religion = ROOT
+			         female = no
+			         age = 3
+		         }
+		         new_character = {
+				      set_dynasty = ROOT
+					  set_father = ROOT
+		              set_mother = event_target:mother_of_children
+		         }
+			}
+		    50 = { #Female
+			   	create_character = {
+			         culture = ROOT
+			         religion = ROOT
+			         female = yes
+			         age = 3
+		         }
+		         new_character = {
+				      set_dynasty = ROOT
+					  set_father = ROOT
+		              set_mother = event_target:mother_of_children
+		         }
+			}
+		  }
+		}
+	}
+	
+	option = { #Adopt as your own
+		name = EVTOPTC_COSSACK_30
+		piety=25
+		prestige=-25
+		create_character = {
+			culture = ROOT
+			religion = ROOT
+			female = yes
+			age = 30
+			trait = attractive
+			trait = kozachina_st_john
+			random_traits = yes
+		}
+		new_character = {
+		    save_event_target_as = mother_of_child
+		}
+		hidden_tooltip = {
+		  random_list = {
+		    50 = { #Male
+			   	create_character = {
+			         culture = ROOT
+			         religion = ROOT
+			         female = no
+			         age = 3
+		         }
+		         new_character = {
+				      set_dynasty = ROOT
+					  set_father = ROOT
+		              set_mother = event_target:mother_of_children
+					  trait="adopted"
+		         }
+			}
+		    50 = { #Female
+			   	create_character = {
+			         culture = ROOT
+			         religion = ROOT
+			         female = yes
+			         age = 3
+		         }
+		         new_character = {
+				      set_dynasty = ROOT
+					  set_father = ROOT
+		              set_mother = event_target:mother_of_children
+					  trait="adopted"
+		         }
+			}
+		  }
+		}
+	}
+	
+	option = { #Adopt as your own bastard
+		name = EVTOPTD_COSSACK_30
+		piety=-50
+		prestige=50
+		any_spouse = {
+			opinion = {
+				name = opinion_unfaithful_husband
+				who = ROOT
+				years = 10
+			}
+		}
+		create_character = {
+			culture = ROOT
+			religion = ROOT
+			female = yes
+			age = 30
+			trait = attractive
+			trait = kozachina_st_john
+			random_traits = yes
+		}
+		new_character = {
+		    save_event_target_as = mother_of_child
+		}
+		hidden_tooltip = {
+		  random_list = {
+		    50 = { #Male
+			   	create_character = {
+			         culture = ROOT
+			         religion = ROOT
+			         female = no
+			         age = 3
+		         }
+		         new_character = {
+				      set_dynasty = ROOT
+					  set_father = ROOT
+		              set_mother = event_target:mother_of_children
+					  trait="bastard"
+		         }
+			}
+		    50 = { #Female
+			   	create_character = {
+			         culture = ROOT
+			         religion = ROOT
+			         female = yes
+			         age = 3
+		         }
+		         new_character = {
+				      set_dynasty = ROOT
+					  set_father = ROOT
+		              set_mother = event_target:mother_of_children
+					  trait="bastard"
+		         }
+			}
+		  }
+		}
+	}
+}
+
+character_event = {
+	id = cossack.31
+	desc = EVTDESC_COSSACK_31
+	picture = GFX_evt_kozachina_pilgrimage
+	is_triggered_only = yes
+
+	option = {
+		name = EVTOPTA_COSSACK_31
+		prestige=50
+		random_list = {
+		   30 = { add_trait="brave" }
+		   20 = { add_trait="ambitious" }
+		   20 = { add_trait="groomed" }
+		   30 = { }
+		}
+	}
+	
+	option = {
+		name = EVTOPTB_COSSACK_31
+		pieyt=50
+		random_list = {
+		   30 = { add_trait="pious" }
+		   20 = { add_trait="humble" }
+		   20 = { add_trait="honorable" }
+		   30 = { }
+		}
+	}
+}
+
+character_event = {
+	id = cossack.32
+	desc = EVTDESC_COSSACK_32
+	picture = GFX_evt_kozachina_pilgrimage
+	is_triggered_only = yes
+
+	option = {
+		name = EVTOPTA_COSSACK_32
+		death = { death_reason = death_murder }
 	}
 }

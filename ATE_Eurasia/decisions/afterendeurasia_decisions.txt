@@ -1851,8 +1851,6 @@ decisions = {
 			OR = {
 				religion = thelema
 				religion = glorian
-				religion = valinorist
-				religion = nysed
 				culture_group = britannic
 				culture = irish
 				culture = highlander
@@ -1932,8 +1930,6 @@ decisions = {
 			    OR = {
 				  religion = thelema
 				  religion = glorian
-				  religion = valinorist
-				  religion = nysed
 				}
 			}	
 			modifier = {
@@ -1942,8 +1938,6 @@ decisions = {
 				NOR = {
 				  religion = thelema
 				  religion = glorian
-				  religion = valinorist
-				  religion = nysed
 				}
 			}	
 			modifier = {
@@ -1972,6 +1966,115 @@ decisions = {
 					}
 				}
 			}
+		}
+	}
+	
+	vision_quest = {
+		is_high_prio = yes
+		only_playable = yes
+		
+		potential = {
+			NOT = {
+				has_alternate_start_parameter = { key = religion_names value = random }
+			}
+			is_ruler = yes
+			age = 16
+			NOT = { age = 50 }
+			prisoner = no
+			NOT = { is_incapable = yes }
+			NOT = { has_character_modifier = on_vision_quest }
+			NOT = { has_character_flag = done_vision_quest }
+			OR = {
+				religion = rastafarian
+				religion = thelema
+				religion = nazari
+				religion = dvoeverie
+				religion = neohellenic
+				religion = allatist
+				religion = tolstoyist
+				religion = masala
+				religion = vieja_gloria
+				religion = vieja_gloria_reformed
+				AND = {
+					religion = genesian
+					trait="genesian_cult_of_nature"
+				} 
+			}
+		}
+		allow = {
+			war = no
+		}
+		effect = {
+			add_character_modifier = { name = on_vision_quest duration = -1 } 
+			hidden_tooltip = {
+				# christians and pseudo-christians
+				if = {
+					limit = {
+						religion = dvoeverie
+						religion = neohellenic
+						religion = tolstoyist
+					}
+					narrative_event = { id = vision.1 }
+				}
+	
+				# arabic religions
+				if = {
+					limit = {
+						religion = nazari
+						religion = allatist
+					}
+					narrative_event = { id = vision.2 }
+				}
+	
+				# afro_syncretic and indian religions
+				if = {
+					limit = {
+						religion = rastafarian
+						religion = masala
+					}
+					narrative_event = { id = vision.3 }
+				}
+	
+				# Pagans
+				if = {
+					limit = {
+						OR = {
+						     religion = vieja_gloria
+							 religion = vieja_gloria_reformed
+							 AND = {
+							     religion = genesian
+								 trait="genesian_cult_of_nature"
+							 } 
+						}
+					}
+					narrative_event = { id = vision.4 }
+				}
+	
+				character_event = { id = vision.10 days = 2 }
+				character_event = { id = vision.11 days = 9 random = 6 }
+			}
+			if = {
+				limit = {
+					has_dlc = "Reapers"
+				}
+				custom_tooltip = {
+					text = capital_prospers_custom_tooltip
+					hidden_tooltip = {
+						capital_scope = {
+							change_variable = { which = prosperity_value value = 8 }
+						}
+					}
+				}
+			}
+		}
+		
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 0.05 }
+			modifier = { factor = 2.5 trait = zealous }
+			modifier = { factor = 1.5 trait = brave }
+			modifier = { factor = 0.7 trait = craven }
+			modifier = { factor = 0.5 trait = cynical }
 		}
 	}
 }

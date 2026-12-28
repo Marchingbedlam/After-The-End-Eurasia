@@ -1777,7 +1777,6 @@
 	dynasty=7534260 #Companys
 	culture=catalan
 	religion=catholic
-	father=1713115
 	2558.5.19={birth=yes}
 	2625.9.4={death=yes}
 }
@@ -1799,4 +1798,30 @@
 		effect={give_minor_title=title_cardinal}
 	}
 	2700.1.1={death=yes}
+}
+
+1713115={
+	name="Miguel"
+	dynasty=2024263
+	culture=portuguese
+	religion=catholic
+	martial=5
+	diplomacy=5
+	stewardship=8
+	intrigue=8
+	learning=8
+	father=1992906
+	trait="brilliant_strategist"
+	trait="sympathy_judaism"
+	trait="tall"
+	trait="ambitious"
+	trait="shy"
+	trait="brave"
+	trait="pious"
+	trait="patient"
+	trait="chaste"
+	trait="erudite"
+	disallow_random_traits=yes
+	2143.1.1={birth=yes}
+	2191.5.17={death=yes}
 }

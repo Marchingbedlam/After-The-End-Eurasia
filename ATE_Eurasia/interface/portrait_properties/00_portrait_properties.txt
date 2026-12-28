@@ -441,7 +441,11 @@
 		factor = 100
 
 		trigger = {
-			religion_group = muslim
+		    OR = {
+			   religion_group = muslim
+			   religion_group = islamosyncretic
+			   religion = allatist
+			}
 
 			OR = {
 				is_theocracy = yes
