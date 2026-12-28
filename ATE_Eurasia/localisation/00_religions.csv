@@ -335,6 +335,22 @@ ruist;Ruist;;;;;;;;;;;;;x
 ruist_DESC;Ruism, also called Confucianism, is the guiding philosophy of China and one of the oldest religions in the world. While often considered simply a philosophy, it has acquired ritual elements over its long history and incorporates the worship of a diverse pantheon. The core of this religion is the relationship of the individual to his family and his nation, as well as the relationship of him to heaven.;;;;;;;;;;;;;x
 taoist;Daoist;;;;;;;;;;;;;x
 taoist_DESC;Daoism is an ancient religion said to be based on the writings of Laozi, the wise master. Daoist practice involves the worship of deities and the practice of inner and outer alchemy as well as meditations to achieve a state called Wu Wei, effortless exertion to move with the monistic force of Dao.;;;;;;;;;;;;;x
+temple_baron_eastern;Disciple;;;;;;;;;;;;;x
+temple_baron_female_eastern;Disciple;;;;;;;;;;;;;x
+temple_count_eastern;Disciple;;;;;;;;;;;;;x
+temple_count_female_eastern;Disciple;;;;;;;;;;;;;x
+temple_duke_eastern;Master;;;;;;;;;;;;;x
+temple_duke_female_eastern;Master;;;;;;;;;;;;;x
+temple_king_eastern;Master;;;;;;;;;;;;;x
+temple_king_female_eastern;Master;;;;;;;;;;;;;x
+temple_emperor_eastern;Abbot;;;;;;;;;;;;;x
+temple_emperor_female_eastern;Abbess;;;;;;;;;;;;;x
+temple_barony_of_eastern;Hall of;;;;;;;;;;;;;x
+temple_county_of_eastern;Academy of;;;;;;;;;;;;;x
+temple_duchy_of_eastern;Institute of;;;;;;;;;;;;;x
+temple_kingdom_of_eastern;Grand Institute of;;;;;;;;;;;;;x
+temple_empire_of_eastern;Grand Assembly of;;;;;;;;;;;;;x
+
 ###Buddhist###
 buddhist_group;Buddhist;;;;;;;;;;;;;x
 mahayana;Mahayana;;;;;;;;;;;;;x
@@ -349,6 +365,22 @@ ngocholugspa;Ngocholugspa;;;;;;;;;;;;;x
 ngocholugspa_DESC;Ngocholugspa, is a grand matriarchial order of lamas, who disputed the re-emergence of the 15th Dalai Lama as a fabrication set upon the Golden Urn by the machinations of Great Hong through their puppet who sits the Lion Throne. Fearing retribution they fled into the highlands holding to their belief that the true return of the "Great Dalai Lama" will usher a renewed age of prosperity fortold by the Buddha's great wisdom.;;;;;;;;;;;;;x
 rime;Rime;;;;;;;;;;;;;x
 rime_DESC;While Gelugpa has ruled for a thousand years, it is still the youngest of the major schools. Rime is a tradition that united the last of its competitors, the pre-Buddhist Bon faith and the ancient "Red Hat" schools -- Nyigma, Sakya, and Kagyu -- to protect and preserve the old ways. After the Dalai Lama usurped the title of Gaden Tripa and solidified his primacy over the Gelugpa, the masters of all four traditions denounced him and fled through the Himalayas with thousands of their followers to the secluded Kagyu kingdom of Bhutan, for which their descendants lay waiting for their time to exact their ancient rivalry with the Gelugpa.;;;;;;;;;;;;;x
+temple_baron_buddhist_group;Lama;;;;;;;;;;;;;x
+temple_baron_female_buddhist_group;Lama;;;;;;;;;;;;;x
+temple_count_buddhist_group;Lama;;;;;;;;;;;;;x
+temple_count_female_buddhist_group;Lama;;;;;;;;;;;;;x
+temple_duke_buddhist_group;Lama;;;;;;;;;;;;;x
+temple_duke_female_buddhist_group;Lama;;;;;;;;;;;;;x
+temple_king_buddhist_group;Lama;;;;;;;;;;;;;x
+temple_king_female_buddhist_group;Lama;;;;;;;;;;;;;x
+temple_emperor_buddhist_group;Lama;;;;;;;;;;;;;x
+temple_emperor_female_buddhist_group;Lama;;;;;;;;;;;;;x
+temple_barony_of_buddhist_group;Prayer Hall of;;;;;;;;;;;;;x
+temple_county_of_buddhist_group;Temple of;;;;;;;;;;;;;x
+temple_duchy_of_buddhist_group;Assembly of;;;;;;;;;;;;;x
+temple_kingdom_of_buddhist_group;Monastery of;;;;;;;;;;;;;x
+temple_empire_of_buddhist_group;Grand Monastery of;;;;;;;;;;;;;x
+
 ###Universalist###
 universalist;Universalist;;;;;;;;;;;;;x
 bahai;Bahá'í;;;;;;;;;;;;;x
@@ -613,6 +645,7 @@ THE_LUSIADS;Os Lusíadas;;;;;;;;;;;;;x
 NAVEGADOR;Navegador;;;;;;;;;;;;;x
 NAVEGADOR_FOA;Almirante;;;;;;;;;;;;;x
 NAVEGADOR_DA;Navegador da;;;;;;;;;;;;;x
+temple_baron_quinto;Mordomo;;;;;;;;;;;;;x
 ####Religion Flavor - Jacobin####
 job_spiritual_jacobin;Préfet;;;;;;;;;;;;;x
 GOD_MARIANNE;Marianne;;;;;;;;;;;;;x
@@ -912,18 +945,21 @@ MARA;Mara;;;;;;;;;;;;;x
 NARAKA;Naraka;;;;;;;;;;;;;x
 MAHAYANA_SUTRAS;Mahayana Sutras;;;;;;;;;;;;;x
 B_BHIKSHU;Bhikshu;;;;;;;;;;;;;x
-temple_baron_buddhist_group;Bhikkhu;Bhikkhu;Bhikkhu;;Bhikkhu;;;;;;;;;x
-temple_count_buddhist_group;Bhikkhu;Bhikkhu;Bhikkhu;;Bhikkhu;;;;;;;;;x
-temple_duke_buddhist_group;Bhikkhu;Bhikkhu;Bhikkhu;;Bhikkhu;;;;;;;;;x
-temple_king_buddhist_group;Bhikkhu;Bhikkhu;Bhikkhu;;Bhikkhu;;;;;;;;;x
-temple_baron_female_buddhist_group;Bhikshuni;Bhikshuni;Bhikshuni;;Bhikshuni;;;;;;;;;x
-temple_count_female_buddhist_group;Bhikshuni;Bhikshuni;Bhikshuni;;Bhikshuni;;;;;;;;;x
-temple_duke_female_buddhist_group;Bhikshuni;Bhikshuni;Bhikshuni;;Bhikshuni;;;;;;;;;x
-temple_king_female_buddhist_group;Bhikshuni;Bhikshuni;Bhikshuni;;Bhikshuni;;;;;;;;;x
-temple_barony_buddhist_group;Vihara;;;;;;;;;;;;;x
-temple_barony_of_buddhist_group;Vihara of;;;;;;;;;;;;;x
-temple_county_buddhist_group;Monastery;;;;;;;;;;;;;x
-temple_county_of_buddhist_group;Monastery of;;;;;;;;;;;;;x
+temple_baron_mahayana;Bhikkhu;;;;;;;;;;;;;x
+temple_baron_female_mahayana;Bhikkhu;;;;;;;;;;;;;x
+temple_count_mahayana;Bhikkhu;;;;;;;;;;;;;x
+temple_count_female_mahayana;Bhikkhu;;;;;;;;;;;;;x
+temple_duke_mahayana;Bhikkhu;;;;;;;;;;;;;x
+temple_duke_female_mahayana;Bhikkhu;;;;;;;;;;;;;x
+temple_king_mahayana;Bhikkhu;;;;;;;;;;;;;x
+temple_king_female_mahayana;Bhikkhu;;;;;;;;;;;;;x
+temple_emperor_mahayana;Bhikkhu;;;;;;;;;;;;;x
+temple_emperor_female_mahayana;Bhikkhu;;;;;;;;;;;;;x
+temple_barony_of_mahayana;Prayer Hall of;;;;;;;;;;;;;x
+temple_county_of_mahayana;Temple of;;;;;;;;;;;;;x
+temple_duchy_of_mahayana;Assembly of;;;;;;;;;;;;;x
+temple_kingdom_of_mahayana;Monastery of;;;;;;;;;;;;;x
+temple_empire_of_mahayana;Grand Monastery of;;;;;;;;;;;;;x
 ####Religion Flavor - Mahachakrakin####
 KALACHAKRA;Kalachakra;;;;;;;;;;;;;x
 GOD_MORYA;Morya;;;;;;;;;;;;;x
@@ -1030,6 +1066,21 @@ GOD_KALIKI;Kaliki;;;;;;;;;;;;;x
 GOD_LAKSHMI;Lakshmi;;;;;;;;;;;;;x
 GOD_KALIASURA;Kaliasura;;;;;;;;;;;;;x
 THE_BHAGAVAD_GITA;The Bhagavad Gita;;;;;;;;;;;;;x
+temple_baron_vaishnava;Pujari;;;;;;;;;;;;;x
+temple_baron_female_vaishnava;Pujari;;;;;;;;;;;;;x
+temple_count_vaishnava;Pujari;;;;;;;;;;;;;x
+temple_count_female_vaishnava;Pujari;;;;;;;;;;;;;x
+temple_duke_vaishnava;Pujari;;;;;;;;;;;;;x
+temple_duke_female_vaishnava;Pujari;;;;;;;;;;;;;x
+temple_king_vaishnava;Pujari;;;;;;;;;;;;;x
+temple_king_female_vaishnava;Pujari;;;;;;;;;;;;;x
+temple_emperor_vaishnava;Pujari;;;;;;;;;;;;;x
+temple_emperor_female_vaishnava;Pujari;;;;;;;;;;;;;x
+temple_barony_of_vaishnava;Pura;;;;;;;;;;;;;x
+temple_county_of_vaishnava;Pura;;;;;;;;;;;;;x
+temple_duchy_of_vaishnava;Pura;;;;;;;;;;;;;x
+temple_kingdom_of_vaishnava;Pura;;;;;;;;;;;;;x
+temple_empire_of_vaishnava;Pura;;;;;;;;;;;;;x
 ####Religion Flavor - Shaktah####
 GOD_SHAKTI;Shakti;;;;;;;;;;;;;x
 GOD_KALI;Kali;;;;;;;;;;;;;x
@@ -1250,6 +1301,21 @@ KHAMBO_LAMA_OF;Khambo Lama of;;;;;;;;;;;;;x
 HAMBO_LAMA_OF;Hambo Lama of;;;;;;;;;;;;;x
 KHABA_LAMA_OF;Khaba Lama of;;;;;;;;;;;;;x
 SAJIN_LAMAZ_OF;Sajin Lamaz of;;;;;;;;;;;;;x
+temple_baron_gelugpa;Lama;;;;;;;;;;;;;x
+temple_baron_female_gelugpa;Lama;;;;;;;;;;;;;x
+temple_count_gelugpa;Lama;;;;;;;;;;;;;x
+temple_count_female_gelugpa;Lama;;;;;;;;;;;;;x
+temple_duke_gelugpa;Lama;;;;;;;;;;;;;x
+temple_duke_female_gelugpa;Lama;;;;;;;;;;;;;x
+temple_king_gelugpa;Lama;;;;;;;;;;;;;x
+temple_king_female_gelugpa;Lama;;;;;;;;;;;;;x
+temple_emperor_gelugpa;Lama;;;;;;;;;;;;;x
+temple_emperor_female_gelugpa;Lama;;;;;;;;;;;;;x
+temple_barony_of_gelugpa;Prayer Hall of;;;;;;;;;;;;;x
+temple_county_of_gelugpa;Temple of;;;;;;;;;;;;;x
+temple_duchy_of_gelugpa;Assembly of;;;;;;;;;;;;;x
+temple_kingdom_of_gelugpa;Monastery of;;;;;;;;;;;;;x
+temple_empire_of_gelugpa;Grand Monastery of;;;;;;;;;;;;;x
 ####Religion Flavor - Koyapunem####
 GOD_BARADEO;Baradeo;;;;;;;;;;;;;x
 GOD_KUPAR_LINGO;Kupar Lingo;;;;;;;;;;;;;x

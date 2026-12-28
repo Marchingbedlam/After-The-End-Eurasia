@@ -833,6 +833,47 @@ character_event = {
 		name = EVTOPTB_COSSACK_29
 		wealth=-25
 		piety=50
+		create_character = {
+			culture = ROOT
+			religion = ROOT
+			dynasty = 0
+			female = yes
+			age = 30
+			trait = attractive
+			trait = kozachina_st_john
+			random_traits = yes
+		}
+		new_character = {
+		    save_event_target_as = mother_of_child
+		}
+		hidden_tooltip = {
+		  random_list = {
+		    50 = { #Male
+			   	create_character = {
+			         culture = ROOT
+			         religion = ROOT
+					 dynasty = NONE
+			         female = no
+			         age = 3
+		         }
+		         new_character = {
+		              set_mother = event_target:mother_of_child
+		         }
+			}
+		    50 = { #Female
+			   	create_character = {
+			         culture = ROOT
+			         religion = ROOT
+					 dynasty = NONE
+			         female = yes
+			         age = 3
+		         }
+		         new_character = {
+		              set_mother = event_target:mother_of_child
+		         }
+			}
+		  }
+		}
 	}
 	
 	option = { #Adopt
@@ -863,6 +904,7 @@ character_event = {
 			culture = ROOT
 			religion = ROOT
 			female = yes
+			dynasty = NONE
 			age = 30
 			trait = attractive
 			trait = kozachina_st_john
@@ -879,28 +921,28 @@ character_event = {
 			   	create_character = {
 			         culture = ROOT
 			         religion = ROOT
+					 dynasty = ROOT
 			         female = no
 			         age = 3
 		         }
 		         new_character = {
-				      set_dynasty = ROOT
 					  set_father = ROOT
-		              set_mother = event_target:mother_of_children
-					  trait="adopted"
+		              set_mother = event_target:mother_of_child
+					  add_trait="adopted_child"
 		         }
 			}
 		    50 = { #Female
 			   	create_character = {
 			         culture = ROOT
 			         religion = ROOT
+					 dynasty = ROOT
 			         female = yes
 			         age = 3
 		         }
 		         new_character = {
-				      set_dynasty = ROOT
 					  set_father = ROOT
-		              set_mother = event_target:mother_of_children
-					  trait="adopted"
+		              set_mother = event_target:mother_of_child
+					  add_trait="adopted_child"
 		         }
 			}
 		  }
@@ -915,6 +957,7 @@ character_event = {
 			religion = ROOT
 			female = yes
 			age = 30
+			dynasty = NONE
 			trait = attractive
 			trait = kozachina_st_john
 			random_traits = yes
@@ -930,26 +973,26 @@ character_event = {
 			   	create_character = {
 			         culture = ROOT
 			         religion = ROOT
+					 dynasty = ROOT
 			         female = no
 			         age = 3
 		         }
 		         new_character = {
-				      set_dynasty = ROOT
 					  set_father = ROOT
-		              set_mother = event_target:mother_of_children
+		              set_mother = event_target:mother_of_child
 		         }
 			}
 		    50 = { #Female
 			   	create_character = {
 			         culture = ROOT
 			         religion = ROOT
+					 dynasty = ROOT
 			         female = yes
 			         age = 3
 		         }
 		         new_character = {
-				      set_dynasty = ROOT
 					  set_father = ROOT
-		              set_mother = event_target:mother_of_children
+		              set_mother = event_target:mother_of_child
 		         }
 			}
 		  }
@@ -965,6 +1008,7 @@ character_event = {
 			religion = ROOT
 			female = yes
 			age = 30
+			dynasty = NONE
 			trait = attractive
 			trait = kozachina_st_john
 			random_traits = yes
@@ -977,29 +1021,29 @@ character_event = {
 		    50 = { #Male
 			   	create_character = {
 			         culture = ROOT
-			         religion = ROOT
+					 religion = ROOT
+			         dynasty = ROOT
 			         female = no
 			         age = 3
 		         }
 		         new_character = {
-				      set_dynasty = ROOT
 					  set_father = ROOT
-		              set_mother = event_target:mother_of_children
-					  trait="adopted"
+		              set_mother = event_target:mother_of_child
+					  trait="adopted_child"
 		         }
 			}
 		    50 = { #Female
 			   	create_character = {
 			         culture = ROOT
 			         religion = ROOT
+					 dynasty = ROOT
 			         female = yes
 			         age = 3
 		         }
 		         new_character = {
-				      set_dynasty = ROOT
 					  set_father = ROOT
-		              set_mother = event_target:mother_of_children
-					  trait="adopted"
+		              set_mother = event_target:mother_of_child
+					  add_trait="adopted_child"
 		         }
 			}
 		  }
@@ -1010,6 +1054,7 @@ character_event = {
 		name = EVTOPTD_COSSACK_30
 		piety=-50
 		prestige=50
+		dynasty = 0
 		any_spouse = {
 			opinion = {
 				name = opinion_unfaithful_husband
@@ -1021,6 +1066,7 @@ character_event = {
 			culture = ROOT
 			religion = ROOT
 			female = yes
+			dynasty = NONE
 			age = 30
 			trait = attractive
 			trait = kozachina_st_john
@@ -1035,28 +1081,28 @@ character_event = {
 			   	create_character = {
 			         culture = ROOT
 			         religion = ROOT
+					 dynasty = ROOT
 			         female = no
 			         age = 3
 		         }
 		         new_character = {
-				      set_dynasty = ROOT
 					  set_father = ROOT
-		              set_mother = event_target:mother_of_children
-					  trait="bastard"
+		              set_mother = event_target:mother_of_child
+					  add_trait="bastard"
 		         }
 			}
 		    50 = { #Female
 			   	create_character = {
 			         culture = ROOT
 			         religion = ROOT
+					 dynasty = ROOT
 			         female = yes
 			         age = 3
 		         }
 		         new_character = {
-				      set_dynasty = ROOT
 					  set_father = ROOT
-		              set_mother = event_target:mother_of_children
-					  trait="bastard"
+		              set_mother = event_target:mother_of_child
+					   add_trait="bastard"
 		         }
 			}
 		  }
