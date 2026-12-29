@@ -1988,7 +1988,7 @@ decisions = {
 				religion = rastafarian
 				religion = thelema
 				religion = nazari
-				religion = dvoeverie
+				#religion = dvoeverie
 				religion = neohellenic
 				religion = allatist
 				religion = tolstoyist
@@ -2010,7 +2010,7 @@ decisions = {
 				# christians and pseudo-christians
 				if = {
 					limit = {
-						religion = dvoeverie
+						#religion = dvoeverie
 						religion = neohellenic
 						religion = tolstoyist
 					}

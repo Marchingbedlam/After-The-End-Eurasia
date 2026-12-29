@@ -479,3 +479,228 @@
 	2540.1.1={birth=yes}
 	2590.1.1={death=yes}
 }
+
+1346039={
+	name="Sangye"
+	dynasty=7534276 #Gyasto
+	culture=utsang
+	religion=gelugpa
+	martial=5
+	diplomacy=3
+	stewardship=5
+	intrigue=1
+	learning=6
+	trait=mastermind_theologian
+	trait=theologian
+	trait=diligent
+	trait=humble
+	trait=erudite
+	trait=brave
+	trait=genius
+	trait=physician
+	trait=strong
+	give_nickname=nick_the_great
+	2580.1.1={birth=yes}
+	2643.6.16={death=yes}
+}
+
+1346040={
+	name="Tsongtse"
+	dynasty=7534276 #Gyasto
+	culture=utsang
+	religion=gelugpa
+	martial=5
+	diplomacy=3
+	stewardship=5
+	intrigue=1
+	learning=6
+	trait=scholarly_theologian
+	triat=honest
+	trait=erudite
+	trait=diligent
+	trait=shy
+	trait=lefthanded
+	add_claim = e_tibet
+	add_claim = d_lhasa
+	add_claim = c_lhasa
+	2643.6.16={birth=yes}
+	2700.1.1={death=yes}
+}
+
+######Pre-Event Lamas
+
+1346041={
+	name="Gendun"
+	occluded=yes
+	dynasty=7534275 #Drupa
+	culture=utsang
+	religion=gelugpa
+	trait=legendary
+	disallow_random_traits=yes
+	1391.1.1={birth=yes}
+	1474.1.1={death=yes}
+}
+
+1346042={
+	name="Gendun"
+	occluded=yes
+	dynasty=7534276 #Gyasto
+	culture=utsang
+	religion=gelugpa
+	trait=legendary
+	disallow_random_traits=yes
+	1474.1.1={birth=yes}
+	1542.1.1={death=yes}
+}
+
+1346043={
+	name="Sonam"
+	occluded=yes
+	dynasty=7534276 #Gyasto
+	culture=utsang
+	religion=gelugpa
+	trait=legendary
+	disallow_random_traits=yes
+	1542.1.1={birth=yes}
+	1588.1.1={death=yes}
+}
+
+1346044={
+	name="Jonten"
+	occluded=yes
+	dynasty=7534276 #Gyasto
+	culture=khorchin
+	religion=gelugpa
+	trait=legendary
+	disallow_random_traits=yes
+	1588.1.1={birth=yes}
+	1617.1.1={death=yes}
+}
+
+1346045={
+	name="Ngawang"
+	occluded=yes
+	dynasty=7534276 #Gyasto
+	culture=utsang
+	religion=gelugpa
+	trait=legendary
+	disallow_random_traits=yes
+	1617.1.1={birth=yes}
+	1682.1.1={death=yes}
+}
+
+1346046={
+	name="Tsangyang"
+	occluded=yes
+	dynasty=7534276 #Gyasto
+	culture=assamese
+	religion=gelugpa
+	trait=legendary
+	disallow_random_traits=yes
+	1682.1.1={birth=yes}
+	1706.1.1={
+	   death={
+	      death_reason=death_missing
+	   }
+	}
+}
+
+1346047={
+	name="Kelzang"
+	occluded=yes
+	dynasty=7534276 #Gyasto
+	culture=kham
+	religion=gelugpa
+	trait=legendary
+	disallow_random_traits=yes
+	1706.1.1={birth=yes}
+	1757.1.1={death=yes}
+}
+
+1346048={
+	name="Jamphel"
+	occluded=yes
+	dynasty=7534276 #Gyasto
+	culture=utsang
+	religion=gelugpa
+	trait=legendary
+	disallow_random_traits=yes
+	1757.1.1={birth=yes}
+	1804.1.1={death=yes}
+}
+
+1346049={
+	name="Lungtok"
+	occluded=yes
+	dynasty=7534276 #Gyasto
+	culture=kham
+	religion=gelugpa
+	trait=legendary
+	disallow_random_traits=yes
+	1804.1.1={birth=yes}
+	1815.1.1={death=yes}
+}
+
+1346050={
+	name="Tsultrim"
+	occluded=yes
+	dynasty=7534276 #Gyasto
+	culture=kham
+	religion=gelugpa
+	trait=legendary
+	disallow_random_traits=yes
+	1815.1.1={birth=yes}
+	1837.1.1={death=yes}
+}
+
+1346051={
+	name="Khedrup"
+	occluded=yes
+	dynasty=7534276 #Gyasto
+	culture=kham
+	religion=gelugpa
+	trait=legendary
+	disallow_random_traits=yes
+	1837.1.1={birth=yes}
+	1856.1.1={death=yes}
+}
+
+1346052={
+	name="Thinle"
+	occluded=yes
+	dynasty=7534276 #Gyasto
+	culture=utsang
+	religion=gelugpa
+	trait=legendary
+	disallow_random_traits=yes
+	1856.1.1={birth=yes}
+	1875.1.1={death=yes}
+}
+
+1346053={
+	name="Thubten"
+	occluded=yes
+	dynasty=7534276 #Gyasto
+	culture=utsang
+	religion=gelugpa
+	trait=legendary
+	disallow_random_traits=yes
+	1875.1.1={birth=yes}
+	1935.1.1={death=yes}
+}
+
+1346054={
+	name="Tenzin"
+	occluded=yes
+	dynasty=7534276 #Gyasto
+	culture=amdowa
+	religion=gelugpa
+	trait=legendary
+	disallow_random_traits=yes
+	1935.1.1={birth=yes}
+	1959.1.1={
+	   death={
+	      death_reason=death_missing
+	   }
+	}
+}

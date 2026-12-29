@@ -16,6 +16,7 @@
 # warrior_lodge_folketro - Milorg
 # warrior_lodge_sun_king_cultist - Musketeers
 # warrior_lodge_jedinstvo - Dancers of Red Star
+# warrior_lodge_vieja_gloria - Order of Isabela
 
 warrior_lodge_norse = {
 	primary_attribute = martial
@@ -9071,12 +9072,7 @@ warrior_lodge_vieja_gloria = {
 		OR = {
 			religion = vieja_gloria
 			religion = vieja_gloria_reformed
-			AND = {
-				NOT = { religion = vieja_gloria }
-				NOT = { religion = vieja_gloria_reformed }
-				NOT = { religion = nysed }
-				NOT = { trait = zealous }
-			}
+			NOT = { trait = zealous }
 		}
 	}
 
@@ -9552,8 +9548,10 @@ warrior_lodge_vieja_gloria = {
 		trigger = {
 			ai = yes
 			controls_religion = no
-			religion = vieja_gloria
-			religion = vieja_gloria_reformed
+			OR = { 
+			   religion = vieja_gloria
+			   religion = vieja_gloria_reformed
+			}
 			is_adult = yes
 			is_in_society = no
 			OR = {

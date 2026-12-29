@@ -4982,6 +4982,7 @@ old_world_cultist_group = {
 		priests_can_marry = yes
 		max_consorts = 3
 		caste_opinions = yes
+		female_temple_holders = yes
 		feminist = yes
 		
 		religious_clothing_head = 8
@@ -5054,7 +5055,7 @@ old_world_cultist_group = {
 		religious_clothing_priest = 8
 
 		scripture_name = SATYA_NA_PRAYOGO
-		priest_title = PUJARI
+		priest_title = GURU
 		piety_name = KARMA
 		
 		intermarry = jain
@@ -5176,7 +5177,7 @@ old_world_cultist_group = {
 		religious_clothing_priest = 8
 
 		scripture_name = BOOK_THE_KTHANAKA
-		priest_title = PUJARI
+		priest_title = GURU
 		piety_name = KARMA
 		
 	}
@@ -5915,7 +5916,7 @@ indian_group = { #Religions primarily from the Indian Subcontinent which don't f
 		religious_clothing_priest = 8
 
 		scripture_name = GURU_LECTURES
-		priest_title = PUJARI
+		priest_title = GURU
 		piety_name = KARMA
 		
 		intermarry = hindu
